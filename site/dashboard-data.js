@@ -1,16 +1,16 @@
 const DASHBOARD_DATA = {
   "meta": {
     "exercicio": "2026",
-    "posicaoData": "28/11/2026",
-    "dataColetaHora": "06:14",
+    "posicaoData": "29/11/2026",
+    "dataColetaHora": "16:24",
     "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "28/11/2026 às 18:17",
-    "ultimaMovimentacao": "27/11/2026",
+    "atualizadoEm": "29/11/2026 às 16:25",
+    "ultimaMovimentacao": "28/11/2026",
     "mesAtualNome": "Novembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
     "orgaoSuperior": "Comando Logístico (COLOG) / Base de Apoio Logístico",
     "statusGeral": "Execução Avançada (99.65% Empenhado)",
-    "diasAteEncerramento": 33,
+    "diasAteEncerramento": 32,
     "totalNEs": 3226,
     "totalNEsAuditadas": 2709,
     "valorTotalEmpenhado": 54661823.94
@@ -26,10 +26,10 @@ const DASHBOARD_DATA = {
       "ugs": [
         "Consolidado Geral (12 UGs)"
       ],
-      "prov": 54855917.54,
+      "prov": 54855917.36,
       "emp": 54661823.94,
       "liq": 32156429.22,
-      "pag": 31358063.81,
+      "pag": 31358085.61,
       "cred": 102572.44,
       "conc": 0.0,
       "taxaEmpenho": 99.65,
@@ -50,7 +50,7 @@ const DASHBOARD_DATA = {
       "prov": 12889390.84,
       "emp": 12889207.31,
       "liq": 6326383.07,
-      "pag": 6112746.1,
+      "pag": 6112767.9,
       "cred": 183.53,
       "conc": 0.0,
       "taxaEmpenho": 100.0,
@@ -62,7 +62,7 @@ const DASHBOARD_DATA = {
           "prov": 9814423.62,
           "emp": 9814400.1,
           "liq": 5197617.42,
-          "pag": 5028433.85,
+          "pag": 5028455.65,
           "cred": 23.52,
           "taxaEmp": 100.0
         },
@@ -92,7 +92,7 @@ const DASHBOARD_DATA = {
       "emp": 4998658.89,
       "liq": 2804834.23,
       "pag": 2785119.31,
-      "cred": 30847.51,
+      "cred": 30847.69,
       "conc": 0.0,
       "taxaEmpenho": 97.61,
       "taxaLiquidacao": 56.11,
@@ -104,7 +104,7 @@ const DASHBOARD_DATA = {
           "emp": 4356351.63,
           "liq": 2402687.39,
           "pag": 2386495.17,
-          "cred": 29878.17,
+          "cred": 29878.35,
           "taxaEmp": 97.29
         },
         "saude": {
@@ -211,11 +211,11 @@ const DASHBOARD_DATA = {
         "160307 (Ordinário)",
         "167307 (Saúde)"
       ],
-      "prov": 21221112.55,
+      "prov": 21221112.37,
       "emp": 21153469.65,
       "liq": 11859460.89,
       "pag": 11406871.1,
-      "cred": 67642.9,
+      "cred": 67642.72,
       "conc": 0.0,
       "taxaEmpenho": 99.68,
       "taxaLiquidacao": 56.06,
@@ -223,11 +223,11 @@ const DASHBOARD_DATA = {
       "sub": {
         "ordinario": {
           "ug": "160307",
-          "prov": 19243771.02,
+          "prov": 19243770.84,
           "emp": 19176200.08,
           "liq": 10188262.51,
           "pag": 9741166.72,
-          "cred": 67570.94,
+          "cred": 67570.76,
           "taxaEmp": 99.65
         },
         "saude": {
@@ -299,7 +299,7 @@ const DASHBOARD_DATA = {
       "emp": 55957.72,
       "saldo": 53503.74,
       "taxa": 100.0,
-      "dias": 23,
+      "dias": 24,
       "dia": "04/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE EQUIPAMENTOS P/ SETOR SUP CL) REF DIEX NO 2720-COS/1O D SUP DE 08/10/2026. EMPH ATE 7 DIAS UTEIS. PRB DETAORC.",
       "prazo": "13/11/2026",
@@ -326,7 +326,7 @@ const DASHBOARD_DATA = {
       "emp": 4492.68,
       "saldo": 21676.56,
       "taxa": 17.17,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "ATENDE ADITAMENTO 3S BOL DGP 125_30 OUT 2026_PRAÇAS FAVORECIDO 1º SGT LEONARDO SANTOS FERREIRA 11475843704 REFERENTE PLANEJAMENTO SIPEO 104426",
       "prazo": "Não informado na NC",
@@ -353,7 +353,7 @@ const DASHBOARD_DATA = {
       "emp": 0.0,
       "saldo": 14000.0,
       "taxa": 0.0,
-      "dias": 9,
+      "dias": 10,
       "dia": "18/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE UM EVAPORADOR ROTATIVO DA MARCA SOLA) REF DIEX NO 2766-LIAB/1O D SUP DE 14/10/2026. EMPH ATE 48H. PRB DETAORC.",
       "prazo": "20/11/2026",
@@ -380,7 +380,7 @@ const DASHBOARD_DATA = {
       "emp": 21676.56,
       "saldo": 4492.68,
       "taxa": 82.83,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "ATENDE ADITAMENTO 3S BOL DGP 125_30 OUT 2026_PRAÇAS FAVORECIDO 1º SGT LEONARDO SANTOS FERREIRA 11475843704 REFERENTE PLANEJAMENTO SIPEO 104426",
       "prazo": "Não informado na NC",
@@ -434,7 +434,7 @@ const DASHBOARD_DATA = {
       "emp": 8396.0,
       "saldo": 1604.0,
       "taxa": 83.96,
-      "dias": 234,
+      "dias": 235,
       "dia": "07/04/2026",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-RECURSO PARA ATENDER CONFECCAO DE MATERIAL DE BIDS, CFM PEDIDOS APROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26.",
       "prazo": "31/05/2026",
@@ -488,7 +488,7 @@ const DASHBOARD_DATA = {
       "emp": 5000.0,
       "saldo": 1069.26,
       "taxa": 29.41,
-      "dias": 16,
+      "dias": 17,
       "dia": "11/11/2026",
       "obj": "AJUS ND",
       "prazo": "Não informado na NC",
@@ -515,7 +515,7 @@ const DASHBOARD_DATA = {
       "emp": 13433.9,
       "saldo": 651.72,
       "taxa": 237.8,
-      "dias": 44,
+      "dias": 45,
       "dia": "14/10/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE",
       "prazo": "30/09/2026",
@@ -542,7 +542,7 @@ const DASHBOARD_DATA = {
       "emp": 4523.32,
       "saldo": 476.79,
       "taxa": 90.46,
-      "dias": 16,
+      "dias": 17,
       "dia": "11/11/2026",
       "obj": "AJUS ND",
       "prazo": "Não informado na NC",
@@ -569,7 +569,7 @@ const DASHBOARD_DATA = {
       "emp": 15497.67,
       "saldo": 319.25,
       "taxa": 314.04,
-      "dias": 248,
+      "dias": 249,
       "dia": "24/03/2026",
       "obj": "AJUSTE DE NATUREZA DE DESPESAS",
       "prazo": "Não informado na NC",
@@ -596,7 +596,7 @@ const DASHBOARD_DATA = {
       "emp": 807.25,
       "saldo": 285.74,
       "taxa": 73.86,
-      "dias": 72,
+      "dias": 73,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "prazo": "16/10/2026",
@@ -677,7 +677,7 @@ const DASHBOARD_DATA = {
       "emp": 9550.75,
       "saldo": 130.0,
       "taxa": 95.51,
-      "dias": 262,
+      "dias": 263,
       "dia": "10/03/2026",
       "obj": "ATD CONTRATACAO DE SERVICO. DOC REF: DIEX Nº 5315-SEGER/6 SCH/EME, DE 02/03/2026. PRAZO DE EMPENHO: IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -758,7 +758,7 @@ const DASHBOARD_DATA = {
       "emp": 61996.31,
       "saldo": 92.41,
       "taxa": 99.85,
-      "dias": 9,
+      "dias": 10,
       "dia": "18/11/2026",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-AQUISICAO DE EQUIPAMENTOS E MOBILIARIO PARA FUNCIONAMENTO DE ESTRUTURAS DE APOIO LOGISTICO DA CIA C/BA AP LOG, CONFORME DIEX NO 1322-GP MAT/SEC CMDO/OM, DE 30 OUT 26. EMPH IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -812,7 +812,7 @@ const DASHBOARD_DATA = {
       "emp": 612216.51,
       "saldo": 71.96,
       "taxa": 102.04,
-      "dias": 141,
+      "dias": 142,
       "dia": "09/07/2026",
       "obj": "ATENDE DESP COM AQS SUP CLASSE VIII PÃO EFETIVO ISENTO DAS OM NO 2 SEM 2026 AMPARO NA PORTARIA DGPCEX NR 419, DE 07 DE NOVEMBRO DE 2022. EMPENHAR ATE 30SET. LIQUIDACAO ATE 30NOV.",
       "prazo": "30/09/2026",
@@ -866,7 +866,7 @@ const DASHBOARD_DATA = {
       "emp": 2713.85,
       "saldo": 31.81,
       "taxa": 98.84,
-      "dias": 322,
+      "dias": 323,
       "dia": "09/01/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "prazo": "31/03/2026",
@@ -920,7 +920,7 @@ const DASHBOARD_DATA = {
       "emp": 39354.0,
       "saldo": 28.38,
       "taxa": 99.93,
-      "dias": 16,
+      "dias": 17,
       "dia": "11/11/2026",
       "obj": "(040584-1O D SUP)C SUP-DMI-SOL-RECURSO, EXTRA PDR LOG, PARA INVENTARIO E PREP DE CJ CMFL INSERVIVEIS, CFM SOL DIEX NO 2914-COS/1O D SUP, DE 28 OUT 26. EMPH IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -947,7 +947,7 @@ const DASHBOARD_DATA = {
       "emp": 138915.0,
       "saldo": 20.54,
       "taxa": 100.0,
-      "dias": 9,
+      "dias": 10,
       "dia": "18/11/2026",
       "obj": "(040584-1O D SUP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL, BOINA PRETA, CFM SOL DIEX NO 28737-DIVMATINT/CSUP/COLOG, EM 12 NOV 26. EMPH IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -974,7 +974,7 @@ const DASHBOARD_DATA = {
       "emp": 24883.33,
       "saldo": 15.67,
       "taxa": 99.94,
-      "dias": 9,
+      "dias": 10,
       "dia": "18/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (SV. DE PINTURA DA IDENTIDADE VISUAL RECEPCAO DAS SECOES DOS DEP. CLASSE I) REF DIEX NO 3035-ALMOX/S4/1O D SUP DE 09/11/2026. EMPH ATE 48H. PRB DETAORC.",
       "prazo": "20/11/2026",
@@ -1028,7 +1028,7 @@ const DASHBOARD_DATA = {
       "emp": 0.62,
       "saldo": 9.39,
       "taxa": 6.19,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "prazo": "Não informado na NC",
@@ -1082,7 +1082,7 @@ const DASHBOARD_DATA = {
       "emp": 7261.75,
       "saldo": 6.22,
       "taxa": 38.22,
-      "dias": 38,
+      "dias": 39,
       "dia": "20/10/2026",
       "obj": "CMAT-MOTO ? DESCENTRALIZACAO PARCIAL PDRLOG P/ MNT CORRETIVA VTR NAO BLD. PRIORIDADE ATD DEMANDAS APROVADAS NO SIGELOG. EMPENHO ATE 31 OUT 26.",
       "prazo": "31/10/2026",
@@ -1136,7 +1136,7 @@ const DASHBOARD_DATA = {
       "emp": 75331.5,
       "saldo": 2.43,
       "taxa": 100.0,
-      "dias": 10,
+      "dias": 11,
       "dia": "17/11/2026",
       "obj": "ATENDER AQUISICAO DE MATERIAIS NECESSARIOS PARA UNITIZACAO DE CARGA.",
       "prazo": "Não informado na NC",
@@ -1379,7 +1379,7 @@ const DASHBOARD_DATA = {
       "emp": 0.0,
       "saldo": 0.36,
       "taxa": 0.0,
-      "dias": 15,
+      "dias": 16,
       "dia": "12/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO DE APLICACAO.",
       "prazo": "Não informado na NC",
@@ -1433,7 +1433,7 @@ const DASHBOARD_DATA = {
       "emp": 1482.74,
       "saldo": 0.32,
       "taxa": 463356.25,
-      "dias": 15,
+      "dias": 16,
       "dia": "12/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO PARA APLICACAO.",
       "prazo": "Não informado na NC",
@@ -1460,7 +1460,7 @@ const DASHBOARD_DATA = {
       "emp": 9.69,
       "saldo": 0.32,
       "taxa": 96.8,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "prazo": "Não informado na NC",
@@ -1514,7 +1514,7 @@ const DASHBOARD_DATA = {
       "emp": 9.71,
       "saldo": 0.3,
       "taxa": 97.0,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "prazo": "Não informado na NC",
@@ -1541,7 +1541,7 @@ const DASHBOARD_DATA = {
       "emp": 0.0,
       "saldo": 0.3,
       "taxa": 0.0,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "prazo": "Não informado na NC",
@@ -1554,10 +1554,10 @@ const DASHBOARD_DATA = {
       "concedente": "Ba Ap Log - Base de Apoio Logístico"
     },
     {
-      "id": "DSUP1_t8",
-      "om": "DSUP1",
-      "nc": "160307000012026NC000067",
-      "uasg": "160307",
+      "id": "BAAPLOG_t21",
+      "om": "BAAPLOG",
+      "nc": "160238000012026NC000217",
+      "uasg": "160238",
       "u": "160",
       "nd": "339000",
       "ndnome": "APLICACOES DIRETAS",
@@ -1569,8 +1569,8 @@ const DASHBOARD_DATA = {
       "saldo": 0.18,
       "taxa": 0.0,
       "dias": 0,
-      "dia": "27/11/2026",
-      "obj": "MUDANCA DE ND",
+      "dia": "28/11/2026",
+      "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "prazo": "Não informado na NC",
       "prazo_info": {
         "tipo": "",
@@ -1578,7 +1578,7 @@ const DASHBOARD_DATA = {
         "regra": "texto da NC sem prazo",
         "trecho": ""
       },
-      "concedente": "1º D Sup - 1º Depósito de Suprimento"
+      "concedente": "Ba Ap Log - Base de Apoio Logístico"
     },
     {
       "id": "BAAPLOG_t5",
@@ -1595,7 +1595,7 @@ const DASHBOARD_DATA = {
       "emp": 58039.57,
       "saldo": 0.07,
       "taxa": 65.76,
-      "dias": 136,
+      "dias": 137,
       "dia": "14/07/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "prazo": "30/09/2026",
@@ -1622,7 +1622,7 @@ const DASHBOARD_DATA = {
       "emp": 0.0,
       "saldo": 0.01,
       "taxa": 0.0,
-      "dias": 1,
+      "dias": 2,
       "dia": "26/11/2026",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL.",
       "prazo": "Não informado na NC",
@@ -1842,6 +1842,22 @@ const DASHBOARD_DATA = {
       }
     ],
     "BAAPLOG": [
+      {
+        "d": "28/11/2026",
+        "n": 1,
+        "rec": 0.18,
+        "red": 0,
+        "liq": 0.18,
+        "ncs": [
+          [
+            "160238000012026NC000217",
+            "160",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            0.18,
+            "RECOLHIMENTO DE SALDO RESIDUAL"
+          ]
+        ]
+      },
       {
         "d": "27/11/2026",
         "n": 5,
@@ -2229,22 +2245,6 @@ const DASHBOARD_DATA = {
             "DETALHAMENTO DE CREDITO",
             -31600.0,
             "ATENDE MATERIAL DE CONSUMO E CONTRATACAO DE SERVICO. DIEX Nº 6578-DA/BAAPLOG. EMPENHO IMEDIATO. ATENTAR PARA AS ORIENTACOES CONTIDAS NA DIRETRIZ PARA O ENCERRAMENTO DO EXERCICIO FINANCEIRO DE 2026. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO."
-          ]
-        ]
-      },
-      {
-        "d": "16/11/2026",
-        "n": 1,
-        "rec": 1536.91,
-        "red": 0,
-        "liq": 1536.91,
-        "ncs": [
-          [
-            "160505000012026NC440343",
-            "160",
-            "DESCENTRALIZACAO DE CREDITO",
-            1536.91,
-            "2026 . 4940 FISC ADM SEC ADM CML . ADT NR 07 FISCALIZACAO ADMINISTRATIVA AO BI NR 195, DE 21102026 . CAP VITOR DIONISIO DOS SANTOS . CPF 083.948.04667 . CML . INDZ TRNP MESMA SEDE . DEA"
           ]
         ]
       }
@@ -2710,6 +2710,22 @@ const DASHBOARD_DATA = {
     ],
     "DSUP1": [
       {
+        "d": "28/11/2026",
+        "n": 1,
+        "rec": 0,
+        "red": -0.18,
+        "liq": -0.18,
+        "ncs": [
+          [
+            "160238000012026NC000217",
+            "160",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -0.18,
+            "RECOLHIMENTO DE SALDO RESIDUAL"
+          ]
+        ]
+      },
+      {
         "d": "27/11/2026",
         "n": 2,
         "rec": 0.18,
@@ -2998,22 +3014,6 @@ const DASHBOARD_DATA = {
             "DESCENTRALIZACAO DE CREDITO",
             10499.98,
             "(40584-1O D SUP) C SUP-DIV SUBS - FUNC OP CL I. OBS LEGISLACAO VIGENTE. (AQS DE AUDIOVISUAIS PARA A SALA DE REUNIAO DO SUP CL) REF DIEX NO 3048-1O D SUP DE 10/11/2026. EMPH ATE 48H. PRB DETAORC."
-          ]
-        ]
-      },
-      {
-        "d": "17/11/2026",
-        "n": 1,
-        "rec": 75333.93,
-        "red": 0,
-        "liq": 75333.93,
-        "ncs": [
-          [
-            "160504000012026NC420819",
-            "160",
-            "DESCENTRALIZACAO DE CREDITO",
-            75333.93,
-            "ATENDER AQUISICAO DE MATERIAIS NECESSARIOS PARA UNITIZACAO DE CARGA."
           ]
         ]
       }
@@ -6030,7 +6030,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10.010000000000002,
       "val_reduzido": 10.010000000000002,
       "saldo_tela": 0.3,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "movimentacoes": [
@@ -28210,7 +28210,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 130.0,
-      "dias_tela": 262,
+      "dias_tela": 263,
       "prazo": "IMEDIATO",
       "obj": "ATD CONTRATACAO DE SERVICO. DOC REF: DIEX Nº 5315-SEGER/6 SCH/EME, DE 02/03/2026. PRAZO DE EMPENHO: IMEDIATO.",
       "movimentacoes": [
@@ -33889,7 +33889,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 4935.0,
       "val_reduzido": 4935.0,
       "saldo_tela": 319.25,
-      "dias_tela": 248,
+      "dias_tela": 249,
       "prazo": "Não informado na NC",
       "obj": "AJUSTE DE NATUREZA DE DESPESAS",
       "movimentacoes": [
@@ -42230,7 +42230,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 5000.11,
       "val_reduzido": 5000.11,
       "saldo_tela": 476.79,
-      "dias_tela": 16,
+      "dias_tela": 17,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
       "movimentacoes": [
@@ -42275,7 +42275,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 17000.62,
       "val_reduzido": 17000.62,
       "saldo_tela": 1069.26,
-      "dias_tela": 16,
+      "dias_tela": 17,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
       "movimentacoes": [
@@ -42375,7 +42375,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.32,
       "val_reduzido": 0.32,
       "saldo_tela": 0.32,
-      "dias_tela": 15,
+      "dias_tela": 16,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO PARA APLICACAO.",
       "movimentacoes": [
@@ -42430,7 +42430,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.36,
       "val_reduzido": 0.36,
       "saldo_tela": 0.36,
-      "dias_tela": 15,
+      "dias_tela": 16,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO DE APLICACAO.",
       "movimentacoes": [
@@ -43013,7 +43013,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.01,
       "val_reduzido": 0.01,
       "saldo_tela": 0.01,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL.",
       "movimentacoes": [
@@ -43058,7 +43058,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.3,
       "val_reduzido": 0.3,
       "saldo_tela": 0.3,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "movimentacoes": [
@@ -43076,6 +43076,51 @@ const DASHBOARD_DATA = {
           "nd": "339000",
           "ndn": "APLICACOES DIRETAS",
           "val": -0.3,
+          "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "160238000012026NC000217": {
+      "nc": "160238000012026NC000217",
+      "short_nc": "26NC000217",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "21A0",
+      "pi": "E5MMPDRDEGE",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "28/11/2026",
+      "val_alocado": 0.18,
+      "val_reduzido": 0.18,
+      "saldo_tela": 0.18,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
+      "movimentacoes": [
+        {
+          "dia": "28/11/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": 0.18,
+          "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
+        },
+        {
+          "dia": "28/11/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": -0.18,
           "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
         }
       ],
@@ -46488,7 +46533,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 1604.0,
-      "dias_tela": 234,
+      "dias_tela": 235,
       "prazo": "31/05/2026",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-RECURSO PARA ATENDER CONFECCAO DE MATERIAL DE BIDS, CFM PEDIDOS APROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26.",
       "movimentacoes": [
@@ -49267,7 +49312,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 19000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 6.22,
-      "dias_tela": 38,
+      "dias_tela": 39,
       "prazo": "31/10/2026",
       "obj": "CMAT-MOTO ? DESCENTRALIZACAO PARCIAL PDRLOG P/ MNT CORRETIVA VTR NAO BLD. PRIORIDADE ATD DEMANDAS APROVADAS NO SIGELOG. EMPENHO ATE 31 OUT 26.",
       "movimentacoes": [
@@ -49778,7 +49823,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 62088.72,
       "val_reduzido": 0.0,
       "saldo_tela": 92.41,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "IMEDIATO",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-AQUISICAO DE EQUIPAMENTOS E MOBILIARIO PARA FUNCIONAMENTO DE ESTRUTURAS DE APOIO LOGISTICO DA CIA C/BA AP LOG, CONFORME DIEX NO 1322-GP MAT/SEC CMDO/OM, DE 30 OUT 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -51566,7 +51611,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 26169.24,
       "val_reduzido": 0.0,
       "saldo_tela": 4492.68,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "ATENDE ADITAMENTO 3S BOL DGP 125_30 OUT 2026_PRAÇAS FAVORECIDO 1º SGT LEONARDO SANTOS FERREIRA 11475843704 REFERENTE PLANEJAMENTO SIPEO 104426",
       "movimentacoes": [
@@ -55719,7 +55764,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 5649.28,
       "val_reduzido": 5649.28,
       "saldo_tela": 651.72,
-      "dias_tela": 44,
+      "dias_tela": 45,
       "prazo": "30/09/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE",
       "movimentacoes": [
@@ -57966,7 +58011,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2745.66,
       "val_reduzido": 0.0,
       "saldo_tela": 31.81,
-      "dias_tela": 322,
+      "dias_tela": 323,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -58653,7 +58698,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 88253.66,
       "val_reduzido": 0.0,
       "saldo_tela": 0.07,
-      "dias_tela": 136,
+      "dias_tela": 137,
       "prazo": "30/09/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "movimentacoes": [
@@ -59069,7 +59114,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1092.99,
       "val_reduzido": 0.0,
       "saldo_tela": 285.74,
-      "dias_tela": 72,
+      "dias_tela": 73,
       "prazo": "16/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "movimentacoes": [
@@ -109715,7 +109760,7 @@ const DASHBOARD_DATA = {
       "dia": "27/11/2026",
       "val_alocado": 0.18,
       "val_reduzido": 0.18,
-      "saldo_tela": 0.18,
+      "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND",
@@ -119818,7 +119863,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 55957.72,
       "val_reduzido": 0.0,
       "saldo_tela": 53503.74,
-      "dias_tela": 23,
+      "dias_tela": 24,
       "prazo": "13/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE EQUIPAMENTOS P/ SETOR SUP CL) REF DIEX NO 2720-COS/1O D SUP DE 08/10/2026. EMPH ATE 7 DIAS UTEIS. PRB DETAORC.",
       "movimentacoes": [
@@ -120237,7 +120282,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 39382.38,
       "val_reduzido": 0.0,
       "saldo_tela": 28.38,
-      "dias_tela": 16,
+      "dias_tela": 17,
       "prazo": "IMEDIATO",
       "obj": "(040584-1O D SUP)C SUP-DMI-SOL-RECURSO, EXTRA PDR LOG, PARA INVENTARIO E PREP DE CJ CMFL INSERVIVEIS, CFM SOL DIEX NO 2914-COS/1O D SUP, DE 28 OUT 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -120395,7 +120440,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 75333.93,
       "val_reduzido": 0.0,
       "saldo_tela": 2.43,
-      "dias_tela": 10,
+      "dias_tela": 11,
       "prazo": "Não informado na NC",
       "obj": "ATENDER AQUISICAO DE MATERIAIS NECESSARIOS PARA UNITIZACAO DE CARGA.",
       "movimentacoes": [
@@ -120442,7 +120487,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 24899.0,
       "val_reduzido": 0.0,
       "saldo_tela": 15.67,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "20/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (SV. DE PINTURA DA IDENTIDADE VISUAL RECEPCAO DAS SECOES DOS DEP. CLASSE I) REF DIEX NO 3035-ALMOX/S4/1O D SUP DE 09/11/2026. EMPH ATE 48H. PRB DETAORC.",
       "movimentacoes": [
@@ -120609,7 +120654,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 138915.0,
       "val_reduzido": 0.0,
       "saldo_tela": 20.54,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "IMEDIATO",
       "obj": "(040584-1O D SUP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL, BOINA PRETA, CFM SOL DIEX NO 28737-DIVMATINT/CSUP/COLOG, EM 12 NOV 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -120740,7 +120785,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 14000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 14000.0,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "20/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE UM EVAPORADOR ROTATIVO DA MARCA SOLA) REF DIEX NO 2766-LIAB/1O D SUP DE 14/10/2026. EMPH ATE 48H. PRB DETAORC.",
       "movimentacoes": [
@@ -122514,7 +122559,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 600000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 71.96,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "30/09/2026",
       "obj": "ATENDE DESP COM AQS SUP CLASSE VIII PÃO EFETIVO ISENTO DAS OM NO 2 SEM 2026 AMPARO NA PORTARIA DGPCEX NR 419, DE 07 DE NOVEMBRO DE 2022. EMPENHAR ATE 30SET. LIQUIDACAO ATE 30NOV.",
       "movimentacoes": [
@@ -140604,7 +140649,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10.010000000000002,
       "val_reduzido": 10.010000000000002,
       "saldo_tela": 0.3,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "movimentacoes": [
@@ -160604,7 +160649,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 130.0,
-      "dias_tela": 262,
+      "dias_tela": 263,
       "prazo": "IMEDIATO",
       "obj": "ATD CONTRATACAO DE SERVICO. DOC REF: DIEX Nº 5315-SEGER/6 SCH/EME, DE 02/03/2026. PRAZO DE EMPENHO: IMEDIATO.",
       "movimentacoes": [
@@ -167104,7 +167149,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 5000.11,
       "val_reduzido": 5000.11,
       "saldo_tela": 476.79,
-      "dias_tela": 16,
+      "dias_tela": 17,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
       "movimentacoes": [
@@ -167194,7 +167239,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.32,
       "val_reduzido": 0.32,
       "saldo_tela": 0.32,
-      "dias_tela": 15,
+      "dias_tela": 16,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO PARA APLICACAO.",
       "movimentacoes": [
@@ -167249,7 +167294,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.36,
       "val_reduzido": 0.36,
       "saldo_tela": 0.36,
-      "dias_tela": 15,
+      "dias_tela": 16,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL APOS FINDADO O PRAZO DE APLICACAO.",
       "movimentacoes": [
@@ -167832,7 +167877,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.01,
       "val_reduzido": 0.01,
       "saldo_tela": 0.01,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL.",
       "movimentacoes": [
@@ -167877,7 +167922,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.3,
       "val_reduzido": 0.3,
       "saldo_tela": 0.3,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
       "movimentacoes": [
@@ -167895,6 +167940,51 @@ const DASHBOARD_DATA = {
           "nd": "339000",
           "ndn": "APLICACOES DIRETAS",
           "val": -0.3,
+          "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "26NC000217": {
+      "nc": "160238000012026NC000217",
+      "short_nc": "26NC000217",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "21A0",
+      "pi": "E5MMPDRDEGE",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "28/11/2026",
+      "val_alocado": 0.18,
+      "val_reduzido": 0.18,
+      "saldo_tela": 0.18,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE SALDO RESIDUAL",
+      "movimentacoes": [
+        {
+          "dia": "28/11/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": 0.18,
+          "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
+        },
+        {
+          "dia": "28/11/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": -0.18,
           "obj": "RECOLHIMENTO DE SALDO RESIDUAL"
         }
       ],
@@ -171093,7 +171183,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 1604.0,
-      "dias_tela": 234,
+      "dias_tela": 235,
       "prazo": "31/05/2026",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-RECURSO PARA ATENDER CONFECCAO DE MATERIAL DE BIDS, CFM PEDIDOS APROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26.",
       "movimentacoes": [
@@ -173872,7 +173962,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 19000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 6.22,
-      "dias_tela": 38,
+      "dias_tela": 39,
       "prazo": "31/10/2026",
       "obj": "CMAT-MOTO ? DESCENTRALIZACAO PARCIAL PDRLOG P/ MNT CORRETIVA VTR NAO BLD. PRIORIDADE ATD DEMANDAS APROVADAS NO SIGELOG. EMPENHO ATE 31 OUT 26.",
       "movimentacoes": [
@@ -174383,7 +174473,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 62088.72,
       "val_reduzido": 0.0,
       "saldo_tela": 92.41,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "IMEDIATO",
       "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-AQUISICAO DE EQUIPAMENTOS E MOBILIARIO PARA FUNCIONAMENTO DE ESTRUTURAS DE APOIO LOGISTICO DA CIA C/BA AP LOG, CONFORME DIEX NO 1322-GP MAT/SEC CMDO/OM, DE 30 OUT 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -176106,7 +176196,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 26169.24,
       "val_reduzido": 0.0,
       "saldo_tela": 4492.68,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "ATENDE ADITAMENTO 3S BOL DGP 125_30 OUT 2026_PRAÇAS FAVORECIDO 1º SGT LEONARDO SANTOS FERREIRA 11475843704 REFERENTE PLANEJAMENTO SIPEO 104426",
       "movimentacoes": [
@@ -180435,7 +180525,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2745.66,
       "val_reduzido": 0.0,
       "saldo_tela": 31.81,
-      "dias_tela": 322,
+      "dias_tela": 323,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -181075,7 +181165,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 88253.66,
       "val_reduzido": 0.0,
       "saldo_tela": 0.07,
-      "dias_tela": 136,
+      "dias_tela": 137,
       "prazo": "30/09/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "movimentacoes": [
@@ -181491,7 +181581,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1092.99,
       "val_reduzido": 0.0,
       "saldo_tela": 285.74,
-      "dias_tela": 72,
+      "dias_tela": 73,
       "prazo": "16/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "movimentacoes": [
@@ -223096,7 +223186,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 55957.72,
       "val_reduzido": 0.0,
       "saldo_tela": 53503.74,
-      "dias_tela": 23,
+      "dias_tela": 24,
       "prazo": "13/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE EQUIPAMENTOS P/ SETOR SUP CL) REF DIEX NO 2720-COS/1O D SUP DE 08/10/2026. EMPH ATE 7 DIAS UTEIS. PRB DETAORC.",
       "movimentacoes": [
@@ -223515,7 +223605,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 39382.38,
       "val_reduzido": 0.0,
       "saldo_tela": 28.38,
-      "dias_tela": 16,
+      "dias_tela": 17,
       "prazo": "IMEDIATO",
       "obj": "(040584-1O D SUP)C SUP-DMI-SOL-RECURSO, EXTRA PDR LOG, PARA INVENTARIO E PREP DE CJ CMFL INSERVIVEIS, CFM SOL DIEX NO 2914-COS/1O D SUP, DE 28 OUT 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -223673,7 +223763,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 75333.93,
       "val_reduzido": 0.0,
       "saldo_tela": 2.43,
-      "dias_tela": 10,
+      "dias_tela": 11,
       "prazo": "Não informado na NC",
       "obj": "ATENDER AQUISICAO DE MATERIAIS NECESSARIOS PARA UNITIZACAO DE CARGA.",
       "movimentacoes": [
@@ -223720,7 +223810,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 24899.0,
       "val_reduzido": 0.0,
       "saldo_tela": 15.67,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "20/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (SV. DE PINTURA DA IDENTIDADE VISUAL RECEPCAO DAS SECOES DOS DEP. CLASSE I) REF DIEX NO 3035-ALMOX/S4/1O D SUP DE 09/11/2026. EMPH ATE 48H. PRB DETAORC.",
       "movimentacoes": [
@@ -223887,7 +223977,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 138915.0,
       "val_reduzido": 0.0,
       "saldo_tela": 20.54,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "IMEDIATO",
       "obj": "(040584-1O D SUP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL, BOINA PRETA, CFM SOL DIEX NO 28737-DIVMATINT/CSUP/COLOG, EM 12 NOV 26. EMPH IMEDIATO.",
       "movimentacoes": [
@@ -224018,7 +224108,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 14000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 14000.0,
-      "dias_tela": 9,
+      "dias_tela": 10,
       "prazo": "20/11/2026",
       "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (AQUISICAO DE UM EVAPORADOR ROTATIVO DA MARCA SOLA) REF DIEX NO 2766-LIAB/1O D SUP DE 14/10/2026. EMPH ATE 48H. PRB DETAORC.",
       "movimentacoes": [
@@ -225792,7 +225882,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 600000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 71.96,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "30/09/2026",
       "obj": "ATENDE DESP COM AQS SUP CLASSE VIII PÃO EFETIVO ISENTO DAS OM NO 2 SEM 2026 AMPARO NA PORTARIA DGPCEX NR 419, DE 07 DE NOVEMBRO DE 2022. EMPENHAR ATE 30SET. LIQUIDACAO ATE 30NOV.",
       "movimentacoes": [
@@ -235798,11 +235888,11 @@ const DASHBOARD_DATA = {
       "cred": 763018.8
     },
     {
-      "data": "28/11",
-      "prov": 54855917.54,
+      "data": "29/11",
+      "prov": 54855917.36,
       "emp": 54661823.94,
       "liq": 32156429.22,
-      "pag": 31358063.81,
+      "pag": 31358085.61,
       "cred": 102572.44
     }
   ],
@@ -241786,7 +241876,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000320",
@@ -241800,7 +241890,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000321",
@@ -241814,7 +241904,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000322",
@@ -241828,7 +241918,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000323",
@@ -241842,7 +241932,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000141",
@@ -242206,7 +242296,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000315",
@@ -242220,7 +242310,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000316",
@@ -242234,7 +242324,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000317",
@@ -242248,7 +242338,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000318",
@@ -242262,7 +242352,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000139",
@@ -244810,7 +244900,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000291",
@@ -244824,7 +244914,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000292",
@@ -244838,7 +244928,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000293",
@@ -244852,7 +244942,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000112",
@@ -246070,7 +246160,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000282",
@@ -246084,7 +246174,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000283",
@@ -246098,7 +246188,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000284",
@@ -246112,7 +246202,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000285",
@@ -246140,7 +246230,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000287",
@@ -252118,7 +252208,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000207",
@@ -252132,7 +252222,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000028",
@@ -252440,7 +252530,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000204",
@@ -252454,7 +252544,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000205",
@@ -252468,7 +252558,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000099",
@@ -252692,7 +252782,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000191",
@@ -252706,7 +252796,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000192",
@@ -252720,7 +252810,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000193",
@@ -252734,7 +252824,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000194",
@@ -252748,7 +252838,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000195",
@@ -252762,7 +252852,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000196",
@@ -252776,7 +252866,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000197",
@@ -252790,7 +252880,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000198",
@@ -252804,7 +252894,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000199",
@@ -252818,7 +252908,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000200",
@@ -252832,7 +252922,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000201",
@@ -252846,7 +252936,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000202",
@@ -252860,7 +252950,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC412145",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000101",
@@ -261120,7 +261210,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000039",
@@ -262996,7 +263086,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000145",
@@ -263010,7 +263100,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000146",
@@ -263024,7 +263114,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000147",
@@ -263038,7 +263128,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000148",
@@ -263052,7 +263142,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000232",
@@ -263850,7 +263940,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000137",
@@ -263864,7 +263954,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000138",
@@ -263878,7 +263968,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000139",
@@ -263892,7 +263982,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000140",
@@ -263906,7 +263996,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000142",
@@ -264844,7 +264934,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000133",
@@ -264858,7 +264948,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000134",
@@ -264872,7 +264962,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000135",
@@ -264886,7 +264976,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000023",
@@ -276296,7 +276386,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000037",
@@ -276310,7 +276400,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000038",
@@ -276324,7 +276414,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000039",
@@ -276338,7 +276428,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000040",
@@ -276352,7 +276442,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000041",
@@ -276366,7 +276456,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000042",
@@ -276380,7 +276470,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000043",
@@ -276394,7 +276484,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000044",
@@ -276408,7 +276498,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000045",
@@ -276422,7 +276512,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000046",
@@ -276436,7 +276526,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000047",
@@ -276450,7 +276540,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000048",
@@ -276464,7 +276554,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000049",
@@ -276478,7 +276568,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000050",
@@ -276492,7 +276582,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000015",
@@ -279348,7 +279438,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000024",
@@ -279362,7 +279452,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE400018",
@@ -279376,7 +279466,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000014",
@@ -279488,7 +279578,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC401536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 700429.53
+      "pago": 700451.33
     },
     {
       "ne": "2026NE000006",
