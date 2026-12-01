@@ -4,15 +4,15 @@ const DASHBOARD_DATA = {
     "posicaoData": "29/11/2026",
     "dataColetaHora": "16:24",
     "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "29/11/2026 às 18:27",
+    "atualizadoEm": "30/11/2026 às 21:09",
     "ultimaMovimentacao": "28/11/2026",
     "mesAtualNome": "Novembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
     "orgaoSuperior": "Comando Logístico (COLOG) / Base de Apoio Logístico",
     "statusGeral": "Execução Avançada (99.65% Empenhado)",
-    "diasAteEncerramento": 32,
-    "totalNEs": 3226,
-    "totalNEsAuditadas": 2709,
+    "diasAteEncerramento": 31,
+    "totalNEs": 3233,
+    "totalNEsAuditadas": 2716,
     "valorTotalEmpenhado": 54661823.94
   },
   "unidades": [
@@ -6912,7 +6912,17 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DIEX NR 1593, DE 26 DE NOVEMBRO DE 2026. FINALIDADE: ATENDER CERIMONIAL MILITAR - PASSAGEM DE COMANDO DA 111ª CIA AP MB. EMPENHAR IMEDIATAMENTE. SUBITENS CONFORME BT 30.411-01 - C SUP. PROIBIDO DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000367",
+          "dia": "27/11/2026",
+          "fav": "ROJAO COMERCIAL DE ALIMENTOS LTDA",
+          "doc": "17471773000159",
+          "val": 9600.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -23967,7 +23977,26 @@ const DASHBOARD_DATA = {
           "obj": "AQS DE PECAS E INSUMOS P/ MNT DE VBR CASCAVEL DO DECEX, EM PROL DA OPERACAO CROATUS II. RFR: DIEX 28706-CL IX BLD/ CMAT/COLOG. PRZ EMPH: 27 NOV 26"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000123",
+          "dia": "27/11/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 75188.94,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000124",
+          "dia": "27/11/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 74811.06,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -27364,7 +27393,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE COLEGIO VILA VALQUEIRE LTDA CNPJ 07099577000141 MENS OUTUBRO 26 SGT DANIEL CABRAL DOS SANTOS CPF 11517684722 BAR NR 09 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000125",
+          "dia": "27/11/2026",
+          "fav": "DANIEL CABRAL DOS SANTOS",
+          "doc": "11517684722",
+          "val": 1677.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -49799,7 +49838,17 @@ const DASHBOARD_DATA = {
           "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-ATENDER SERVICOS DE MANUTENCAO DE INSTALACOES DE APOIO LOGISTICO DA CIA C/BA AP LOG, CONFORME DIEX NO 1322-GP MAT/SEC CMDO/OM, DE 30 OUT 26. EMPH IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000495",
+          "dia": "27/11/2026",
+          "fav": "R L P COMERCIO E SERVICOS LTDA",
+          "doc": "14892351000169",
+          "val": 6702.27,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -135022,6 +135071,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000299",
+          "dia": "27/11/2026",
+          "fav": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+          "doc": "05340639000130",
+          "val": 600000.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -141531,7 +141589,17 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DIEX NR 1593, DE 26 DE NOVEMBRO DE 2026. FINALIDADE: ATENDER CERIMONIAL MILITAR - PASSAGEM DE COMANDO DA 111ª CIA AP MB. EMPENHAR IMEDIATAMENTE. SUBITENS CONFORME BT 30.411-01 - C SUP. PROIBIDO DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000367",
+          "dia": "27/11/2026",
+          "fav": "ROJAO COMERCIAL DE ALIMENTOS LTDA",
+          "doc": "17471773000159",
+          "val": 9600.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -157045,7 +157113,26 @@ const DASHBOARD_DATA = {
           "obj": "AQS DE PECAS E INSUMOS P/ MNT DE VBR CASCAVEL DO DECEX, EM PROL DA OPERACAO CROATUS II. RFR: DIEX 28706-CL IX BLD/ CMAT/COLOG. PRZ EMPH: 27 NOV 26"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000123",
+          "dia": "27/11/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 75188.94,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000124",
+          "dia": "27/11/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 74811.06,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -159931,7 +160018,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE COLEGIO VILA VALQUEIRE LTDA CNPJ 07099577000141 MENS OUTUBRO 26 SGT DANIEL CABRAL DOS SANTOS CPF 11517684722 BAR NR 09 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000125",
+          "dia": "27/11/2026",
+          "fav": "DANIEL CABRAL DOS SANTOS",
+          "doc": "11517684722",
+          "val": 1677.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -174449,7 +174546,17 @@ const DASHBOARD_DATA = {
           "obj": "(027318-CIA C BA AP LOG EX)C SUP-DMI-PLJ-ATENDER SERVICOS DE MANUTENCAO DE INSTALACOES DE APOIO LOGISTICO DA CIA C/BA AP LOG, CONFORME DIEX NO 1322-GP MAT/SEC CMDO/OM, DE 30 OUT 26. EMPH IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000495",
+          "dia": "27/11/2026",
+          "fav": "R L P COMERCIO E SERVICOS LTDA",
+          "doc": "14892351000169",
+          "val": 6702.27,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -232905,6 +233012,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000299",
+          "dia": "27/11/2026",
+          "fav": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+          "doc": "05340639000130",
+          "val": 600000.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -235900,9 +236016,9 @@ const DASHBOARD_DATA = {
     {
       "nome": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
       "cnpj": "33.739.848/0001-96",
-      "qtdNEs": 20,
+      "qtdNEs": 23,
       "omds": "BCMS, BMSA",
-      "val": 4834428.69
+      "val": 5434428.69
     },
     {
       "nome": "JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA",
@@ -236096,6 +236212,104 @@ const DASHBOARD_DATA = {
     }
   ],
   "todasNEs": [
+    {
+      "ne": "2026NE000495",
+      "ug": "160238",
+      "omSigla": "Ba Ap Log",
+      "credor": "R L P COMERCIO E SERVICOS LTDA",
+      "cnpj": "14892351000169",
+      "valor": 6702.27,
+      "data": "27/11/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC421372",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 13404.54
+    },
+    {
+      "ne": "2026NE000299",
+      "ug": "160321",
+      "omSigla": "ECT",
+      "credor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+      "cnpj": "05340639000130",
+      "valor": 600000.0,
+      "data": "27/11/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC420162",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 138659.38
+    },
+    {
+      "ne": "2026NE000367",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "ROJAO COMERCIAL DE ALIMENTOS LTDA",
+      "cnpj": "17471773000159",
+      "valor": 9600.0,
+      "data": "27/11/2026",
+      "processo": "212B",
+      "ncOrigem": "2026NC000980",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 5000.0
+    },
+    {
+      "ne": "2026NE000122",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "cnpj": "33739848000196",
+      "valor": 450000.0,
+      "data": "27/11/2026",
+      "processo": "21GN",
+      "ncOrigem": "2026NC000648",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 900000.0
+    },
+    {
+      "ne": "2026NE000123",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "cnpj": "33739848000196",
+      "valor": 75188.94,
+      "data": "27/11/2026",
+      "processo": "21GN",
+      "ncOrigem": "2026NC006489",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 150400.56
+    },
+    {
+      "ne": "2026NE000124",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "cnpj": "33739848000196",
+      "valor": 74811.06,
+      "data": "27/11/2026",
+      "processo": "21GN",
+      "ncOrigem": "2026NC006489",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 149622.12
+    },
+    {
+      "ne": "2026NE000125",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "DANIEL CABRAL DOS SANTOS",
+      "cnpj": "11517684722",
+      "valor": 1677.0,
+      "data": "27/11/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC440172",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 18573.7
+    },
     {
       "ne": "2026NE000487",
       "ug": "160238",
