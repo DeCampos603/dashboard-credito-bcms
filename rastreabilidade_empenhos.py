@@ -8,6 +8,7 @@ geração dos componentes visuais e scripts interativos alinhados 100% ao Design
 
 import os, sys, json, re, html, datetime, urllib.request, tempfile, shutil, time
 import openpyxl
+from ncs_ocultas import eh_nc_oculta
 
 DEFAULT_EMPENHOS_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSTGXyEQ2v4UYga0nkP7ypbyumOZd68m32UZwqVVQhx-bHBACkBSj7v4RiNWZydIQ/pub?output=xlsx"
 
@@ -159,7 +160,7 @@ def etl_empenhos(path, res_credito, todas_ncs_dict=None):
 
         for L in d.get("linhas", []):
             nc_raw = L.get("nc")
-            if not nc_raw: continue
+            if not nc_raw or eh_nc_oculta(nc_raw, cod): continue
             m = nc_pat.search(nc_raw)
             nc_code = m.group(1).upper() if m else nc_raw
             
@@ -192,7 +193,7 @@ def etl_empenhos(path, res_credito, todas_ncs_dict=None):
     for cod, d in res_credito.items():
         for L in d.get("linhas", []):
             nc_l = L.get("nc")
-            if nc_l and L.get("acao"):
+            if nc_l and not eh_nc_oculta(nc_l, cod) and L.get("acao"):
                 m_l = nc_pat.search(nc_l)
                 if m_l:
                     nc_to_acao[(cod, m_l.group(1).upper())] = L.get("acao")

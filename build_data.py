@@ -5,6 +5,7 @@ from pathlib import Path
 from collections import defaultdict
 
 from prazo_nc import resolver_prazo
+from ncs_ocultas import eh_nc_oculta
 
 def build(root_dir=None):
     if root_dir is None:
@@ -123,7 +124,7 @@ def build(root_dir=None):
 
     for k, v in ncdata.items():
         nc_code = v.get("nc")
-        if not nc_code: continue
+        if not nc_code or eh_nc_oculta(nc_code): continue
         short_nc = nc_code[-10:] if len(nc_code) >= 10 else nc_code
         om_key = k.split("_")[0]
         concedente_ug = nc_code[:6] if len(nc_code) >= 6 else ""
@@ -171,6 +172,8 @@ def build(root_dir=None):
     # Cruzar com teladata
     for k, v in teladata.items():
         nc_code = v.get("nc")
+        if not nc_code or eh_nc_oculta(nc_code, v.get("uasg")):
+            continue
         if nc_code in mapa_ncs:
             mapa_ncs[nc_code]["saldo_tela"] = float(v.get("v", 0.0))
             mapa_ncs[nc_code]["dias_tela"] = int(v.get("dias", 0))
@@ -224,6 +227,8 @@ def build(root_dir=None):
     for k, v in teladata.items():
         om_key = k.split("_")[0]
         nc_num = v.get("nc", "")
+        if eh_nc_oculta(nc_num, v.get("uasg")):
+            continue
         dias = int(v.get("dias", 0))
         val_disp = float(v.get("v", 0.0))
         
@@ -264,13 +269,30 @@ def build(root_dir=None):
 
     creditos_em_tela.sort(key=lambda x: x["v"], reverse=True)
 
-    # 3. Processar Resumo Diário de Movimentações
+    # 3. Processar Resumo Diário de Movimentações (com filtro defensivo contra NCs ocultas)
     resumo_diario = {}
     for k, v in daydata.items():
         om_key = k.split("_")[0]
+        ncs_orig = v.get("ncs") or []
+        ncs_visiveis = [row for row in ncs_orig if not (row and eh_nc_oculta(row[0]))]
+        if ncs_orig and not ncs_visiveis:
+            continue
+        if len(ncs_visiveis) != len(ncs_orig):
+            rec_cents = sum(int(round(float(r[3]) * 100)) for r in ncs_visiveis if float(r[3]) > 0)
+            red_cents = sum(int(round(float(r[3]) * 100)) for r in ncs_visiveis if float(r[3]) < 0)
+            day_item = {
+                **v,
+                "n": len(ncs_visiveis),
+                "rec": rec_cents / 100.0,
+                "red": red_cents / 100.0,
+                "liq": (rec_cents + red_cents) / 100.0,
+                "ncs": ncs_visiveis,
+            }
+        else:
+            day_item = v
         if om_key not in resumo_diario:
             resumo_diario[om_key] = []
-        resumo_diario[om_key].append(v)
+        resumo_diario[om_key].append(day_item)
 
     # 4. Unidades com Nomenclaturas Oficiais e Totais Dinâmicos
     om_definitions = [
@@ -651,6 +673,7 @@ function formatPercent(val) {
     chart_title_txt = f"Curva de Aceleração Orçamentária (Julho a {mes_atual_nome}/{hoje.year})"
     riscos_sub_txt = f"Análise preventiva de créditos parados, prazos críticos e risco de estorno no encerramento ({dias_restantes} dias)"
 
+    cache_ver = datetime.datetime.now(tz_br).strftime("%Y%m%d%H%M")
     for html_path in (ROOT / "site" / "index.html", ROOT / "prototipo-v3" / "index.html"):
         if html_path.exists():
             ht = html_path.read_text(encoding="utf-8")
@@ -675,6 +698,12 @@ function formatPercent(val) {
             ht = re.sub(
                 r'(<p\s+id="riscos-subtitle"[^>]*>).*?(</p>)',
                 rf'\g<1>{riscos_sub_txt}\2',
+                ht,
+                count=1
+            )
+            ht = re.sub(
+                r'(<script\s+src="dashboard-data\.js)(?:\?v=[^"]*)?(")',
+                rf'\g<1>?v={cache_ver}\2',
                 ht,
                 count=1
             )

@@ -1,0 +1,25 @@
+{
+  "descricao": "Notas de Crédito ocultadas das visões de histórico, resumo diário, mapa de NCs e detalhamento de células do dashboard, preservando os totais oficiais consolidados do SIAFI.",
+  "ncs": [
+    {
+      "nc": "160073000012026NC020729",
+      "ug_favorecida": "160329",
+      "motivo": "Crédito BCMS (~R$ 55 mil recolhidos em 02/12/2026) — concessão original (+R$ 56.250,00)"
+    },
+    {
+      "nc": "160329000012026NC000102",
+      "ug_favorecida": "160329",
+      "motivo": "Crédito BCMS (~R$ 55 mil recolhidos em 02/12/2026) — detalhamento ND 339000->339030 (±R$ 56.250,00)"
+    },
+    {
+      "nc": "160329000012026NC000118",
+      "ug_favorecida": "160329",
+      "motivo": "Crédito BCMS (~R$ 55 mil recolhidos em 02/12/2026) — detalhamento ND 339030->339000 para recolhimento (±R$ 55.725,70)"
+    },
+    {
+      "nc": "160073000012026NC023761",
+      "ug_favorecida": "160329",
+      "motivo": "Crédito BCMS (~R$ 55 mil recolhidos em 02/12/2026) — recolhimento/anulação (-R$ 55.725,70)"
+    }
+  ]
+}

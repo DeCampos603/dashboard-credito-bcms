@@ -36,6 +36,7 @@ from rastreabilidade_empenhos import (
     DEFAULT_EMPENHOS_URL, baixar_empenhos, etl_empenhos,
     secao_rastreabilidade_empenhos, CSS_RASTREIO, JS_RASTREIO
 )
+from ncs_ocultas import eh_nc_oculta
 
 HDR_ROW, DATA_ROW = 8, 9
 # Manifesto das OMDS da Ba Ap Log — cada OM = par OGU (16xxxx) + FEx (167xxx).
@@ -463,6 +464,8 @@ def anotar_trocas_nd(res):
         entradas = {}
         entradas_acao_pi = {}
         for L in linhas:
+            if eh_nc_oculta(L.get("nc"), cod):
+                continue
             if (L["cred"] > 0.005 or L.get("prov", 0.0) > 0.005 or (L["cred"] + L.get("emp", 0.0)) > 0.005) and L["nc"]:
                 entradas.setdefault((L["acao"], L["pi"], L["nd"]), []).append(L)
                 entradas_acao_pi.setdefault((L["acao"], L["pi"]), []).append(L)
@@ -1065,7 +1068,7 @@ def conteudo_unidade(res, hist, data_str, periodo, u, u_hist_items=None):
             soma_centavos = 0.0
             prazos_positivos = []
             for L in linhas_cel:
-                if not L.get("nc") or str(L["nc"]).strip() == '-9':
+                if not L.get("nc") or str(L["nc"]).strip() == '-9' or eh_nc_oculta(L.get("nc"), uasg):
                     continue
                 v_nc = round(L.get("prov") or L.get("cred", 0.0), 2)
                 op_nome = L["op"]
@@ -1131,7 +1134,7 @@ def conteudo_unidade(res, hist, data_str, periodo, u, u_hist_items=None):
     movs = []
     for cod, _ in ALVOS:
         for L in res[cod]["linhas"]:
-            if not L["nc"]:
+            if not L["nc"] or eh_nc_oculta(L["nc"], cod):
                 continue
             try:
                 dd, mm, yy = L.get("dia", "").split("/")
@@ -1220,6 +1223,8 @@ def conteudo_unidade(res, hist, data_str, periodo, u, u_hist_items=None):
     rec_por_cel = {}
     for cod, _ in ALVOS:
         for L in res[cod]["linhas"]:
+            if eh_nc_oculta(L.get("nc"), cod):
+                continue
             if L["cred"] > 0 and L.get("dia"):
                 try:
                     dd, mm, yy = L["dia"].split("/"); dt = datetime.date(int(yy), int(mm), int(dd))
@@ -1955,7 +1960,7 @@ def secao_historico_ncs(res, hist, data_str, periodo):
         fonte_tipo = "OGU" if cod.startswith("160") else "FEx"
         for L in d["linhas"]:
             nc = L.get("nc")
-            if not nc:
+            if not nc or eh_nc_oculta(nc, cod):
                 continue
             key = (nc, cod)
             if key not in todas_ncs:

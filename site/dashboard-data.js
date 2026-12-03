@@ -2,9 +2,9 @@ const DASHBOARD_DATA = {
   "meta": {
     "exercicio": "2026",
     "posicaoData": "03/12/2026",
-    "dataColetaHora": "08:15",
-    "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "03/12/2026 às 13:04",
+    "dataColetaHora": "15:27",
+    "dataColetaFonte": "data de modificação do arquivo local",
+    "atualizadoEm": "03/12/2026 às 15:30",
     "ultimaMovimentacao": "02/12/2026",
     "mesAtualNome": "Dezembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
@@ -1234,10 +1234,10 @@ const DASHBOARD_DATA = {
     "BCMS": [
       {
         "d": "02/12/2026",
-        "n": 6,
-        "rec": 428228.72,
-        "red": -111452.42,
-        "liq": 316776.3,
+        "n": 3,
+        "rec": 372503.02,
+        "red": -1.02,
+        "liq": 372502.0,
         "ncs": [
           [
             "160504000012026NC423361",
@@ -1245,13 +1245,6 @@ const DASHBOARD_DATA = {
             "DESCENTRALIZACAO DE CREDITO",
             372503.02,
             "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO"
-          ],
-          [
-            "160329000012026NC000118",
-            "160",
-            "DETALHAMENTO DE CREDITO",
-            55725.7,
-            "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
           ],
           [
             "167503000012026NC006701",
@@ -1266,20 +1259,6 @@ const DASHBOARD_DATA = {
             "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
             -0.8,
             "CMAT-MOTO ? RECOLHIMENTO DE SALDO RESIDUAL."
-          ],
-          [
-            "160073000012026NC023761",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -55725.7,
-            "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26."
-          ],
-          [
-            "160329000012026NC000118",
-            "160",
-            "DETALHAMENTO DE CREDITO",
-            -55725.7,
-            "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
           ]
         ]
       },
@@ -5344,43 +5323,6 @@ const DASHBOARD_DATA = {
         "trecho": "EMPENHO IMEDIATO"
       }
     },
-    "160073000012026NC020729": {
-      "nc": "160073000012026NC020729",
-      "short_nc": "26NC020729",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160073",
-      "concedente_nome": "SGS / DGO - Diretoria de Gestão Orçamentária",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DESCENTRALIZACAO DE CREDITO",
-      "dia": "23/10/2026",
-      "val_alocado": 56250.0,
-      "val_reduzido": 0.0,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "IMEDIATO",
-      "obj": "ATENDE AQUISICAO DE DE MATERIAL DE CONSUMO PARA BCMS . DIEX Nº 4853-E4/CHEM/CMDO AD1.EMPENHO IMEDIATO. ATENTAR PARA AS ORIENTACOES CONTIDAS NA DIRETRIZ PARA O ENCERRAMENTO DO EXERCICIO FINANCEIRO DE 2026. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO.",
-      "movimentacoes": [
-        {
-          "dia": "23/10/2026",
-          "op": "DESCENTRALIZACAO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": 56250.0,
-          "obj": "ATENDE AQUISICAO DE DE MATERIAL DE CONSUMO PARA BCMS . DIEX Nº 4853-E4/CHEM/CMDO AD1.EMPENHO IMEDIATO. ATENTAR PARA AS ORIENTACOES CONTIDAS NA DIRETRIZ PARA O ENCERRAMENTO DO EXERCICIO FINANCEIRO DE 2026. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "empenho",
-        "fonte": "descrição da NC (SIAFI)",
-        "regra": "imediato (texto da NC)",
-        "trecho": "EMPENHO IMEDIATO"
-      }
-    },
     "160073000012026NC020858": {
       "nc": "160073000012026NC020858",
       "short_nc": "26NC020858",
@@ -5636,43 +5578,6 @@ const DASHBOARD_DATA = {
           "nd": "339000",
           "ndn": "APLICACOES DIRETAS",
           "val": -0.08,
-          "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
-    "160073000012026NC023761": {
-      "nc": "160073000012026NC023761",
-      "short_nc": "26NC023761",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160073",
-      "concedente_nome": "SGS / DGO - Diretoria de Gestão Orçamentária",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-      "dia": "02/12/2026",
-      "val_alocado": 0.0,
-      "val_reduzido": 55725.7,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26.",
-      "movimentacoes": [
-        {
-          "dia": "02/12/2026",
-          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": -55725.7,
           "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26."
         }
       ],
@@ -13643,51 +13548,6 @@ const DASHBOARD_DATA = {
         "trecho": ""
       }
     },
-    "160329000012026NC000102": {
-      "nc": "160329000012026NC000102",
-      "short_nc": "26NC000102",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160329",
-      "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DETALHAMENTO DE CREDITO",
-      "dia": "05/11/2026",
-      "val_alocado": 56250.0,
-      "val_reduzido": 56250.0,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "ALTERACAO DE ND.",
-      "movimentacoes": [
-        {
-          "dia": "05/11/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": -56250.0,
-          "obj": "ALTERACAO DE ND."
-        },
-        {
-          "dia": "05/11/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339030",
-          "ndn": "MATERIAL DE CONSUMO",
-          "val": 56250.0,
-          "obj": "ALTERACAO DE ND."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
     "160329000012026NC000103": {
       "nc": "160329000012026NC000103",
       "short_nc": "26NC000103",
@@ -14439,51 +14299,6 @@ const DASHBOARD_DATA = {
           "ndn": "MATERIAL DE CONSUMO",
           "val": 0.08,
           "obj": "MUDANCA DE ND PARA RECOLHIMENTO"
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
-    "160329000012026NC000118": {
-      "nc": "160329000012026NC000118",
-      "short_nc": "26NC000118",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160329",
-      "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DETALHAMENTO DE CREDITO",
-      "dia": "02/12/2026",
-      "val_alocado": 55725.7,
-      "val_reduzido": 55725.7,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND",
-      "movimentacoes": [
-        {
-          "dia": "02/12/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": 55725.7,
-          "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
-        },
-        {
-          "dia": "02/12/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339030",
-          "ndn": "MATERIAL DE CONSUMO",
-          "val": -55725.7,
-          "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
         }
       ],
       "nes": [],
@@ -145165,43 +144980,6 @@ const DASHBOARD_DATA = {
         "trecho": "EMPENHO IMEDIATO"
       }
     },
-    "26NC020729": {
-      "nc": "160073000012026NC020729",
-      "short_nc": "26NC020729",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160073",
-      "concedente_nome": "SGS / DGO - Diretoria de Gestão Orçamentária",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DESCENTRALIZACAO DE CREDITO",
-      "dia": "23/10/2026",
-      "val_alocado": 56250.0,
-      "val_reduzido": 0.0,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "IMEDIATO",
-      "obj": "ATENDE AQUISICAO DE DE MATERIAL DE CONSUMO PARA BCMS . DIEX Nº 4853-E4/CHEM/CMDO AD1.EMPENHO IMEDIATO. ATENTAR PARA AS ORIENTACOES CONTIDAS NA DIRETRIZ PARA O ENCERRAMENTO DO EXERCICIO FINANCEIRO DE 2026. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO.",
-      "movimentacoes": [
-        {
-          "dia": "23/10/2026",
-          "op": "DESCENTRALIZACAO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": 56250.0,
-          "obj": "ATENDE AQUISICAO DE DE MATERIAL DE CONSUMO PARA BCMS . DIEX Nº 4853-E4/CHEM/CMDO AD1.EMPENHO IMEDIATO. ATENTAR PARA AS ORIENTACOES CONTIDAS NA DIRETRIZ PARA O ENCERRAMENTO DO EXERCICIO FINANCEIRO DE 2026. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "empenho",
-        "fonte": "descrição da NC (SIAFI)",
-        "regra": "imediato (texto da NC)",
-        "trecho": "EMPENHO IMEDIATO"
-      }
-    },
     "26NC020858": {
       "nc": "160073000012026NC020858",
       "short_nc": "26NC020858",
@@ -145457,43 +145235,6 @@ const DASHBOARD_DATA = {
           "nd": "339000",
           "ndn": "APLICACOES DIRETAS",
           "val": -0.08,
-          "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
-    "26NC023761": {
-      "nc": "160073000012026NC023761",
-      "short_nc": "26NC023761",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160073",
-      "concedente_nome": "SGS / DGO - Diretoria de Gestão Orçamentária",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-      "dia": "02/12/2026",
-      "val_alocado": 0.0,
-      "val_reduzido": 55725.7,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26.",
-      "movimentacoes": [
-        {
-          "dia": "02/12/2026",
-          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": -55725.7,
           "obj": "RECOLHIMENTO DE CREDITO PARA FINS DE REMANEJAMENTO, CONFORME DIEX Nº 3576-SGS/SDIR/DIR, 10 NOV 26."
         }
       ],
@@ -153118,51 +152859,6 @@ const DASHBOARD_DATA = {
         "trecho": ""
       }
     },
-    "26NC000102": {
-      "nc": "160329000012026NC000102",
-      "short_nc": "26NC000102",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160329",
-      "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DETALHAMENTO DE CREDITO",
-      "dia": "05/11/2026",
-      "val_alocado": 56250.0,
-      "val_reduzido": 56250.0,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "ALTERACAO DE ND.",
-      "movimentacoes": [
-        {
-          "dia": "05/11/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": -56250.0,
-          "obj": "ALTERACAO DE ND."
-        },
-        {
-          "dia": "05/11/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339030",
-          "ndn": "MATERIAL DE CONSUMO",
-          "val": 56250.0,
-          "obj": "ALTERACAO DE ND."
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
     "26NC000103": {
       "nc": "160329000012026NC000103",
       "short_nc": "26NC000103",
@@ -153859,51 +153555,6 @@ const DASHBOARD_DATA = {
           "ndn": "MATERIAL DE CONSUMO",
           "val": 0.08,
           "obj": "MUDANCA DE ND PARA RECOLHIMENTO"
-        }
-      ],
-      "nes": [],
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      }
-    },
-    "26NC000118": {
-      "nc": "160329000012026NC000118",
-      "short_nc": "26NC000118",
-      "om": "BCMS",
-      "ug": "160",
-      "concedente_ug": "160329",
-      "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
-      "acao": "2000",
-      "pi": "I3DAFUNSUPL",
-      "nd": "339000",
-      "ndn": "APLICACOES DIRETAS",
-      "op_principal": "DETALHAMENTO DE CREDITO",
-      "dia": "02/12/2026",
-      "val_alocado": 55725.7,
-      "val_reduzido": 55725.7,
-      "saldo_tela": 0.0,
-      "dias_tela": 0,
-      "prazo": "Não informado na NC",
-      "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND",
-      "movimentacoes": [
-        {
-          "dia": "02/12/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339000",
-          "ndn": "APLICACOES DIRETAS",
-          "val": 55725.7,
-          "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
-        },
-        {
-          "dia": "02/12/2026",
-          "op": "DETALHAMENTO DE CREDITO",
-          "nd": "339030",
-          "ndn": "MATERIAL DE CONSUMO",
-          "val": -55725.7,
-          "obj": "DETALHAMENTO DE CREDITO PARA MUDANCA DE ND"
         }
       ],
       "nes": [],
@@ -169450,6 +169101,88 @@ const DASHBOARD_DATA = {
         "fonte": "",
         "regra": "texto da NC sem prazo",
         "trecho": ""
+      }
+    },
+    "26NC000102": {
+      "nc": "160238000012026NC000102",
+      "short_nc": "26NC000102",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "20X7",
+      "pi": "OCS90008000",
+      "nd": "339015",
+      "ndn": "DIARIAS - PESSOAL MILITAR",
+      "op_principal": "DETALHAMENTO DE CREDITO",
+      "dia": "21/07/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 0.0,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "IMEDIATO",
+      "obj": "EXC PERSEU-REU PCP PLJ E 3º REC-BA AP LOG EX-PASSAGENS E DIARIA. EMPENHO IMEDIATO. ESSA UG NAO DEVE ALT ND/UGR.ATENDE DIEX NR 6442 DPG/CH PREP F TER/COTER, DE 18JUN 26",
+      "movimentacoes": [
+        {
+          "dia": "21/07/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339015",
+          "ndn": "DIARIAS - PESSOAL MILITAR",
+          "val": 0.0,
+          "obj": "EXC PERSEU-REU PCP PLJ E 3º REC-BA AP LOG EX-PASSAGENS E DIARIA. EMPENHO IMEDIATO. ESSA UG NAO DEVE ALT ND/UGR.ATENDE DIEX NR 6442 DPG/CH PREP F TER/COTER, DE 18JUN 26"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "empenho",
+        "fonte": "descrição da NC (SIAFI)",
+        "regra": "imediato (texto da NC)",
+        "trecho": "EMPENHO IMEDIATO"
+      }
+    },
+    "26NC000118": {
+      "nc": "160238000012026NC000118",
+      "short_nc": "26NC000118",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "2865",
+      "pi": "E6MIPLJBIDS",
+      "nd": "339030",
+      "ndn": "MATERIAL DE CONSUMO",
+      "op_principal": "DETALHAMENTO DE CREDITO",
+      "dia": "07/08/2026",
+      "val_alocado": 3000.0,
+      "val_reduzido": 3000.0,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "31/05/2026",
+      "obj": "(059188-H CMP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL DE BIDS, CFM PEDIDOSAPROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26",
+      "movimentacoes": [
+        {
+          "dia": "07/08/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": 3000.0,
+          "obj": "(059188-H CMP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL DE BIDS, CFM PEDIDOSAPROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26"
+        },
+        {
+          "dia": "07/08/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339039",
+          "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+          "val": -3000.0,
+          "obj": "(059188-H CMP)C SUP-DMI-PLJ-RECURSO PARA ATENDER AQS DE MATERIAL DE BIDS, CFM PEDIDOSAPROVADOS NO PDR LOG 2026. POR ORDEM DO CMT LOG, EMPH ATE 31 MAIO 26"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "empenho",
+        "fonte": "descrição da NC (SIAFI)",
+        "regra": "data explícita na NC",
+        "trecho": "EMPH ATE 31 MAIO 26"
       }
     },
     "26NC000119": {

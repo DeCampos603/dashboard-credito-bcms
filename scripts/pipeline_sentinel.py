@@ -126,7 +126,47 @@ def auditar_pipeline() -> None:
     saldo_baaplog = sum(float(c.get("d", 0.0) or 0.0) for c in baaplog_aman)
     print(f"✓ Alvo Ba Ap Log E5MBPDRDEGE validado: NC 417751 (R$ {val_nc_baaplog:,.2f}) indexada com sucesso (Saldo Disp atual: R$ {saldo_baaplog:,.2f})")
 
-    # 5. Validação de Metadados de Geração
+    # 5. Auditoria de NCs Ocultadas (garantia de zero vazamento no histórico e painel)
+    if str(base_dir) not in sys.path:
+        sys.path.insert(0, str(base_dir))
+    from ncs_ocultas import carregar_ncs_ocultas, eh_nc_oculta
+
+    regras_ocultas = carregar_ncs_ocultas()
+    if regras_ocultas:
+        vazamentos = []
+        for nid, nv in data.get("ncdata", {}).items():
+            if eh_nc_oculta(nv.get("nc"), regras=regras_ocultas):
+                vazamentos.append(f"data.json:ncdata[{nid}]={nv.get('nc')}")
+        for dk, dv in data.get("daydata", {}).items():
+            for row in dv.get("ncs", []):
+                if row and eh_nc_oculta(row[0], regras=regras_ocultas):
+                    vazamentos.append(f"data.json:daydata[{dk}]={row[0]}")
+        for tid, tv in data.get("teladata", {}).items():
+            if eh_nc_oculta(tv.get("nc"), tv.get("uasg"), regras=regras_ocultas):
+                vazamentos.append(f"data.json:teladata[{tid}]={tv.get('nc')}")
+        for it in data.get("histdata", {}).get("items", []):
+            if eh_nc_oculta(it.get("nc"), it.get("fav_cod"), regras=regras_ocultas):
+                vazamentos.append(f"data.json:histdata[{it.get('hid')}]={it.get('nc')}")
+        for cid, cv in celulas.items():
+            for row in cv.get("ncs", []):
+                if row and eh_nc_oculta(row[0], cv.get("uasg"), regras=regras_ocultas):
+                    vazamentos.append(f"data.json:celulas[{cid}]={row[0]}")
+
+        js_bundle_path = base_dir / "site" / "dashboard-data.js"
+        if js_bundle_path.exists():
+            js_txt = js_bundle_path.read_text(encoding="utf-8")
+            for rule_nc, _ in regras_ocultas:
+                if rule_nc in js_txt:
+                    vazamentos.append(f"site/dashboard-data.js contém {rule_nc}")
+
+        if vazamentos:
+            print("[ERRO DE SIGILO/OCULTAÇÃO] NC(s) configurada(s) em data/ncs_ocultas.json vazaram para a saída:")
+            for v in vazamentos[:20]:
+                print(f"  - {v}")
+            sys.exit(1)
+        print(f"✓ Filtro de NCs Ocultadas validado: {len(regras_ocultas)} NC(s) suprimidas com zero vazamentos")
+
+    # 6. Validação de Metadados de Geração
     meta = data.get("metadata", {})
     gerado_em = meta.get("gerado_em", "")
     print(f"\n✓ Metadados: Gerado em '{gerado_em}', Período: '{meta.get('periodo', '')}'")
