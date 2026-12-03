@@ -2,9 +2,9 @@ const DASHBOARD_DATA = {
   "meta": {
     "exercicio": "2026",
     "posicaoData": "03/12/2026",
-    "dataColetaHora": "15:27",
-    "dataColetaFonte": "data de modificação do arquivo local",
-    "atualizadoEm": "03/12/2026 às 15:30",
+    "dataColetaHora": "08:15",
+    "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
+    "atualizadoEm": "03/12/2026 às 15:32",
     "ultimaMovimentacao": "02/12/2026",
     "mesAtualNome": "Dezembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
