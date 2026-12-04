@@ -1,19 +1,19 @@
 const DASHBOARD_DATA = {
   "meta": {
     "exercicio": "2026",
-    "posicaoData": "03/12/2026",
-    "dataColetaHora": "08:15",
+    "posicaoData": "04/12/2026",
+    "dataColetaHora": "07:36",
     "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "03/12/2026 às 15:32",
-    "ultimaMovimentacao": "02/12/2026",
+    "atualizadoEm": "04/12/2026 às 16:47",
+    "ultimaMovimentacao": "03/12/2026",
     "mesAtualNome": "Dezembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
     "orgaoSuperior": "Comando Logístico (COLOG) / Base de Apoio Logístico",
-    "statusGeral": "Execução Avançada (99.79% Empenhado)",
-    "diasAteEncerramento": 28,
-    "totalNEs": 3309,
-    "totalNEsAuditadas": 2728,
-    "valorTotalEmpenhado": 55872119.13
+    "statusGeral": "Execução Avançada (99.82% Empenhado)",
+    "diasAteEncerramento": 27,
+    "totalNEs": 3403,
+    "totalNEsAuditadas": 2820,
+    "valorTotalEmpenhado": 55889976.17
   },
   "unidades": [
     {
@@ -26,15 +26,15 @@ const DASHBOARD_DATA = {
       "ugs": [
         "Consolidado Geral (12 UGs)"
       ],
-      "prov": 55989877.11,
-      "emp": 55872119.13,
-      "liq": 32862409.67,
-      "pag": 32025779.25,
-      "cred": 26237.0,
+      "prov": 55989783.49,
+      "emp": 55889976.17,
+      "liq": 33341278.66,
+      "pag": 32120617.52,
+      "cred": 8286.34,
       "conc": 0.0,
-      "taxaEmpenho": 99.79,
-      "taxaLiquidacao": 58.82,
-      "taxaPagamento": 97.45
+      "taxaEmpenho": 99.82,
+      "taxaLiquidacao": 59.66,
+      "taxaPagamento": 96.34
     },
     {
       "id": "BCMS",
@@ -47,30 +47,30 @@ const DASHBOARD_DATA = {
         "160329 (Ordinário)",
         "167329 (Saúde)"
       ],
-      "prov": 13207500.03,
+      "prov": 13207494.44,
       "emp": 13206988.03,
-      "liq": 6486686.32,
+      "liq": 6524140.23,
       "pag": 6326386.13,
-      "cred": 512.0,
+      "cred": 506.41,
       "conc": 0.0,
       "taxaEmpenho": 100.0,
-      "taxaLiquidacao": 49.12,
-      "taxaPagamento": 97.53,
+      "taxaLiquidacao": 49.4,
+      "taxaPagamento": 96.97,
       "sub": {
         "ordinario": {
           "ug": "160329",
-          "prov": 10132533.03,
+          "prov": 10132527.44,
           "emp": 10132511.21,
-          "liq": 5344503.87,
+          "liq": 5381704.28,
           "pag": 5197620.48,
-          "cred": 21.82,
+          "cred": 16.23,
           "taxaEmp": 100.0
         },
         "saude": {
           "ug": "167329",
           "prov": 3074967.0,
           "emp": 3074476.82,
-          "liq": 1142182.45,
+          "liq": 1142435.95,
           "pag": 1128765.65,
           "cred": 490.18,
           "taxaEmp": 99.98
@@ -88,30 +88,30 @@ const DASHBOARD_DATA = {
         "160238 (Ordinário)",
         "167238 (Saúde)"
       ],
-      "prov": 5136710.69,
-      "emp": 5024889.79,
-      "liq": 2917667.98,
-      "pag": 2790951.23,
-      "cred": 20299.92,
+      "prov": 5136705.14,
+      "emp": 5042746.83,
+      "liq": 2993776.25,
+      "pag": 2801874.83,
+      "cred": 2437.33,
       "conc": 0.0,
-      "taxaEmpenho": 97.82,
-      "taxaLiquidacao": 58.06,
-      "taxaPagamento": 95.66,
+      "taxaEmpenho": 98.17,
+      "taxaLiquidacao": 59.37,
+      "taxaPagamento": 93.59,
       "sub": {
         "ordinario": {
           "ug": "160238",
-          "prov": 4495193.59,
-          "emp": 4384882.23,
-          "liq": 2515521.14,
-          "pag": 2390760.99,
-          "cred": 18790.38,
-          "taxaEmp": 97.55
+          "prov": 4495188.04,
+          "emp": 4402739.27,
+          "liq": 2568551.41,
+          "pag": 2401684.59,
+          "cred": 927.79,
+          "taxaEmp": 97.94
         },
         "saude": {
           "ug": "167238",
           "prov": 641517.1,
           "emp": 640007.56,
-          "liq": 402146.84,
+          "liq": 425224.84,
           "pag": 400190.24,
           "cred": 1509.54,
           "taxaEmp": 99.76
@@ -129,32 +129,32 @@ const DASHBOARD_DATA = {
         "160246 (Ordinário)",
         "167246 (Saúde)"
       ],
-      "prov": 3940417.58,
+      "prov": 3940417.1,
       "emp": 3940087.25,
-      "liq": 2747057.58,
-      "pag": 2681969.05,
-      "cred": 330.33,
+      "liq": 2798899.17,
+      "pag": 2701633.36,
+      "cred": 329.85,
       "conc": 0.0,
       "taxaEmpenho": 99.99,
-      "taxaLiquidacao": 69.72,
-      "taxaPagamento": 97.63,
+      "taxaLiquidacao": 71.04,
+      "taxaPagamento": 96.52,
       "sub": {
         "ordinario": {
           "ug": "160246",
           "prov": 3667447.02,
           "emp": 3667352.02,
-          "liq": 2518167.14,
+          "liq": 2568905.89,
           "pag": 2473842.42,
           "cred": 95.0,
           "taxaEmp": 100.0
         },
         "saude": {
           "ug": "167246",
-          "prov": 272970.56,
+          "prov": 272970.08,
           "emp": 272735.23,
-          "liq": 228890.44,
-          "pag": 208126.63,
-          "cred": 235.33,
+          "liq": 229993.28,
+          "pag": 227790.94,
+          "cred": 234.85,
           "taxaEmp": 99.91
         }
       }
@@ -170,33 +170,33 @@ const DASHBOARD_DATA = {
         "160304 (Ordinário)",
         "167304 (Saúde)"
       ],
-      "prov": 6101407.7,
+      "prov": 6101325.7,
       "emp": 6097823.94,
-      "liq": 3528034.01,
+      "liq": 3541888.44,
       "pag": 3468120.0,
-      "cred": 3583.76,
+      "cred": 3501.76,
       "conc": 0.0,
       "taxaEmpenho": 99.94,
-      "taxaLiquidacao": 57.86,
-      "taxaPagamento": 98.3,
+      "taxaLiquidacao": 58.08,
+      "taxaPagamento": 97.92,
       "sub": {
         "ordinario": {
           "ug": "160304",
           "prov": 4796835.96,
           "emp": 4796769.25,
-          "liq": 3282752.49,
+          "liq": 3292685.33,
           "pag": 3223450.21,
           "cred": 66.71,
           "taxaEmp": 100.0
         },
         "saude": {
           "ug": "167304",
-          "prov": 1304571.74,
+          "prov": 1304489.74,
           "emp": 1301054.69,
-          "liq": 245281.52,
+          "liq": 249203.11,
           "pag": 244669.79,
-          "cred": 3517.05,
-          "taxaEmp": 99.73
+          "cred": 3435.05,
+          "taxaEmp": 99.74
         }
       }
     },
@@ -213,19 +213,19 @@ const DASHBOARD_DATA = {
       ],
       "prov": 21177462.09,
       "emp": 21175955.29,
-      "liq": 12159038.0,
+      "liq": 12458648.79,
       "pag": 11803467.57,
       "cred": 1506.8,
       "conc": 0.0,
       "taxaEmpenho": 99.99,
-      "taxaLiquidacao": 57.42,
-      "taxaPagamento": 97.08,
+      "taxaLiquidacao": 58.83,
+      "taxaPagamento": 94.74,
       "sub": {
         "ordinario": {
           "ug": "160307",
           "prov": 19200120.56,
           "emp": 19200085.72,
-          "liq": 10487839.62,
+          "liq": 10786096.91,
           "pag": 10132269.19,
           "cred": 34.84,
           "taxaEmp": 100.0
@@ -234,7 +234,7 @@ const DASHBOARD_DATA = {
           "ug": "167307",
           "prov": 1977341.53,
           "emp": 1975869.57,
-          "liq": 1671198.38,
+          "liq": 1672551.88,
           "pag": 1671198.38,
           "cred": 1471.96,
           "taxaEmp": 99.93
@@ -255,19 +255,19 @@ const DASHBOARD_DATA = {
       "prov": 6426379.02,
       "emp": 6426374.83,
       "liq": 5023925.78,
-      "pag": 4954885.27,
+      "pag": 5019135.63,
       "cred": 4.19,
       "conc": 0.0,
       "taxaEmpenho": 100.0,
       "taxaLiquidacao": 78.18,
-      "taxaPagamento": 98.63,
+      "taxaPagamento": 99.9,
       "sub": {
         "ordinario": {
           "ug": "160321",
           "prov": 6380296.04,
           "emp": 6380296.04,
           "liq": 4998569.11,
-          "pag": 4932462.65,
+          "pag": 4996713.01,
           "cred": 0.0,
           "taxaEmp": 100.0
         },
@@ -285,33 +285,6 @@ const DASHBOARD_DATA = {
   ],
   "creditosEmTela": [
     {
-      "id": "BAAPLOG_t7",
-      "om": "BAAPLOG",
-      "nc": "160505000012026NC443490",
-      "uasg": "160238",
-      "u": "160",
-      "nd": "339093",
-      "ndnome": "INDENIZACOES E RESTITUICOES",
-      "pi": "D6PEINDMV1A",
-      "pinome": "IND-INDENIZACOES",
-      "v": 17857.04,
-      "prov": 17857.04,
-      "emp": 0.0,
-      "saldo": 17857.04,
-      "taxa": 0.0,
-      "dias": 0,
-      "dia": "02/12/2026",
-      "obj": "ATENDE ADITAMENTO 2A BOL DGP 111_25 SET 26_QSG FAVORECIDO CAP JOAQUIM VITOR DE ARA JO PEREIRA 60327682361 REFERENTE PLANEJAMENTO SIPEO 99625",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "DSup - Diretoria de Suprimento / COLOG"
-    },
-    {
       "id": "BMSA_t3",
       "om": "BMSA",
       "nc": "167505000012026NC430927",
@@ -326,7 +299,7 @@ const DASHBOARD_DATA = {
       "emp": 2769.38,
       "saldo": 2156.63,
       "taxa": 65.07,
-      "dias": 77,
+      "dias": 78,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "prazo": "19/10/2026",
@@ -380,7 +353,7 @@ const DASHBOARD_DATA = {
       "emp": 3184.73,
       "saldo": 1071.25,
       "taxa": 74.83,
-      "dias": 327,
+      "dias": 328,
       "dia": "09/01/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26.",
       "prazo": "31/03/2026",
@@ -407,7 +380,7 @@ const DASHBOARD_DATA = {
       "emp": 45070.0,
       "saldo": 927.0,
       "taxa": 97.98,
-      "dias": 114,
+      "dias": 115,
       "dia": "10/08/2026",
       "obj": "(012369-BA AP LOG EX)CSUP-DIVSUBS-PLJ-AQS QR 2A PRV SET26-FEV27(OBS REGRAS BT30.410-01).R$7,00.22D.05M.68H.REF: PDRLOG 2026.EMPH ATE 30OUT26.SALDO NA PRV:RP5.921,67.NEALIQ35.784,81.DSPN210,79.TRNF-6.363,00.ADNT0,00.PRB DETAORC.",
       "prazo": "30/10/2026",
@@ -420,7 +393,7 @@ const DASHBOARD_DATA = {
       "concedente": "CMAT - Centro de Material Bélico / COLOG"
     },
     {
-      "id": "BAAPLOG_t6",
+      "id": "BAAPLOG_t5",
       "om": "BAAPLOG",
       "nc": "167238000012026NC000020",
       "uasg": "167238",
@@ -434,7 +407,7 @@ const DASHBOARD_DATA = {
       "emp": 25558.34,
       "saldo": 651.95,
       "taxa": 377.24,
-      "dias": 1,
+      "dias": 2,
       "dia": "01/12/2026",
       "obj": "AJUS ND",
       "prazo": "Não informado na NC",
@@ -461,7 +434,7 @@ const DASHBOARD_DATA = {
       "emp": 96489.35,
       "saldo": 540.04,
       "taxa": 109.33,
-      "dias": 141,
+      "dias": 142,
       "dia": "14/07/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "prazo": "30/09/2026",
@@ -488,7 +461,7 @@ const DASHBOARD_DATA = {
       "emp": 89015.07,
       "saldo": 327.8,
       "taxa": 91.0,
-      "dias": 315,
+      "dias": 316,
       "dia": "21/01/2026",
       "obj": "ATENDE PAASSEX REGULAR 2026, REF A ITENS APROVADOS PARA O - BCMS. EMPREGAR CONFORME LEGISLAÇÃO EM VIGOR. EMPENHAR ATÉ 31 DE MAIO 26. LIQUIDAR ATÉ 30 SET 26",
       "prazo": "31/05/2026",
@@ -515,7 +488,7 @@ const DASHBOARD_DATA = {
       "emp": 807.25,
       "saldo": 285.74,
       "taxa": 73.86,
-      "dias": 77,
+      "dias": 78,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "prazo": "16/10/2026",
@@ -542,7 +515,7 @@ const DASHBOARD_DATA = {
       "emp": 2784.25,
       "saldo": 233.91,
       "taxa": 159.1,
-      "dias": 77,
+      "dias": 78,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "prazo": "19/10/2026",
@@ -569,7 +542,7 @@ const DASHBOARD_DATA = {
       "emp": 148004.03,
       "saldo": 207.17,
       "taxa": 98.67,
-      "dias": 90,
+      "dias": 91,
       "dia": "03/09/2026",
       "obj": "CMAT-BLD-NC000105 - AQS DE MATERIAL PERMANENTE E FERRAMENTAL PARA MANUTENCAO DE VTR BLD. (RCS DESTINADO AO BMSA - 167304 - OM DE MNT). ATD DIEX NO 9964-CL IX_BLD/CMAT/COLOG, DE 13MAI26. EMPENHO IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -596,7 +569,7 @@ const DASHBOARD_DATA = {
       "emp": 703.52,
       "saldo": 119.55,
       "taxa": 56.28,
-      "dias": 77,
+      "dias": 78,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "prazo": "19/10/2026",
@@ -623,7 +596,7 @@ const DASHBOARD_DATA = {
       "emp": 2475.0,
       "saldo": 95.0,
       "taxa": 96.3,
-      "dias": 141,
+      "dias": 142,
       "dia": "14/07/2026",
       "obj": "(040535-DC MUN)CSUP-DIVSUBS-SOL-PAG DIARIAS. OBS LEGISLACAO VIGENTE (ATENDE OS 14-DPIC/C SUP, 29MAIO26-1O CONGRESSO DE LOGISTICA) CFE DIEX NO 15790-CSUP/COLOG, 07JUL26. EMPH IMEDIATO. PRB DETAORC.",
       "prazo": "IMEDIATO",
@@ -638,33 +611,6 @@ const DASHBOARD_DATA = {
     {
       "id": "BMSA_t4",
       "om": "BMSA",
-      "nc": "167304000012026NC000009",
-      "uasg": "167304",
-      "u": "167",
-      "nd": "339000",
-      "ndnome": "APLICACOES DIRETAS",
-      "pi": "E5PCFSCGRM9",
-      "pinome": "LOGISTICA VTR NAO BLD PERT AO SISFPC",
-      "v": 82.0,
-      "prov": 82.0,
-      "emp": 0.0,
-      "saldo": 82.0,
-      "taxa": 0.0,
-      "dias": 15,
-      "dia": "17/11/2026",
-      "obj": "DETALHAMENTO ORCAMENTARIO PARA FINS DE SALDO RESIDUAL",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "BMSA (Fundo de Saúde)"
-    },
-    {
-      "id": "BMSA_t5",
-      "om": "BMSA",
       "nc": "160298000012026NC000996",
       "uasg": "160304",
       "u": "160",
@@ -677,7 +623,7 @@ const DASHBOARD_DATA = {
       "emp": 14933.29,
       "saldo": 66.71,
       "taxa": 99.56,
-      "dias": 0,
+      "dias": 1,
       "dia": "02/12/2026",
       "obj": "DESCENTRALIZACAO P/ MNT CORRETIVA ARMT. EMPENHO IMEDIATO.",
       "prazo": "IMEDIATO",
@@ -704,7 +650,7 @@ const DASHBOARD_DATA = {
       "emp": 1207.17,
       "saldo": 42.83,
       "taxa": 96.57,
-      "dias": 327,
+      "dias": 328,
       "dia": "09/01/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "prazo": "31/03/2026",
@@ -758,7 +704,7 @@ const DASHBOARD_DATA = {
       "emp": 2713.85,
       "saldo": 31.81,
       "taxa": 98.84,
-      "dias": 327,
+      "dias": 328,
       "dia": "09/01/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "prazo": "31/03/2026",
@@ -785,63 +731,9 @@ const DASHBOARD_DATA = {
       "emp": 30493.73,
       "saldo": 14.46,
       "taxa": 210883.33,
-      "dias": 55,
+      "dias": 56,
       "dia": "08/10/2026",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "BCMS - Batalhão Central de Manutenção e Suprimento"
-    },
-    {
-      "id": "BAAPLOG_t5",
-      "om": "BAAPLOG",
-      "nc": "160298000012026NC000551",
-      "uasg": "160238",
-      "u": "160",
-      "nd": "339039",
-      "ndnome": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
-      "pi": "E6SUPLJA3RR",
-      "pinome": "A3RR - QUANTITATIVO DE RANCHO",
-      "v": 5.55,
-      "prov": 10000.0,
-      "emp": 16865.7,
-      "saldo": 5.55,
-      "taxa": 168.66,
-      "dias": 71,
-      "dia": "22/09/2026",
-      "obj": "ATENDE DIEX NR 4954, DE 31 AGO 26. FINALIDADE: ATENDER O CERIMONIAL MILITAR - PASSAGEM DE COMANDO DA BASE DE APOIO LOGISTICO. OM FAVORECIDA BA AP LOG EX (012369). EMPENHAR ATE 31 OUT 26. SUBITENS CONFORME BT 30.411-01 - CSUP. PROIBIDO DETAORC.",
-      "prazo": "31/10/2026",
-      "prazo_info": {
-        "tipo": "empenho",
-        "fonte": "descrição da NC (SIAFI)",
-        "regra": "data explícita na NC",
-        "trecho": "EMPENHAR ATE 31 OUT 26"
-      },
-      "concedente": "Comando Militar do Leste (CML)"
-    },
-    {
-      "id": "BCMS_t10",
-      "om": "BCMS",
-      "nc": "160329000012026NC000116",
-      "uasg": "160329",
-      "u": "160",
-      "nd": "339030",
-      "ndnome": "MATERIAL DE CONSUMO",
-      "pi": "E5MBSUNPREV",
-      "pinome": "SUPRIMENTO E MANUTENCAO MOTOMECANIZACAO_BLIND",
-      "v": 4.66,
-      "prov": 4.66,
-      "emp": 0.0,
-      "saldo": 4.66,
-      "taxa": 0.0,
-      "dias": 1,
-      "dia": "01/12/2026",
-      "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "prazo": "Não informado na NC",
       "prazo_info": {
         "tipo": "",
@@ -920,7 +812,7 @@ const DASHBOARD_DATA = {
       "emp": 1749.06,
       "saldo": 0.94,
       "taxa": 99.95,
-      "dias": 327,
+      "dias": 328,
       "dia": "09/01/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "prazo": "31/03/2026",
@@ -933,50 +825,23 @@ const DASHBOARD_DATA = {
       "concedente": "D Sau - Diretoria de Saúde (FUSEx)"
     },
     {
-      "id": "BCMS_t11",
-      "om": "BCMS",
-      "nc": "160329000012026NC000115",
-      "uasg": "160329",
-      "u": "160",
-      "nd": "339030",
-      "ndnome": "MATERIAL DE CONSUMO",
-      "pi": "E5MBPDRDEGE",
-      "pinome": "DESCENTRALIZACAO RECURSOS MOTOMECANIZ BLIND",
-      "v": 0.85,
-      "prov": 0.85,
-      "emp": 0.0,
-      "saldo": 0.85,
-      "taxa": 0.0,
-      "dias": 1,
-      "dia": "01/12/2026",
-      "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "BCMS - Batalhão Central de Manutenção e Suprimento"
-    },
-    {
-      "id": "BAAPLOG_t8",
+      "id": "BAAPLOG_t6",
       "om": "BAAPLOG",
-      "nc": "160238000012026NC000238",
+      "nc": "160238000012026NC000239",
       "uasg": "160238",
       "u": "160",
-      "nd": "339039",
-      "ndnome": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+      "nd": "339000",
+      "ndnome": "APLICACOES DIRETAS",
       "pi": "E5MMPDRDEGE",
       "pinome": "DESCENTRALIZACAO RECURSOS MOTOMECANIZACAO",
       "v": 0.79,
-      "prov": 476.79,
-      "emp": 476.0,
+      "prov": 0.79,
+      "emp": 0.0,
       "saldo": 0.79,
-      "taxa": 99.83,
+      "taxa": 0.0,
       "dias": 0,
-      "dia": "02/12/2026",
-      "obj": "AJUS ND",
+      "dia": "03/12/2026",
+      "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO",
       "prazo": "Não informado na NC",
       "prazo_info": {
         "tipo": "",
@@ -1001,7 +866,7 @@ const DASHBOARD_DATA = {
       "emp": 11499.53,
       "saldo": 0.51,
       "taxa": 122465.71,
-      "dias": 20,
+      "dias": 21,
       "dia": "12/11/2026",
       "obj": "ALTERACAO DE ND.",
       "prazo": "Não informado na NC",
@@ -1028,7 +893,7 @@ const DASHBOARD_DATA = {
       "emp": 2099.7,
       "saldo": 0.48,
       "taxa": 99.99,
-      "dias": 37,
+      "dias": 38,
       "dia": "26/10/2026",
       "obj": "CMAT-MOTO - AQS SUP/ INSUMOS MNT PREVENTIVA 1O ESC DE VIATURAS NAO BLD. EMPENHO ATE 31 OUT 26. RECOLHER SALDOS ATE 01 NOV 26 - DESCENTRALIZACAO FEITA CONFORME DETERMINADO NO DIEX Nº 6211- E4/EMG/BAAPLOG DE 23 DE OUTUBRO DE 2026.",
       "prazo": "31/10/2026",
@@ -1039,33 +904,6 @@ const DASHBOARD_DATA = {
         "trecho": "EMPENHO ATE 31 OUT 26"
       },
       "concedente": "Ba Ap Log - Base de Apoio Logístico"
-    },
-    {
-      "id": "DCMUN_t4",
-      "om": "DCMUN",
-      "nc": "167246000012026NC000006",
-      "uasg": "167246",
-      "u": "167",
-      "nd": "339030",
-      "ndnome": "MATERIAL DE CONSUMO",
-      "pi": "E5PCFSCGRM9",
-      "pinome": "LOGISTICA VTR NAO BLD PERT AO SISFPC",
-      "v": 0.48,
-      "prov": 2066.48,
-      "emp": 16697.75,
-      "saldo": 0.48,
-      "taxa": 808.03,
-      "dias": 64,
-      "dia": "29/09/2026",
-      "obj": "DETAORC",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "D C Mun (Fundo de Saúde)"
     },
     {
       "id": "BCMS_t8",
@@ -1082,7 +920,7 @@ const DASHBOARD_DATA = {
       "emp": 16895.9,
       "saldo": 0.32,
       "taxa": 5279968.75,
-      "dias": 20,
+      "dias": 21,
       "dia": "12/11/2026",
       "obj": "ALTERACAO DE ND.",
       "prazo": "Não informado na NC",
@@ -1109,7 +947,7 @@ const DASHBOARD_DATA = {
       "emp": 0.0,
       "saldo": 0.3,
       "taxa": 0.0,
-      "dias": 20,
+      "dias": 21,
       "dia": "12/11/2026",
       "obj": "ALTERACAO DE ND.",
       "prazo": "Não informado na NC",
@@ -1163,7 +1001,7 @@ const DASHBOARD_DATA = {
       "emp": 0.32,
       "saldo": 0.15,
       "taxa": 68.09,
-      "dias": 55,
+      "dias": 56,
       "dia": "08/10/2026",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
       "prazo": "Não informado na NC",
@@ -1176,34 +1014,7 @@ const DASHBOARD_DATA = {
       "concedente": "BCMS - Batalhão Central de Manutenção e Suprimento"
     },
     {
-      "id": "BCMS_t12",
-      "om": "BCMS",
-      "nc": "160329000012026NC000117",
-      "uasg": "160329",
-      "u": "160",
-      "nd": "339030",
-      "ndnome": "MATERIAL DE CONSUMO",
-      "pi": "E5MBPDRDEGE",
-      "pinome": "DESCENTRALIZACAO RECURSOS MOTOMECANIZ BLIND",
-      "v": 0.08,
-      "prov": 0.08,
-      "emp": 0.0,
-      "saldo": 0.08,
-      "taxa": 0.0,
-      "dias": 1,
-      "dia": "01/12/2026",
-      "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
-      "prazo": "Não informado na NC",
-      "prazo_info": {
-        "tipo": "",
-        "fonte": "",
-        "regra": "texto da NC sem prazo",
-        "trecho": ""
-      },
-      "concedente": "BCMS - Batalhão Central de Manutenção e Suprimento"
-    },
-    {
-      "id": "BCMS_t13",
+      "id": "BCMS_t10",
       "om": "BCMS",
       "nc": "160504000012026NC423361",
       "uasg": "160329",
@@ -1217,7 +1028,7 @@ const DASHBOARD_DATA = {
       "emp": 372503.01,
       "saldo": 0.01,
       "taxa": 100.0,
-      "dias": 0,
+      "dias": 1,
       "dia": "02/12/2026",
       "obj": "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO",
       "prazo": "IMEDIATO",
@@ -1232,6 +1043,29 @@ const DASHBOARD_DATA = {
   ],
   "resumoDiario": {
     "BCMS": [
+      {
+        "d": "03/12/2026",
+        "n": 2,
+        "rec": 0,
+        "red": -5.59,
+        "liq": -5.59,
+        "ncs": [
+          [
+            "160298000012026NC000998",
+            "160",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -0.93,
+            "RECOLHIMENTO DO SALDO RESIDUAL. P/ MNT CORRETIVA DE VBTP MSR 6X6 GUARANI."
+          ],
+          [
+            "160298000012026NC000999",
+            "160",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -4.66,
+            "RECOLHIMENTO DO SALDO RESIDUAL"
+          ]
+        ]
+      },
       {
         "d": "02/12/2026",
         "n": 3,
@@ -1446,39 +1280,39 @@ const DASHBOARD_DATA = {
             "MUDANCA DE ND PARA RECOLHIMENTO"
           ]
         ]
-      },
-      {
-        "d": "24/11/2026",
-        "n": 3,
-        "rec": 0,
-        "red": -88274.19,
-        "liq": -88274.19,
-        "ncs": [
-          [
-            "160504000012026NC422011",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -0.5,
-            "CMAT-MOTO ? RECOLHIMENTO DE SALDO RESIDUAL."
-          ],
-          [
-            "160502000012026NC509247",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -1113.33,
-            "25PDREXTR032* ANULACAO PARCIAL DA NC 2026NC502122 DE 23/04/2026 - 25PDREXTR032* SOL: 202201000369 - REP/ INST ELETRICA / PAV OFN / BCMS. PRCL ABR/26 E MAIO/26). NC 1285."
-          ],
-          [
-            "160502000012026NC509249",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -87160.36,
-            "25PDREXTR032* ANULACAO TOTAL DA NC 2026NC508513 DE 03/11/2026 - SOLICITACAO: 202201000369 - REPARACAO / INSTALACAO ELETRICA / PAVILHAO OFICINA / BCMS. EMPH CFM MSG SIAFI 2026/3272070-DEC, DE 26 FEV 26. NC 4976. PROIBIDO DETALHAMENTO DE CREDITO."
-          ]
-        ]
       }
     ],
     "BAAPLOG": [
+      {
+        "d": "03/12/2026",
+        "n": 3,
+        "rec": 0.79,
+        "red": -6.34,
+        "liq": -5.55,
+        "ncs": [
+          [
+            "160238000012026NC000239",
+            "160",
+            "DETALHAMENTO DE CREDITO",
+            0.79,
+            "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
+          ],
+          [
+            "160238000012026NC000239",
+            "160",
+            "DETALHAMENTO DE CREDITO",
+            -0.79,
+            "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
+          ],
+          [
+            "160298000012026NC001003",
+            "160",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -5.55,
+            "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+          ]
+        ]
+      },
       {
         "d": "02/12/2026",
         "n": 24,
@@ -2169,32 +2003,39 @@ const DASHBOARD_DATA = {
             "RECOLHIMENTO DE SALDO POR TERMINO DE PRAZO PARA APLICACAO."
           ]
         ]
-      },
-      {
-        "d": "24/11/2026",
-        "n": 2,
-        "rec": 0,
-        "red": -161.95,
-        "liq": -161.95,
-        "ncs": [
-          [
-            "160504000012026NC421881",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -78.15,
-            "RECOLHIMENTO DE SALDO POR TERMINO DE PRAZO PARA APLICACAO."
-          ],
-          [
-            "160504000012026NC421873",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -83.8,
-            "RECOLHIMENTO DE SALDO POR TERMINO DE PRAZO PARA APLICACAO."
-          ]
-        ]
       }
     ],
     "DCMUN": [
+      {
+        "d": "03/12/2026",
+        "n": 3,
+        "rec": 0.48,
+        "red": -0.96,
+        "liq": -0.48,
+        "ncs": [
+          [
+            "167246000012026NC000008",
+            "167",
+            "DETALHAMENTO DE CREDITO",
+            0.48,
+            "DETAORC"
+          ],
+          [
+            "167246000012026NC000008",
+            "167",
+            "DETALHAMENTO DE CREDITO",
+            -0.48,
+            "DETAORC"
+          ],
+          [
+            "167298000012026NC000072",
+            "167",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -0.48,
+            "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+          ]
+        ]
+      },
       {
         "d": "02/12/2026",
         "n": 1,
@@ -2311,39 +2152,25 @@ const DASHBOARD_DATA = {
             "RECOLHIMENTO DE SALDO RESIDUAL."
           ]
         ]
-      },
-      {
-        "d": "17/11/2026",
-        "n": 3,
-        "rec": 2830.31,
-        "red": -784.52,
-        "liq": 2045.79,
-        "ncs": [
-          [
-            "160504000012026NC420820",
-            "160",
-            "DESCENTRALIZACAO DE CREDITO",
-            2830.31,
-            "ATENDER AQUISICAO DE MATERIAIS NECESSARIOS PARA UNITIZACAO DE CARGA."
-          ],
-          [
-            "160504000012026NC420839",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -0.78,
-            "(040535-DC MUN) C SUP-DIV SUBS-SOL-RECOLHIMENTO DE CREDITO (SALDO RESIDUAL). REF: RECOLHIMENTO DE SALDO POR TERMINO DE PRAZO PARA APLICACAO."
-          ],
-          [
-            "160504000012026NC420975",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -783.74,
-            "(040535-DC MUN) C SUP-DIV SUBS-SOL-RECOLHIMENTO DE CREDITO (SALDO RESIDUAL). REF: RECOLHIMENTO DE SALDO POR TERMINO DE PRAZO PARA APLICACAO."
-          ]
-        ]
       }
     ],
     "BMSA": [
+      {
+        "d": "03/12/2026",
+        "n": 1,
+        "rec": 0,
+        "red": -82.0,
+        "liq": -82.0,
+        "ncs": [
+          [
+            "167298000012026NC000069",
+            "167",
+            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+            -82.0,
+            "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+          ]
+        ]
+      },
       {
         "d": "02/12/2026",
         "n": 17,
@@ -2598,22 +2425,6 @@ const DASHBOARD_DATA = {
             "DETALHAMENTO DE CREDITO",
             -1007.02,
             "DETALHAMENTO ORCAMENTARIO PARA FINS DE MUDANCA DE APLICACAO DO CREDITO"
-          ]
-        ]
-      },
-      {
-        "d": "23/11/2026",
-        "n": 1,
-        "rec": 0,
-        "red": -22.6,
-        "liq": -22.6,
-        "ncs": [
-          [
-            "160539000012026NC409014",
-            "160",
-            "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
-            -22.6,
-            "ANULAÇÃO DE CR DITOS. . ATENDE DIEX Nº 13.473 - DPG/CH PREP F TER/COTER, 23 NOV 26."
           ]
         ]
       }
@@ -5715,7 +5526,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2100.0,
       "val_reduzido": 2100.0,
       "saldo_tela": 0.48,
-      "dias_tela": 37,
+      "dias_tela": 38,
       "prazo": "31/10/2026",
       "obj": "CMAT-MOTO - AQS SUP/ INSUMOS MNT PREVENTIVA 1O ESC DE VIATURAS NAO BLD. EMPENHO ATE 31 OUT 26. RECOLHER SALDOS ATE 01 NOV 26 - DESCENTRALIZACAO FEITA CONFORME DETERMINADO NO DIEX Nº 6211- E4/EMG/BAAPLOG DE 23 DE OUTUBRO DE 2026.",
       "movimentacoes": [
@@ -6663,6 +6474,80 @@ const DASHBOARD_DATA = {
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "160298000012026NC000998": {
+      "nc": "160298000012026NC000998",
+      "short_nc": "26NC000998",
+      "om": "BCMS",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "21A0",
+      "pi": "E5MBPDRDEGE",
+      "nd": "339030",
+      "ndn": "MATERIAL DE CONSUMO",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 0.93,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DO SALDO RESIDUAL. P/ MNT CORRETIVA DE VBTP MSR 6X6 GUARANI.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": -0.93,
+          "obj": "RECOLHIMENTO DO SALDO RESIDUAL. P/ MNT CORRETIVA DE VBTP MSR 6X6 GUARANI."
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "160298000012026NC000999": {
+      "nc": "160298000012026NC000999",
+      "short_nc": "26NC000999",
+      "om": "BCMS",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "21A0",
+      "pi": "E5MBSUNPREV",
+      "nd": "339030",
+      "ndn": "MATERIAL DE CONSUMO",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 4.66,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DO SALDO RESIDUAL",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": -4.66,
+          "obj": "RECOLHIMENTO DO SALDO RESIDUAL"
+        }
+      ],
+      "nes": [],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -12730,7 +12615,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.47,
       "val_reduzido": 0.47,
       "saldo_tela": 0.15,
-      "dias_tela": 55,
+      "dias_tela": 56,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
       "movimentacoes": [
@@ -12875,7 +12760,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 14.46,
       "val_reduzido": 14.46,
       "saldo_tela": 14.46,
-      "dias_tela": 55,
+      "dias_tela": 56,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
       "movimentacoes": [
@@ -13844,7 +13729,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 9.39,
       "val_reduzido": 9.39,
       "saldo_tela": 0.51,
-      "dias_tela": 20,
+      "dias_tela": 21,
       "prazo": "Não informado na NC",
       "obj": "ALTERACAO DE ND.",
       "movimentacoes": [
@@ -13899,7 +13784,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.32,
       "val_reduzido": 0.32,
       "saldo_tela": 0.32,
-      "dias_tela": 20,
+      "dias_tela": 21,
       "prazo": "Não informado na NC",
       "obj": "ALTERACAO DE ND.",
       "movimentacoes": [
@@ -13972,7 +13857,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.3,
       "val_reduzido": 0.3,
       "saldo_tela": 0.3,
-      "dias_tela": 20,
+      "dias_tela": 21,
       "prazo": "Não informado na NC",
       "obj": "ALTERACAO DE ND.",
       "movimentacoes": [
@@ -14074,6 +13959,240 @@ const DASHBOARD_DATA = {
           "doc": "37512517000170",
           "val": 40000.69,
           "proc": "PREGAO 90001/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000368",
+          "dia": "02/12/2026",
+          "fav": "GARDA COMERCIAL LTDA",
+          "doc": "64655198000124",
+          "val": 1464.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000369",
+          "dia": "02/12/2026",
+          "fav": "DINOVO COMERCIO E REPRESENTACAO LTDA",
+          "doc": "44680663000170",
+          "val": 1048.2,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000370",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2047.6,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000372",
+          "dia": "02/12/2026",
+          "fav": "VEIGA & GOMES COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "28864805000100",
+          "val": 15344.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000373",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 5462.1,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000375",
+          "dia": "02/12/2026",
+          "fav": "JK MULTI LTDA",
+          "doc": "47033478000181",
+          "val": 15180.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000388",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 4536.7,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000389",
+          "dia": "02/12/2026",
+          "fav": "54.789.861 AGHATA DELA FAVERA DE AMORIM",
+          "doc": "54789861000120",
+          "val": 983.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000390",
+          "dia": "02/12/2026",
+          "fav": "B P BERALDE LTDA",
+          "doc": "66856347000149",
+          "val": 2660.09,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000391",
+          "dia": "02/12/2026",
+          "fav": "65.183.891 EUCLIDES MONTEIRO BAPTISTA",
+          "doc": "65183891000104",
+          "val": 2260.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000392",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000393",
+          "dia": "02/12/2026",
+          "fav": "ARTHUR ALBERTO BARROSO RODRIGUES E CIA LTDA",
+          "doc": "52622808000104",
+          "val": 1002.44,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000394",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000396",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000377",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2574.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000378",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 577.44,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000379",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 1739.89,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000380",
+          "dia": "02/12/2026",
+          "fav": "BS SOLUCOES ACOS E FERRAGENS LTDA",
+          "doc": "33496591000199",
+          "val": 1960.81,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000381",
+          "dia": "02/12/2026",
+          "fav": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+          "doc": "65229985000177",
+          "val": 880.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000382",
+          "dia": "02/12/2026",
+          "fav": "SLLIMA COMERCIO E SERVICOS OFFSHORE LTDA",
+          "doc": "48859449000136",
+          "val": 630.32,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000383",
+          "dia": "02/12/2026",
+          "fav": "MEGA PRODUTOS, LOCACOES E SERVICOS LTDA",
+          "doc": "29562351000178",
+          "val": 142.2,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000384",
+          "dia": "02/12/2026",
+          "fav": "34.290.872 SARA SOL VIANA",
+          "doc": "34290872000153",
+          "val": 6800.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000385",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000386",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000387",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000400",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 4142.95,
+          "proc": "PREGAO 90003/2025",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
@@ -14183,14 +14302,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBPDRDEGE",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 0.85,
       "val_reduzido": 0.85,
-      "saldo_tela": 0.85,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -14228,14 +14347,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBSUNPREV",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 4.66,
       "val_reduzido": 4.66,
-      "saldo_tela": 4.66,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -14273,14 +14392,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBPDRDEGE",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 0.08,
       "val_reduzido": 0.08,
-      "saldo_tela": 0.08,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -20177,7 +20296,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 372503.02,
       "val_reduzido": 0.0,
       "saldo_tela": 0.01,
-      "dias_tela": 0,
+      "dias_tela": 1,
       "prazo": "IMEDIATO",
       "obj": "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO",
       "movimentacoes": [
@@ -20190,7 +20309,62 @@ const DASHBOARD_DATA = {
           "obj": "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000395",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 130060.01,
+          "proc": "PREGAO 90001/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000397",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 73200.0,
+          "proc": "PREGAO 90019/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000398",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 91727.3,
+          "proc": "PREGAO 90019/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000399",
+          "dia": "02/12/2026",
+          "fav": "MS COMERCIO E SERVICOS DE PRODUTOS INDUSTRIAIS E AUTOMO",
+          "doc": "37512517000170",
+          "val": 70299.7,
+          "proc": "PREGAO 90001/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000401",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 0.0,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000402",
+          "dia": "02/12/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 7216.0,
+          "proc": "PREGAO 00032/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -21687,7 +21861,17 @@ const DASHBOARD_DATA = {
           "obj": "2026 . 31834 STA DIV ADM EM . 3 SGT EDUARDO MALHEIRO DE SOUSA . CPF 136.188.93736 . CML . INDZ TRNP MESMA SEDE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000376",
+          "dia": "02/12/2026",
+          "fav": "EDUARDO MALHEIRO DE SOUSA",
+          "doc": "13618893736",
+          "val": 1333.8,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -23719,6 +23903,24 @@ const DASHBOARD_DATA = {
           "fav": "DM IMPORTACAO E COMERCIO DE SUPRIMENTOS LTDA",
           "doc": "46613430000180",
           "val": 1352.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000127",
+          "dia": "01/12/2026",
+          "fav": "INOVABRAS PRODUTOS INTELIGENTES LTDA",
+          "doc": "18467445000141",
+          "val": 105.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000128",
+          "dia": "01/12/2026",
+          "fav": "ELETROQUIP COMERCIO E LICITACOES LTDA",
+          "doc": "05854663000197",
+          "val": 89.78,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -26250,7 +26452,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1250.0,
       "val_reduzido": 0.0,
       "saldo_tela": 42.83,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -26315,7 +26517,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 97817.0,
       "val_reduzido": 0.0,
       "saldo_tela": 327.8,
-      "dias_tela": 315,
+      "dias_tela": 316,
       "prazo": "31/05/2026",
       "obj": "ATENDE PAASSEX REGULAR 2026, REF A ITENS APROVADOS PARA O - BCMS. EMPREGAR CONFORME LEGISLAÇÃO EM VIGOR. EMPENHAR ATÉ 31 DE MAIO 26. LIQUIDAR ATÉ 30 SET 26",
       "movimentacoes": [
@@ -27195,7 +27397,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1250.0,
       "val_reduzido": 0.0,
       "saldo_tela": 119.55,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -38418,7 +38620,26 @@ const DASHBOARD_DATA = {
           "obj": "EXC PERSEU-REU PCP PLJ E 3º REC-BA AP LOG EX-PASSAGENS E DIARIA. EMPENHO IMEDIATO. ESSA UG NAO DEVE ALT ND/UGR.ATENDE DIEX NR 6442 DPG/CH PREP F TER/COTER, DE 18JUN 26"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000371",
+          "dia": "02/12/2026",
+          "fav": "PE & RJ COMERCIO E REPRESENTACOES LTDA",
+          "doc": "47378532000120",
+          "val": 57.4,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Divergência de UG"
+        },
+        {
+          "ne": "2026NE000374",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 466.9,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Divergência de UG"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -38952,6 +39173,240 @@ const DASHBOARD_DATA = {
           "doc": "37512517000170",
           "val": 40000.69,
           "proc": "PREGAO 90001/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000368",
+          "dia": "02/12/2026",
+          "fav": "GARDA COMERCIAL LTDA",
+          "doc": "64655198000124",
+          "val": 1464.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000369",
+          "dia": "02/12/2026",
+          "fav": "DINOVO COMERCIO E REPRESENTACAO LTDA",
+          "doc": "44680663000170",
+          "val": 1048.2,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000370",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2047.6,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000372",
+          "dia": "02/12/2026",
+          "fav": "VEIGA & GOMES COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "28864805000100",
+          "val": 15344.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000373",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 5462.1,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000375",
+          "dia": "02/12/2026",
+          "fav": "JK MULTI LTDA",
+          "doc": "47033478000181",
+          "val": 15180.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000388",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 4536.7,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000389",
+          "dia": "02/12/2026",
+          "fav": "54.789.861 AGHATA DELA FAVERA DE AMORIM",
+          "doc": "54789861000120",
+          "val": 983.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000390",
+          "dia": "02/12/2026",
+          "fav": "B P BERALDE LTDA",
+          "doc": "66856347000149",
+          "val": 2660.09,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000391",
+          "dia": "02/12/2026",
+          "fav": "65.183.891 EUCLIDES MONTEIRO BAPTISTA",
+          "doc": "65183891000104",
+          "val": 2260.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000392",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000393",
+          "dia": "02/12/2026",
+          "fav": "ARTHUR ALBERTO BARROSO RODRIGUES E CIA LTDA",
+          "doc": "52622808000104",
+          "val": 1002.44,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000394",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000396",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000377",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2574.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000378",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 577.44,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000379",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 1739.89,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000380",
+          "dia": "02/12/2026",
+          "fav": "BS SOLUCOES ACOS E FERRAGENS LTDA",
+          "doc": "33496591000199",
+          "val": 1960.81,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000381",
+          "dia": "02/12/2026",
+          "fav": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+          "doc": "65229985000177",
+          "val": 880.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000382",
+          "dia": "02/12/2026",
+          "fav": "SLLIMA COMERCIO E SERVICOS OFFSHORE LTDA",
+          "doc": "48859449000136",
+          "val": 630.32,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000383",
+          "dia": "02/12/2026",
+          "fav": "MEGA PRODUTOS, LOCACOES E SERVICOS LTDA",
+          "doc": "29562351000178",
+          "val": 142.2,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000384",
+          "dia": "02/12/2026",
+          "fav": "34.290.872 SARA SOL VIANA",
+          "doc": "34290872000153",
+          "val": 6800.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000385",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000386",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000387",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000400",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 4142.95,
+          "proc": "PREGAO 90003/2025",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
@@ -44456,13 +44911,13 @@ const DASHBOARD_DATA = {
       "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
       "acao": "21A0",
       "pi": "E5MMPDRDEGE",
-      "nd": "339039",
-      "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "02/12/2026",
       "val_alocado": 476.79,
       "val_reduzido": 476.79,
-      "saldo_tela": 0.79,
+      "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
@@ -44482,6 +44937,51 @@ const DASHBOARD_DATA = {
           "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
           "val": 476.79,
           "obj": "AJUS ND"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "160238000012026NC000239": {
+      "nc": "160238000012026NC000239",
+      "short_nc": "26NC000239",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "21A0",
+      "pi": "E5MMPDRDEGE",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "DETALHAMENTO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.79,
+      "val_reduzido": 0.79,
+      "saldo_tela": 0.79,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": 0.79,
+          "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
+        },
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339039",
+          "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+          "val": -0.79,
+          "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
         }
       ],
       "nes": [],
@@ -44803,8 +45303,8 @@ const DASHBOARD_DATA = {
       "dia": "22/09/2026",
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
-      "saldo_tela": 5.55,
-      "dias_tela": 71,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "31/10/2026",
       "obj": "ATENDE DIEX NR 4954, DE 31 AGO 26. FINALIDADE: ATENDER O CERIMONIAL MILITAR - PASSAGEM DE COMANDO DA BASE DE APOIO LOGISTICO. OM FAVORECIDA BA AP LOG EX (012369). EMPENHAR ATE 31 OUT 26. SUBITENS CONFORME BT 30.411-01 - CSUP. PROIBIDO DETAORC.",
       "movimentacoes": [
@@ -45064,6 +45564,43 @@ const DASHBOARD_DATA = {
           "nd": "339039",
           "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
           "val": -14.75,
+          "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "160298000012026NC001003": {
+      "nc": "160298000012026NC001003",
+      "short_nc": "26NC001003",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "212B",
+      "pi": "E6SUPLJA3RR",
+      "nd": "339039",
+      "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 5.55,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339039",
+          "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+          "val": -5.55,
           "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
         }
       ],
@@ -49346,7 +49883,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 45997.0,
       "val_reduzido": 0.0,
       "saldo_tela": 927.0,
-      "dias_tela": 114,
+      "dias_tela": 115,
       "prazo": "30/10/2026",
       "obj": "(012369-BA AP LOG EX)CSUP-DIVSUBS-PLJ-AQS QR 2A PRV SET26-FEV27(OBS REGRAS BT30.410-01).R$7,00.22D.05M.68H.REF: PDRLOG 2026.EMPH ATE 30OUT26.SALDO NA PRV:RP5.921,67.NEALIQ35.784,81.DSPN210,79.TRNF-6.363,00.ADNT0,00.PRB DETAORC.",
       "movimentacoes": [
@@ -50773,6 +51310,15 @@ const DASHBOARD_DATA = {
           "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
           "doc": "13378981000157",
           "val": 1783.32,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000516",
+          "dia": "02/12/2026",
+          "fav": "FACILITA SERVICOS E COMERCIO DE PRODUTOS INDUSTRIAIS E",
+          "doc": "13004212000199",
+          "val": 476.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -53431,7 +53977,7 @@ const DASHBOARD_DATA = {
           "dia": "16/11/2026",
           "fav": "JOAQUIM VITOR DE ARAUJO PEREIRA",
           "doc": "60327682361",
-          "val": 17857.04,
+          "val": 35714.08,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         },
@@ -53679,7 +54225,7 @@ const DASHBOARD_DATA = {
       "dia": "02/12/2026",
       "val_alocado": 17857.04,
       "val_reduzido": 0.0,
-      "saldo_tela": 17857.04,
+      "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "ATENDE ADITAMENTO 2A BOL DGP 111_25 SET 26_QSG FAVORECIDO CAP JOAQUIM VITOR DE ARA JO PEREIRA 60327682361 REFERENTE PLANEJAMENTO SIPEO 99625",
@@ -58461,7 +59007,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 6775.04,
       "val_reduzido": 6775.04,
       "saldo_tela": 651.95,
-      "dias_tela": 1,
+      "dias_tela": 2,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
       "movimentacoes": [
@@ -60490,7 +61036,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2745.66,
       "val_reduzido": 0.0,
       "saldo_tela": 31.81,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -61177,7 +61723,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 88253.66,
       "val_reduzido": 0.0,
       "saldo_tela": 540.04,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "30/09/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "movimentacoes": [
@@ -61638,7 +62184,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1092.99,
       "val_reduzido": 0.0,
       "saldo_tela": 285.74,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "16/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "movimentacoes": [
@@ -71833,7 +72379,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2570.0,
       "val_reduzido": 0.0,
       "saldo_tela": 95.0,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "IMEDIATO",
       "obj": "(040535-DC MUN)CSUP-DIVSUBS-SOL-PAG DIARIAS. OBS LEGISLACAO VIGENTE (ATENDE OS 14-DPIC/C SUP, 29MAIO26-1O CONGRESSO DE LOGISTICA) CFE DIEX NO 15790-CSUP/COLOG, 07JUL26. EMPH IMEDIATO. PRB DETAORC.",
       "movimentacoes": [
@@ -74217,7 +74763,17 @@ const DASHBOARD_DATA = {
           "obj": "(040535? D C MUN) C SUP - DIV MUN ? SOL - CONTRATACAO DE SERVICOS P/ RECUPERACAO DE COBERTURA DE PAIOL. CONF DIEX 2699, DE 19 NOV 26. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000411",
+          "dia": "02/12/2026",
+          "fav": "GENAP EMPREENDIMENTOS LTDA",
+          "doc": "33323653000160",
+          "val": 45000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -77053,8 +77609,8 @@ const DASHBOARD_DATA = {
       "dia": "29/09/2026",
       "val_alocado": 2066.48,
       "val_reduzido": 2066.48,
-      "saldo_tela": 0.48,
-      "dias_tela": 64,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "DETAORC",
       "movimentacoes": [
@@ -77410,6 +77966,51 @@ const DASHBOARD_DATA = {
         "trecho": ""
       }
     },
+    "167246000012026NC000008": {
+      "nc": "167246000012026NC000008",
+      "short_nc": "26NC000008",
+      "om": "DCMUN",
+      "ug": "167",
+      "concedente_ug": "167246",
+      "concedente_nome": "D C Mun (Fundo de Saúde)",
+      "acao": "2919",
+      "pi": "E5PCFSCGRM9",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "DETALHAMENTO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.48,
+      "val_reduzido": 0.48,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "DETAORC",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": 0.48,
+          "obj": "DETAORC"
+        },
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": -0.48,
+          "obj": "DETAORC"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
     "167246000012026NC600187": {
       "nc": "167246000012026NC600187",
       "short_nc": "26NC600187",
@@ -77609,6 +78210,43 @@ const DASHBOARD_DATA = {
         "fonte": "descrição da NC (SIAFI)",
         "regra": "data explícita na NC",
         "trecho": "EMPENHO ATE 30 JUN 26"
+      }
+    },
+    "167298000012026NC000072": {
+      "nc": "167298000012026NC000072",
+      "short_nc": "26NC000072",
+      "om": "DCMUN",
+      "ug": "167",
+      "concedente_ug": "167298",
+      "concedente_nome": "UG 167298",
+      "acao": "2919",
+      "pi": "E5PCFSCGRM9",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 0.48,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": -0.48,
+          "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
       }
     },
     "167504000012026NC400016": {
@@ -79826,7 +80464,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1750.0,
       "val_reduzido": 0.0,
       "saldo_tela": 0.94,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -81596,7 +82234,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1750.0,
       "val_reduzido": 0.0,
       "saldo_tela": 233.91,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -84722,6 +85360,51 @@ const DASHBOARD_DATA = {
           "val": 420.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000592",
+          "dia": "02/12/2026",
+          "fav": "EVF COMERCIO E SERVICOS LTDA",
+          "doc": "59058235000187",
+          "val": 11999.92,
+          "proc": "PE 90006/2025",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000593",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 1999.2,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000594",
+          "dia": "02/12/2026",
+          "fav": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+          "doc": "49935709000178",
+          "val": 476.94,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000595",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 499.8,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000596",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 212.43,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         }
       ],
       "prazo_info": {
@@ -84920,7 +85603,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 15000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 66.71,
-      "dias_tela": 0,
+      "dias_tela": 1,
       "prazo": "IMEDIATO",
       "obj": "DESCENTRALIZACAO P/ MNT CORRETIVA ARMT. EMPENHO IMEDIATO.",
       "movimentacoes": [
@@ -97464,6 +98147,15 @@ const DASHBOARD_DATA = {
           "val": 25942.77,
           "proc": "PE 90005/2026",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000137",
+          "dia": "02/12/2026",
+          "fav": "IDA APARECIDA GUTIERREZ DOURADO",
+          "doc": "08640642000167",
+          "val": 9899.91,
+          "proc": "PE 90001/2026",
+          "prova": "Divergência de UG"
         }
       ],
       "prazo_info": {
@@ -98094,7 +98786,368 @@ const DASHBOARD_DATA = {
           "obj": "CMAT-ARMT - AQUISICAO DOS INSUMOS PARA MANUTENCAO DE ARMAMENTOS. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000552",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 6133.5,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000553",
+          "dia": "02/12/2026",
+          "fav": "ANGRA LUZ COMERCIO E DISTRIBUIDORA DE MATERIAIS ELETRIC",
+          "doc": "13652354000162",
+          "val": 601.2,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000554",
+          "dia": "02/12/2026",
+          "fav": "ATLANTA COMERCIO LTDA",
+          "doc": "28100000000182",
+          "val": 1017.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000555",
+          "dia": "02/12/2026",
+          "fav": "FORTE RAIZ MATERIAIS DE LIMPEZA E HIGIENE PESSOAL LTDA",
+          "doc": "57494198000124",
+          "val": 2200.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000556",
+          "dia": "02/12/2026",
+          "fav": "MAX QUALITY COMERCIO LTDA",
+          "doc": "42810782000174",
+          "val": 890.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000557",
+          "dia": "02/12/2026",
+          "fav": "LEOPARDO ATACADISTA LTDA",
+          "doc": "62434545000163",
+          "val": 5031.54,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000558",
+          "dia": "02/12/2026",
+          "fav": "PVD ATACADISTA LTDA",
+          "doc": "57785352000117",
+          "val": 1106.97,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000559",
+          "dia": "02/12/2026",
+          "fav": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+          "doc": "10463704000154",
+          "val": 748.86,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000560",
+          "dia": "02/12/2026",
+          "fav": "JPC COMERCIO DE PECAS E PRESTACAO DE SERVICOS LTDA",
+          "doc": "31423546000189",
+          "val": 1455.42,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000561",
+          "dia": "02/12/2026",
+          "fav": "AZUQ IMPORTACAO DE MULTIMARCAS LTDA",
+          "doc": "55201668000199",
+          "val": 58.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000562",
+          "dia": "02/12/2026",
+          "fav": "GFP SUPRIMENTOS LTDA",
+          "doc": "64349898000190",
+          "val": 1894.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000563",
+          "dia": "02/12/2026",
+          "fav": "MAX-FER TOOLS COMERCIAL LTDA",
+          "doc": "54793517000104",
+          "val": 180.9,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000564",
+          "dia": "02/12/2026",
+          "fav": "CAIAN LTDA",
+          "doc": "53211921000160",
+          "val": 1390.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000565",
+          "dia": "02/12/2026",
+          "fav": "LUMEN SUPRIMENTAL E LOCACOES LTDA",
+          "doc": "34777255000187",
+          "val": 542.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000566",
+          "dia": "02/12/2026",
+          "fav": "G.R CARNEIRO LTDA",
+          "doc": "43032617000100",
+          "val": 17666.98,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000567",
+          "dia": "02/12/2026",
+          "fav": "REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRA",
+          "doc": "52386933000162",
+          "val": 277.36,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000568",
+          "dia": "02/12/2026",
+          "fav": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+          "doc": "65229985000177",
+          "val": 1252.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000569",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 3180.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000570",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 3535.6,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000571",
+          "dia": "02/12/2026",
+          "fav": "ESTRUTURAL COMERCIO E SERVICOS DE ITAGUAI / RJ LTDA",
+          "doc": "51638027000145",
+          "val": 6100.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000572",
+          "dia": "02/12/2026",
+          "fav": "ATRIUM INDUSTRIA E COMERCIO DE FERRAGENS LTDA",
+          "doc": "46423434000103",
+          "val": 263.3,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000573",
+          "dia": "02/12/2026",
+          "fav": "MATERIAIS DE CONSTRUCAO DINO LTDA",
+          "doc": "33922923000150",
+          "val": 12740.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000574",
+          "dia": "02/12/2026",
+          "fav": "AUTOLUK - COMERCIO DE PNEUMATICOS E PECAS LTDA",
+          "doc": "20063556000134",
+          "val": 880.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000575",
+          "dia": "02/12/2026",
+          "fav": "MAFRA E CHAGAS SERVICOS DE MATERIAL DE CONSTRUCAO LTDA",
+          "doc": "36485009000187",
+          "val": 1850.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000576",
+          "dia": "02/12/2026",
+          "fav": "REOBOT COMERCIO E SERVICOS LTDA",
+          "doc": "11088488000177",
+          "val": 4064.2,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000577",
+          "dia": "02/12/2026",
+          "fav": "DOUGLAS CORDEIRO LTDA",
+          "doc": "27176482000191",
+          "val": 2060.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000578",
+          "dia": "02/12/2026",
+          "fav": "MALUNA COMERCIAL LTDA",
+          "doc": "59113312000154",
+          "val": 2988.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000579",
+          "dia": "02/12/2026",
+          "fav": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+          "doc": "10463704000154",
+          "val": 3258.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000580",
+          "dia": "02/12/2026",
+          "fav": "MADIMBA EMPREENDIMENTOS LTDA",
+          "doc": "47759958000124",
+          "val": 1950.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000581",
+          "dia": "02/12/2026",
+          "fav": "M. CAVALCANTE MERCANTIL LTDA",
+          "doc": "32474127000139",
+          "val": 2741.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000582",
+          "dia": "02/12/2026",
+          "fav": "M. DA CONCEICAO TINTAS LTDA",
+          "doc": "02813983000100",
+          "val": 4164.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000583",
+          "dia": "02/12/2026",
+          "fav": "TY BORTHOLIN COMERCIAL LTDA",
+          "doc": "05291541000130",
+          "val": 2683.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000584",
+          "dia": "02/12/2026",
+          "fav": "REOBOT COMERCIO E SERVICOS LTDA",
+          "doc": "11088488000177",
+          "val": 3325.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000585",
+          "dia": "02/12/2026",
+          "fav": "CAIAN LTDA",
+          "doc": "53211921000160",
+          "val": 1933.5,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000586",
+          "dia": "02/12/2026",
+          "fav": "CURICICA MADEIRAS LTDA",
+          "doc": "65921003000103",
+          "val": 26317.48,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000587",
+          "dia": "02/12/2026",
+          "fav": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+          "doc": "49935709000178",
+          "val": 3360.76,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000588",
+          "dia": "02/12/2026",
+          "fav": "DF MAQUINAS E FERRAMENTAS LTDA",
+          "doc": "21793208000185",
+          "val": 13376.25,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000589",
+          "dia": "02/12/2026",
+          "fav": "DAP MATERIAIS DE CONSTRUCAO LTDA",
+          "doc": "37160129000177",
+          "val": 6480.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000590",
+          "dia": "02/12/2026",
+          "fav": "TOR4 PRODUTOS SERVICOS E CONSULTORIA LTDA",
+          "doc": "46127843000154",
+          "val": 200.82,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000591",
+          "dia": "02/12/2026",
+          "fav": "CURICICA MADEIRAS LTDA",
+          "doc": "65921003000103",
+          "val": 114.96,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -101111,6 +102164,71 @@ const DASHBOARD_DATA = {
         "trecho": "EMPENHO ATE 30 JUN 26"
       }
     },
+    "167298000012026NC000069": {
+      "nc": "167298000012026NC000069",
+      "short_nc": "26NC000069",
+      "om": "BMSA",
+      "ug": "167",
+      "concedente_ug": "167298",
+      "concedente_nome": "UG 167298",
+      "acao": "2919",
+      "pi": "E5PCFSCGRM9",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 82.0,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": -82.0,
+          "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+        }
+      ],
+      "nes": [
+        {
+          "ne": "2026NE000423",
+          "dia": "23/10/2026",
+          "fav": "SOLUTIONS COMERCIO DE MOVEIS PARA ESCRITORIOS E SERVICO",
+          "doc": "50056441000183",
+          "val": 10198.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000487",
+          "dia": "26/11/2026",
+          "fav": "TECNO2000 INDUSTRIA E COMERCIO LTDA",
+          "doc": "21306287000152",
+          "val": 0.0,
+          "proc": "PREGAO 90002/2025",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000496",
+          "dia": "30/11/2026",
+          "fav": "TECNO2000 INDUSTRIA E COMERCIO LTDA",
+          "doc": "21306287000152",
+          "val": 2640.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        }
+      ],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
     "167304000012026NC000001": {
       "nc": "167304000012026NC000001",
       "short_nc": "26NC000001",
@@ -102312,8 +103430,8 @@ const DASHBOARD_DATA = {
       "dia": "17/11/2026",
       "val_alocado": 82.0,
       "val_reduzido": 82.0,
-      "saldo_tela": 82.0,
-      "dias_tela": 15,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "DETALHAMENTO ORCAMENTARIO PARA FINS DE SALDO RESIDUAL",
       "movimentacoes": [
@@ -103978,7 +105096,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 150000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 207.17,
-      "dias_tela": 90,
+      "dias_tela": 91,
       "prazo": "IMEDIATO",
       "obj": "CMAT-BLD-NC000105 - AQS DE MATERIAL PERMANENTE E FERRAMENTAL PARA MANUTENCAO DE VTR BLD. (RCS DESTINADO AO BMSA - 167304 - OM DE MNT). ATD DIEX NO 9964-CL IX_BLD/CMAT/COLOG, DE 13MAI26. EMPENHO IMEDIATO.",
       "movimentacoes": [
@@ -104622,7 +105740,17 @@ const DASHBOARD_DATA = {
           "obj": "DFPC - SERVICO DE PROTECAO, SEGURANCA, MONITORAMENTO E/OU VIGILANCIA / CONF ART 5O DA LEI 10834 DE 29 DEZ 03 E A PORT 102 CMT EX DE 06 MAR 06.DIEX NO 4530-CIA CMDO SV/BMSA(EMPENHO 72HORAS)"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000138",
+          "dia": "02/12/2026",
+          "fav": "L PELLE COMERCIO DE INFORMATICA LTDA",
+          "doc": "01363700000103",
+          "val": 645000.0,
+          "proc": "PE 81/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -104683,7 +105811,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 4255.98,
       "val_reduzido": 0.0,
       "saldo_tela": 1071.25,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26.",
       "movimentacoes": [
@@ -105847,7 +106975,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 4255.99,
       "val_reduzido": 0.0,
       "saldo_tela": 2156.63,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -108234,7 +109362,17 @@ const DASHBOARD_DATA = {
           "obj": "ATD DESPESAS COM SERVICOS DE ENERGIA ELETRICA ATE DEZEMBRO 2026 COM VENCIMENTO EM JAN 2027. DIEX NR 2996 SPAA SGS SDIR DE 9 SET 2025. EMPENHO IMEDIATO"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000540",
+          "dia": "02/12/2026",
+          "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
+          "doc": "60444437000146",
+          "val": 92439.29,
+          "proc": "INEX 123/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -119846,6 +120984,33 @@ const DASHBOARD_DATA = {
           "val": 3898.99,
           "proc": "PE 90006/2026",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000538",
+          "dia": "02/12/2026",
+          "fav": "VINICIUS CHAVES DOS SANTOS",
+          "doc": "05207424000145",
+          "val": 3550.0,
+          "proc": "PE 90002/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000542",
+          "dia": "02/12/2026",
+          "fav": "L F COMERCIO DE ELETRONICOS LTDA",
+          "doc": "52585078000119",
+          "val": 169.84,
+          "proc": "PE 90012/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000543",
+          "dia": "02/12/2026",
+          "fav": "CIMOVEIS COMERCIO DE MOVEIS LTDA",
+          "doc": "39659767000162",
+          "val": 1097.6,
+          "proc": "PE 90030/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -121401,6 +122566,24 @@ const DASHBOARD_DATA = {
           "val": 252280.0,
           "proc": "PE 90006/2025",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000541",
+          "dia": "02/12/2026",
+          "fav": "C R CARLOTO PECAS E SERVICOS LTDA",
+          "doc": "04982434000195",
+          "val": 0.0,
+          "proc": "PE 90006/2026",
+          "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000544",
+          "dia": "02/12/2026",
+          "fav": "SUNERGY FARM AND CONSTRUCTION LTDA",
+          "doc": "54303736000168",
+          "val": 4704.0,
+          "proc": "PE 90020/2025",
+          "prova": "Divergência de PI"
         }
       ],
       "prazo_info": {
@@ -124057,7 +125240,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (SERV. DE IMPLANTACAO DA ISO 9001:2015 E DA ISO 28000:2022.) REF DIEX NO 2780-CLASSE I/COS/1O D SUP DE 14/10/2026. EMPH ATE 15NOV26. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000539",
+          "dia": "02/12/2026",
+          "fav": "RHAFE CONSULTORIA E PROJETOS LTDA.",
+          "doc": "03127133000111",
+          "val": 60914.8,
+          "proc": "",
+          "prova": "Divergência de PI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -125423,7 +126616,17 @@ const DASHBOARD_DATA = {
           "obj": "COPLOG - AQUISICAO DE MATERIAL/PECAS EM APOIO EM APOIO AS ATIVIDADES LOGISTICAS DE TRANSPORTE. CONFORME PLANEJAMENTO DO CH COPLOG. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000537",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 10000.0,
+          "proc": "PE 90001/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -145372,7 +146575,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2100.0,
       "val_reduzido": 2100.0,
       "saldo_tela": 0.48,
-      "dias_tela": 37,
+      "dias_tela": 38,
       "prazo": "31/10/2026",
       "obj": "CMAT-MOTO - AQS SUP/ INSUMOS MNT PREVENTIVA 1O ESC DE VIATURAS NAO BLD. EMPENHO ATE 31 OUT 26. RECOLHER SALDOS ATE 01 NOV 26 - DESCENTRALIZACAO FEITA CONFORME DETERMINADO NO DIEX Nº 6211- E4/EMG/BAAPLOG DE 23 DE OUTUBRO DE 2026.",
       "movimentacoes": [
@@ -146320,6 +147523,80 @@ const DASHBOARD_DATA = {
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "26NC000998": {
+      "nc": "160298000012026NC000998",
+      "short_nc": "26NC000998",
+      "om": "BCMS",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "21A0",
+      "pi": "E5MBPDRDEGE",
+      "nd": "339030",
+      "ndn": "MATERIAL DE CONSUMO",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 0.93,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DO SALDO RESIDUAL. P/ MNT CORRETIVA DE VBTP MSR 6X6 GUARANI.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": -0.93,
+          "obj": "RECOLHIMENTO DO SALDO RESIDUAL. P/ MNT CORRETIVA DE VBTP MSR 6X6 GUARANI."
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "26NC000999": {
+      "nc": "160298000012026NC000999",
+      "short_nc": "26NC000999",
+      "om": "BCMS",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "21A0",
+      "pi": "E5MBSUNPREV",
+      "nd": "339030",
+      "ndn": "MATERIAL DE CONSUMO",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 4.66,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DO SALDO RESIDUAL",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339030",
+          "ndn": "MATERIAL DE CONSUMO",
+          "val": -4.66,
+          "obj": "RECOLHIMENTO DO SALDO RESIDUAL"
+        }
+      ],
+      "nes": [],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -152096,7 +153373,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.47,
       "val_reduzido": 0.47,
       "saldo_tela": 0.15,
-      "dias_tela": 55,
+      "dias_tela": 56,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
       "movimentacoes": [
@@ -152241,7 +153518,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 14.46,
       "val_reduzido": 14.46,
       "saldo_tela": 14.46,
-      "dias_tela": 55,
+      "dias_tela": 56,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO DE SALDO",
       "movimentacoes": [
@@ -153155,7 +154432,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.32,
       "val_reduzido": 0.32,
       "saldo_tela": 0.32,
-      "dias_tela": 20,
+      "dias_tela": 21,
       "prazo": "Não informado na NC",
       "obj": "ALTERACAO DE ND.",
       "movimentacoes": [
@@ -153228,7 +154505,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 0.3,
       "val_reduzido": 0.3,
       "saldo_tela": 0.3,
-      "dias_tela": 20,
+      "dias_tela": 21,
       "prazo": "Não informado na NC",
       "obj": "ALTERACAO DE ND.",
       "movimentacoes": [
@@ -153330,6 +154607,240 @@ const DASHBOARD_DATA = {
           "doc": "37512517000170",
           "val": 40000.69,
           "proc": "PREGAO 90001/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000368",
+          "dia": "02/12/2026",
+          "fav": "GARDA COMERCIAL LTDA",
+          "doc": "64655198000124",
+          "val": 1464.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000369",
+          "dia": "02/12/2026",
+          "fav": "DINOVO COMERCIO E REPRESENTACAO LTDA",
+          "doc": "44680663000170",
+          "val": 1048.2,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000370",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2047.6,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000372",
+          "dia": "02/12/2026",
+          "fav": "VEIGA & GOMES COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "28864805000100",
+          "val": 15344.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000373",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 5462.1,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000375",
+          "dia": "02/12/2026",
+          "fav": "JK MULTI LTDA",
+          "doc": "47033478000181",
+          "val": 15180.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000388",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 4536.7,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000389",
+          "dia": "02/12/2026",
+          "fav": "54.789.861 AGHATA DELA FAVERA DE AMORIM",
+          "doc": "54789861000120",
+          "val": 983.0,
+          "proc": "DISPENSA 25/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000390",
+          "dia": "02/12/2026",
+          "fav": "B P BERALDE LTDA",
+          "doc": "66856347000149",
+          "val": 2660.09,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000391",
+          "dia": "02/12/2026",
+          "fav": "65.183.891 EUCLIDES MONTEIRO BAPTISTA",
+          "doc": "65183891000104",
+          "val": 2260.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000392",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000393",
+          "dia": "02/12/2026",
+          "fav": "ARTHUR ALBERTO BARROSO RODRIGUES E CIA LTDA",
+          "doc": "52622808000104",
+          "val": 1002.44,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000394",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000396",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000377",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 2574.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000378",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 577.44,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000379",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 1739.89,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000380",
+          "dia": "02/12/2026",
+          "fav": "BS SOLUCOES ACOS E FERRAGENS LTDA",
+          "doc": "33496591000199",
+          "val": 1960.81,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000381",
+          "dia": "02/12/2026",
+          "fav": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+          "doc": "65229985000177",
+          "val": 880.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000382",
+          "dia": "02/12/2026",
+          "fav": "SLLIMA COMERCIO E SERVICOS OFFSHORE LTDA",
+          "doc": "48859449000136",
+          "val": 630.32,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000383",
+          "dia": "02/12/2026",
+          "fav": "MEGA PRODUTOS, LOCACOES E SERVICOS LTDA",
+          "doc": "29562351000178",
+          "val": 142.2,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000384",
+          "dia": "02/12/2026",
+          "fav": "34.290.872 SARA SOL VIANA",
+          "doc": "34290872000153",
+          "val": 6800.0,
+          "proc": "DISPENSA 34/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000385",
+          "dia": "02/12/2026",
+          "fav": "VENDOR COMERCIO DE PRODUTOS LTDA",
+          "doc": "35279491000136",
+          "val": 994.0,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000386",
+          "dia": "02/12/2026",
+          "fav": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+          "doc": "33388826000129",
+          "val": 254.19,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000387",
+          "dia": "02/12/2026",
+          "fav": "BARBIN EMPRESARIAL LTDA",
+          "doc": "39999415000156",
+          "val": 1346.64,
+          "proc": "DISPENSA 26/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000400",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 4142.95,
+          "proc": "PREGAO 90003/2025",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
@@ -153439,14 +154950,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBPDRDEGE",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 0.85,
       "val_reduzido": 0.85,
-      "saldo_tela": 0.85,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -153484,14 +154995,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBSUNPREV",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 4.66,
       "val_reduzido": 4.66,
-      "saldo_tela": 4.66,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -153529,14 +155040,14 @@ const DASHBOARD_DATA = {
       "concedente_nome": "BCMS - Batalhão Central de Manutenção e Suprimento",
       "acao": "21A0",
       "pi": "E5MBPDRDEGE",
-      "nd": "339030",
-      "ndn": "MATERIAL DE CONSUMO",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "01/12/2026",
       "val_alocado": 0.08,
       "val_reduzido": 0.08,
-      "saldo_tela": 0.08,
-      "dias_tela": 1,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "MUDANCA DE ND PARA RECOLHIMENTO",
       "movimentacoes": [
@@ -159433,7 +160944,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 372503.02,
       "val_reduzido": 0.0,
       "saldo_tela": 0.01,
-      "dias_tela": 0,
+      "dias_tela": 1,
       "prazo": "IMEDIATO",
       "obj": "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO",
       "movimentacoes": [
@@ -159446,7 +160957,62 @@ const DASHBOARD_DATA = {
           "obj": "C MAT-MOTO - AQS PECA, SUP E INSUMO MNT VTR NAO BLD. EMPH IMEDIATO"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000395",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 130060.01,
+          "proc": "PREGAO 90001/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000397",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 73200.0,
+          "proc": "PREGAO 90019/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000398",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 91727.3,
+          "proc": "PREGAO 90019/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000399",
+          "dia": "02/12/2026",
+          "fav": "MS COMERCIO E SERVICOS DE PRODUTOS INDUSTRIAIS E AUTOMO",
+          "doc": "37512517000170",
+          "val": 70299.7,
+          "proc": "PREGAO 90001/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000401",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 0.0,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000402",
+          "dia": "02/12/2026",
+          "fav": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+          "doc": "33739848000196",
+          "val": 7216.0,
+          "proc": "PREGAO 00032/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -160943,7 +162509,17 @@ const DASHBOARD_DATA = {
           "obj": "2026 . 31834 STA DIV ADM EM . 3 SGT EDUARDO MALHEIRO DE SOUSA . CPF 136.188.93736 . CML . INDZ TRNP MESMA SEDE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000376",
+          "dia": "02/12/2026",
+          "fav": "EDUARDO MALHEIRO DE SOUSA",
+          "doc": "13618893736",
+          "val": 1333.8,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -161808,6 +163384,24 @@ const DASHBOARD_DATA = {
           "fav": "DM IMPORTACAO E COMERCIO DE SUPRIMENTOS LTDA",
           "doc": "46613430000180",
           "val": 1352.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000127",
+          "dia": "01/12/2026",
+          "fav": "INOVABRAS PRODUTOS INTELIGENTES LTDA",
+          "doc": "18467445000141",
+          "val": 105.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000128",
+          "dia": "01/12/2026",
+          "fav": "ELETROQUIP COMERCIO E LICITACOES LTDA",
+          "doc": "05854663000197",
+          "val": 89.78,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -163828,7 +165422,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1250.0,
       "val_reduzido": 0.0,
       "saldo_tela": 42.83,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -163893,7 +165487,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 97817.0,
       "val_reduzido": 0.0,
       "saldo_tela": 327.8,
-      "dias_tela": 315,
+      "dias_tela": 316,
       "prazo": "31/05/2026",
       "obj": "ATENDE PAASSEX REGULAR 2026, REF A ITENS APROVADOS PARA O - BCMS. EMPREGAR CONFORME LEGISLAÇÃO EM VIGOR. EMPENHAR ATÉ 31 DE MAIO 26. LIQUIDAR ATÉ 30 SET 26",
       "movimentacoes": [
@@ -164773,7 +166367,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1250.0,
       "val_reduzido": 0.0,
       "saldo_tela": 119.55,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -169132,7 +170726,26 @@ const DASHBOARD_DATA = {
           "obj": "EXC PERSEU-REU PCP PLJ E 3º REC-BA AP LOG EX-PASSAGENS E DIARIA. EMPENHO IMEDIATO. ESSA UG NAO DEVE ALT ND/UGR.ATENDE DIEX NR 6442 DPG/CH PREP F TER/COTER, DE 18JUN 26"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000371",
+          "dia": "02/12/2026",
+          "fav": "PE & RJ COMERCIO E REPRESENTACOES LTDA",
+          "doc": "47378532000120",
+          "val": 57.4,
+          "proc": "DISPENSA 33/2026",
+          "prova": "Divergência de UG"
+        },
+        {
+          "ne": "2026NE000374",
+          "dia": "02/12/2026",
+          "fav": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+          "doc": "50391734000117",
+          "val": 466.9,
+          "proc": "PREGAO 90003/2025",
+          "prova": "Divergência de UG"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -174186,13 +175799,13 @@ const DASHBOARD_DATA = {
       "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
       "acao": "21A0",
       "pi": "E5MMPDRDEGE",
-      "nd": "339039",
-      "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "02/12/2026",
       "val_alocado": 476.79,
       "val_reduzido": 476.79,
-      "saldo_tela": 0.79,
+      "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "AJUS ND",
@@ -174212,6 +175825,51 @@ const DASHBOARD_DATA = {
           "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
           "val": 476.79,
           "obj": "AJUS ND"
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "26NC000239": {
+      "nc": "160238000012026NC000239",
+      "short_nc": "26NC000239",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160238",
+      "concedente_nome": "Ba Ap Log - Base de Apoio Logístico",
+      "acao": "21A0",
+      "pi": "E5MMPDRDEGE",
+      "nd": "339000",
+      "ndn": "APLICACOES DIRETAS",
+      "op_principal": "DETALHAMENTO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.79,
+      "val_reduzido": 0.79,
+      "saldo_tela": 0.79,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339000",
+          "ndn": "APLICACOES DIRETAS",
+          "val": 0.79,
+          "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
+        },
+        {
+          "dia": "03/12/2026",
+          "op": "DETALHAMENTO DE CREDITO",
+          "nd": "339039",
+          "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+          "val": -0.79,
+          "obj": "AJUSTE DE ND PARA RECOLHIMENTO DE CREDITO"
         }
       ],
       "nes": [],
@@ -174402,8 +176060,8 @@ const DASHBOARD_DATA = {
       "dia": "22/09/2026",
       "val_alocado": 10000.0,
       "val_reduzido": 0.0,
-      "saldo_tela": 5.55,
-      "dias_tela": 71,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
       "prazo": "31/10/2026",
       "obj": "ATENDE DIEX NR 4954, DE 31 AGO 26. FINALIDADE: ATENDER O CERIMONIAL MILITAR - PASSAGEM DE COMANDO DA BASE DE APOIO LOGISTICO. OM FAVORECIDA BA AP LOG EX (012369). EMPENHAR ATE 31 OUT 26. SUBITENS CONFORME BT 30.411-01 - CSUP. PROIBIDO DETAORC.",
       "movimentacoes": [
@@ -174663,6 +176321,43 @@ const DASHBOARD_DATA = {
           "nd": "339039",
           "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
           "val": -14.75,
+          "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
+        }
+      ],
+      "nes": [],
+      "prazo_info": {
+        "tipo": "",
+        "fonte": "",
+        "regra": "texto da NC sem prazo",
+        "trecho": ""
+      }
+    },
+    "26NC001003": {
+      "nc": "160298000012026NC001003",
+      "short_nc": "26NC001003",
+      "om": "BAAPLOG",
+      "ug": "160",
+      "concedente_ug": "160298",
+      "concedente_nome": "Comando Militar do Leste (CML)",
+      "acao": "212B",
+      "pi": "E6SUPLJA3RR",
+      "nd": "339039",
+      "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+      "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+      "dia": "03/12/2026",
+      "val_alocado": 0.0,
+      "val_reduzido": 5.55,
+      "saldo_tela": 0.0,
+      "dias_tela": 0,
+      "prazo": "Não informado na NC",
+      "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO.",
+      "movimentacoes": [
+        {
+          "dia": "03/12/2026",
+          "op": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
+          "nd": "339039",
+          "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
+          "val": -5.55,
           "obj": "RECOLHIMENTO DE CREDITO POR PRAZO EXPIRADO."
         }
       ],
@@ -178862,7 +180557,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 45997.0,
       "val_reduzido": 0.0,
       "saldo_tela": 927.0,
-      "dias_tela": 114,
+      "dias_tela": 115,
       "prazo": "30/10/2026",
       "obj": "(012369-BA AP LOG EX)CSUP-DIVSUBS-PLJ-AQS QR 2A PRV SET26-FEV27(OBS REGRAS BT30.410-01).R$7,00.22D.05M.68H.REF: PDRLOG 2026.EMPH ATE 30OUT26.SALDO NA PRV:RP5.921,67.NEALIQ35.784,81.DSPN210,79.TRNF-6.363,00.ADNT0,00.PRB DETAORC.",
       "movimentacoes": [
@@ -180289,6 +181984,15 @@ const DASHBOARD_DATA = {
           "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
           "doc": "13378981000157",
           "val": 1783.32,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000516",
+          "dia": "02/12/2026",
+          "fav": "FACILITA SERVICOS E COMERCIO DE PRODUTOS INDUSTRIAIS E",
+          "doc": "13004212000199",
+          "val": 476.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -182882,7 +184586,7 @@ const DASHBOARD_DATA = {
           "dia": "16/11/2026",
           "fav": "JOAQUIM VITOR DE ARAUJO PEREIRA",
           "doc": "60327682361",
-          "val": 17857.04,
+          "val": 35714.08,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         },
@@ -183130,7 +184834,7 @@ const DASHBOARD_DATA = {
       "dia": "02/12/2026",
       "val_alocado": 17857.04,
       "val_reduzido": 0.0,
-      "saldo_tela": 17857.04,
+      "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
       "obj": "ATENDE ADITAMENTO 2A BOL DGP 111_25 SET 26_QSG FAVORECIDO CAP JOAQUIM VITOR DE ARA JO PEREIRA 60327682361 REFERENTE PLANEJAMENTO SIPEO 99625",
@@ -187553,7 +189257,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2745.66,
       "val_reduzido": 0.0,
       "saldo_tela": 31.81,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -188193,7 +189897,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 88253.66,
       "val_reduzido": 0.0,
       "saldo_tela": 540.04,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "30/09/2026",
       "obj": "ATD DESPESAS COM FUNADOM 2 COTA, CONFORME PDR SSEX 2026. LIQUIDAR ATE 30SET26 LIQ. MENSALMENTE. AUTORIZACAO PARA DETAORC CONF. LEGISLACAO VIGENTE.",
       "movimentacoes": [
@@ -188654,7 +190358,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1092.99,
       "val_reduzido": 0.0,
       "saldo_tela": 285.74,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "16/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
       "movimentacoes": [
@@ -195093,7 +196797,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 2570.0,
       "val_reduzido": 0.0,
       "saldo_tela": 95.0,
-      "dias_tela": 141,
+      "dias_tela": 142,
       "prazo": "IMEDIATO",
       "obj": "(040535-DC MUN)CSUP-DIVSUBS-SOL-PAG DIARIAS. OBS LEGISLACAO VIGENTE (ATENDE OS 14-DPIC/C SUP, 29MAIO26-1O CONGRESSO DE LOGISTICA) CFE DIEX NO 15790-CSUP/COLOG, 07JUL26. EMPH IMEDIATO. PRB DETAORC.",
       "movimentacoes": [
@@ -197477,7 +199181,17 @@ const DASHBOARD_DATA = {
           "obj": "(040535? D C MUN) C SUP - DIV MUN ? SOL - CONTRATACAO DE SERVICOS P/ RECUPERACAO DE COBERTURA DE PAIOL. CONF DIEX 2699, DE 19 NOV 26. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000411",
+          "dia": "02/12/2026",
+          "fav": "GENAP EMPREENDIMENTOS LTDA",
+          "doc": "33323653000160",
+          "val": 45000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -201718,7 +203432,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1750.0,
       "val_reduzido": 0.0,
       "saldo_tela": 0.94,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26. REFERENTE.",
       "movimentacoes": [
@@ -203488,7 +205202,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 1750.0,
       "val_reduzido": 0.0,
       "saldo_tela": 233.91,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -206450,6 +208164,51 @@ const DASHBOARD_DATA = {
           "val": 420.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000592",
+          "dia": "02/12/2026",
+          "fav": "EVF COMERCIO E SERVICOS LTDA",
+          "doc": "59058235000187",
+          "val": 11999.92,
+          "proc": "PE 90006/2025",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000593",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 1999.2,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000594",
+          "dia": "02/12/2026",
+          "fav": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+          "doc": "49935709000178",
+          "val": 476.94,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000595",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 499.8,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
+          "ne": "2026NE000596",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 212.43,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         }
       ],
       "prazo_info": {
@@ -206648,7 +208407,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 15000.0,
       "val_reduzido": 0.0,
       "saldo_tela": 66.71,
-      "dias_tela": 0,
+      "dias_tela": 1,
       "prazo": "IMEDIATO",
       "obj": "DESCENTRALIZACAO P/ MNT CORRETIVA ARMT. EMPENHO IMEDIATO.",
       "movimentacoes": [
@@ -212976,6 +214735,15 @@ const DASHBOARD_DATA = {
           "val": 25942.77,
           "proc": "PE 90005/2026",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000137",
+          "dia": "02/12/2026",
+          "fav": "IDA APARECIDA GUTIERREZ DOURADO",
+          "doc": "08640642000167",
+          "val": 9899.91,
+          "proc": "PE 90001/2026",
+          "prova": "Divergência de UG"
         }
       ],
       "prazo_info": {
@@ -213606,7 +215374,368 @@ const DASHBOARD_DATA = {
           "obj": "CMAT-ARMT - AQUISICAO DOS INSUMOS PARA MANUTENCAO DE ARMAMENTOS. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000552",
+          "dia": "02/12/2026",
+          "fav": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+          "doc": "29681868000186",
+          "val": 6133.5,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000553",
+          "dia": "02/12/2026",
+          "fav": "ANGRA LUZ COMERCIO E DISTRIBUIDORA DE MATERIAIS ELETRIC",
+          "doc": "13652354000162",
+          "val": 601.2,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000554",
+          "dia": "02/12/2026",
+          "fav": "ATLANTA COMERCIO LTDA",
+          "doc": "28100000000182",
+          "val": 1017.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000555",
+          "dia": "02/12/2026",
+          "fav": "FORTE RAIZ MATERIAIS DE LIMPEZA E HIGIENE PESSOAL LTDA",
+          "doc": "57494198000124",
+          "val": 2200.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000556",
+          "dia": "02/12/2026",
+          "fav": "MAX QUALITY COMERCIO LTDA",
+          "doc": "42810782000174",
+          "val": 890.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000557",
+          "dia": "02/12/2026",
+          "fav": "LEOPARDO ATACADISTA LTDA",
+          "doc": "62434545000163",
+          "val": 5031.54,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000558",
+          "dia": "02/12/2026",
+          "fav": "PVD ATACADISTA LTDA",
+          "doc": "57785352000117",
+          "val": 1106.97,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000559",
+          "dia": "02/12/2026",
+          "fav": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+          "doc": "10463704000154",
+          "val": 748.86,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000560",
+          "dia": "02/12/2026",
+          "fav": "JPC COMERCIO DE PECAS E PRESTACAO DE SERVICOS LTDA",
+          "doc": "31423546000189",
+          "val": 1455.42,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000561",
+          "dia": "02/12/2026",
+          "fav": "AZUQ IMPORTACAO DE MULTIMARCAS LTDA",
+          "doc": "55201668000199",
+          "val": 58.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000562",
+          "dia": "02/12/2026",
+          "fav": "GFP SUPRIMENTOS LTDA",
+          "doc": "64349898000190",
+          "val": 1894.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000563",
+          "dia": "02/12/2026",
+          "fav": "MAX-FER TOOLS COMERCIAL LTDA",
+          "doc": "54793517000104",
+          "val": 180.9,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000564",
+          "dia": "02/12/2026",
+          "fav": "CAIAN LTDA",
+          "doc": "53211921000160",
+          "val": 1390.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000565",
+          "dia": "02/12/2026",
+          "fav": "LUMEN SUPRIMENTAL E LOCACOES LTDA",
+          "doc": "34777255000187",
+          "val": 542.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000566",
+          "dia": "02/12/2026",
+          "fav": "G.R CARNEIRO LTDA",
+          "doc": "43032617000100",
+          "val": 17666.98,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000567",
+          "dia": "02/12/2026",
+          "fav": "REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRA",
+          "doc": "52386933000162",
+          "val": 277.36,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000568",
+          "dia": "02/12/2026",
+          "fav": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+          "doc": "65229985000177",
+          "val": 1252.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000569",
+          "dia": "02/12/2026",
+          "fav": "RARIDADE COMERCIO E SERVICO LTDA",
+          "doc": "62763892000130",
+          "val": 3180.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000570",
+          "dia": "02/12/2026",
+          "fav": "GR DISTRIBUICAO E SERVICOS LTDA",
+          "doc": "34530491000102",
+          "val": 3535.6,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000571",
+          "dia": "02/12/2026",
+          "fav": "ESTRUTURAL COMERCIO E SERVICOS DE ITAGUAI / RJ LTDA",
+          "doc": "51638027000145",
+          "val": 6100.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000572",
+          "dia": "02/12/2026",
+          "fav": "ATRIUM INDUSTRIA E COMERCIO DE FERRAGENS LTDA",
+          "doc": "46423434000103",
+          "val": 263.3,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000573",
+          "dia": "02/12/2026",
+          "fav": "MATERIAIS DE CONSTRUCAO DINO LTDA",
+          "doc": "33922923000150",
+          "val": 12740.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000574",
+          "dia": "02/12/2026",
+          "fav": "AUTOLUK - COMERCIO DE PNEUMATICOS E PECAS LTDA",
+          "doc": "20063556000134",
+          "val": 880.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000575",
+          "dia": "02/12/2026",
+          "fav": "MAFRA E CHAGAS SERVICOS DE MATERIAL DE CONSTRUCAO LTDA",
+          "doc": "36485009000187",
+          "val": 1850.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000576",
+          "dia": "02/12/2026",
+          "fav": "REOBOT COMERCIO E SERVICOS LTDA",
+          "doc": "11088488000177",
+          "val": 4064.2,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000577",
+          "dia": "02/12/2026",
+          "fav": "DOUGLAS CORDEIRO LTDA",
+          "doc": "27176482000191",
+          "val": 2060.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000578",
+          "dia": "02/12/2026",
+          "fav": "MALUNA COMERCIAL LTDA",
+          "doc": "59113312000154",
+          "val": 2988.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000579",
+          "dia": "02/12/2026",
+          "fav": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+          "doc": "10463704000154",
+          "val": 3258.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000580",
+          "dia": "02/12/2026",
+          "fav": "MADIMBA EMPREENDIMENTOS LTDA",
+          "doc": "47759958000124",
+          "val": 1950.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000581",
+          "dia": "02/12/2026",
+          "fav": "M. CAVALCANTE MERCANTIL LTDA",
+          "doc": "32474127000139",
+          "val": 2741.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000582",
+          "dia": "02/12/2026",
+          "fav": "M. DA CONCEICAO TINTAS LTDA",
+          "doc": "02813983000100",
+          "val": 4164.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000583",
+          "dia": "02/12/2026",
+          "fav": "TY BORTHOLIN COMERCIAL LTDA",
+          "doc": "05291541000130",
+          "val": 2683.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000584",
+          "dia": "02/12/2026",
+          "fav": "REOBOT COMERCIO E SERVICOS LTDA",
+          "doc": "11088488000177",
+          "val": 3325.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000585",
+          "dia": "02/12/2026",
+          "fav": "CAIAN LTDA",
+          "doc": "53211921000160",
+          "val": 1933.5,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000586",
+          "dia": "02/12/2026",
+          "fav": "CURICICA MADEIRAS LTDA",
+          "doc": "65921003000103",
+          "val": 26317.48,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000587",
+          "dia": "02/12/2026",
+          "fav": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+          "doc": "49935709000178",
+          "val": 3360.76,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000588",
+          "dia": "02/12/2026",
+          "fav": "DF MAQUINAS E FERRAMENTAS LTDA",
+          "doc": "21793208000185",
+          "val": 13376.25,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000589",
+          "dia": "02/12/2026",
+          "fav": "DAP MATERIAIS DE CONSTRUCAO LTDA",
+          "doc": "37160129000177",
+          "val": 6480.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000590",
+          "dia": "02/12/2026",
+          "fav": "TOR4 PRODUTOS SERVICOS E CONSULTORIA LTDA",
+          "doc": "46127843000154",
+          "val": 200.82,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000591",
+          "dia": "02/12/2026",
+          "fav": "CURICICA MADEIRAS LTDA",
+          "doc": "65921003000103",
+          "val": 114.96,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -217456,7 +219585,17 @@ const DASHBOARD_DATA = {
           "obj": "DFPC - SERVICO DE PROTECAO, SEGURANCA, MONITORAMENTO E/OU VIGILANCIA / CONF ART 5O DA LEI 10834 DE 29 DEZ 03 E A PORT 102 CMT EX DE 06 MAR 06.DIEX NO 4530-CIA CMDO SV/BMSA(EMPENHO 72HORAS)"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000138",
+          "dia": "02/12/2026",
+          "fav": "L PELLE COMERCIO DE INFORMATICA LTDA",
+          "doc": "01363700000103",
+          "val": 645000.0,
+          "proc": "PE 81/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -217517,7 +219656,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 4255.98,
       "val_reduzido": 0.0,
       "saldo_tela": 1071.25,
-      "dias_tela": 327,
+      "dias_tela": 328,
       "prazo": "31/03/2026",
       "obj": "1ª PARCELA UGPD ATENDE DESPESA COM AQUISIÇÃO DE INSUMOS PARA ATENDIMENTOS INT VEDADA AQUISIÇÃO DE OPME E INSUMOS ONCOLÓGICOS. REF.: JAN/FEV/MAR 26. EMPENHAR ATÉ 31/MAR/26.",
       "movimentacoes": [
@@ -218681,7 +220820,7 @@ const DASHBOARD_DATA = {
       "val_alocado": 4255.99,
       "val_reduzido": 0.0,
       "saldo_tela": 2156.63,
-      "dias_tela": 77,
+      "dias_tela": 78,
       "prazo": "19/10/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 19OUT26",
       "movimentacoes": [
@@ -221021,7 +223160,17 @@ const DASHBOARD_DATA = {
           "obj": "ATD DESPESAS COM SERVICOS DE ENERGIA ELETRICA ATE DEZEMBRO 2026 COM VENCIMENTO EM JAN 2027. DIEX NR 2996 SPAA SGS SDIR DE 9 SET 2025. EMPENHO IMEDIATO"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000540",
+          "dia": "02/12/2026",
+          "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
+          "doc": "60444437000146",
+          "val": 92439.29,
+          "proc": "INEX 123/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -227182,6 +229331,33 @@ const DASHBOARD_DATA = {
           "val": 3898.99,
           "proc": "PE 90006/2026",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000538",
+          "dia": "02/12/2026",
+          "fav": "VINICIUS CHAVES DOS SANTOS",
+          "doc": "05207424000145",
+          "val": 3550.0,
+          "proc": "PE 90002/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000542",
+          "dia": "02/12/2026",
+          "fav": "L F COMERCIO DE ELETRONICOS LTDA",
+          "doc": "52585078000119",
+          "val": 169.84,
+          "proc": "PE 90012/2026",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000543",
+          "dia": "02/12/2026",
+          "fav": "CIMOVEIS COMERCIO DE MOVEIS LTDA",
+          "doc": "39659767000162",
+          "val": 1097.6,
+          "proc": "PE 90030/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -228737,6 +230913,24 @@ const DASHBOARD_DATA = {
           "val": 252280.0,
           "proc": "PE 90006/2025",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000541",
+          "dia": "02/12/2026",
+          "fav": "C R CARLOTO PECAS E SERVICOS LTDA",
+          "doc": "04982434000195",
+          "val": 0.0,
+          "proc": "PE 90006/2026",
+          "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000544",
+          "dia": "02/12/2026",
+          "fav": "SUNERGY FARM AND CONSTRUCTION LTDA",
+          "doc": "54303736000168",
+          "val": 4704.0,
+          "proc": "PE 90020/2025",
+          "prova": "Divergência de PI"
         }
       ],
       "prazo_info": {
@@ -231393,7 +233587,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS -MNT OP. OBS REGRAS DO BT30.409-01. (SERV. DE IMPLANTACAO DA ISO 9001:2015 E DA ISO 28000:2022.) REF DIEX NO 2780-CLASSE I/COS/1O D SUP DE 14/10/2026. EMPH ATE 15NOV26. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000539",
+          "dia": "02/12/2026",
+          "fav": "RHAFE CONSULTORIA E PROJETOS LTDA.",
+          "doc": "03127133000111",
+          "val": 60914.8,
+          "proc": "",
+          "prova": "Divergência de PI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -232759,7 +234963,17 @@ const DASHBOARD_DATA = {
           "obj": "COPLOG - AQUISICAO DE MATERIAL/PECAS EM APOIO EM APOIO AS ATIVIDADES LOGISTICAS DE TRANSPORTE. CONFORME PLANEJAMENTO DO CH COPLOG. EMPENHO IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000537",
+          "dia": "02/12/2026",
+          "fav": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+          "doc": "13378981000157",
+          "val": 10000.0,
+          "proc": "PE 90001/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -244571,21 +246785,21 @@ const DASHBOARD_DATA = {
       "cred": 763018.8
     },
     {
-      "data": "03/12",
-      "prov": 55989877.11,
-      "emp": 55872119.13,
-      "liq": 32862409.67,
-      "pag": 32025779.25,
-      "cred": 26237.0
+      "data": "04/12",
+      "prov": 55989783.49,
+      "emp": 55889976.17,
+      "liq": 33341278.66,
+      "pag": 32120617.52,
+      "cred": 8286.34
     }
   ],
   "topFornecedores": [
     {
       "nome": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
       "cnpj": "33.739.848/0001-96",
-      "qtdNEs": 23,
+      "qtdNEs": 24,
       "omds": "BCMS, BMSA",
-      "val": 5357803.29
+      "val": 5365019.29
     },
     {
       "nome": "JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA",
@@ -244597,16 +246811,16 @@ const DASHBOARD_DATA = {
     {
       "nome": "GENAP EMPREENDIMENTOS LTDA",
       "cnpj": "33.323.653/0001-60",
-      "qtdNEs": 11,
+      "qtdNEs": 12,
       "omds": "1º D Sup, BCMS, BMSA, D C Mun",
-      "val": 2642166.19
+      "val": 2687166.19
     },
     {
       "nome": "LIGHT SERVICOS DE ELETRICIDADE S A",
       "cnpj": "60.444.437/0001-46",
-      "qtdNEs": 32,
+      "qtdNEs": 33,
       "omds": "1º D Sup, BCMS, BMSA, Ba Ap Log, D C Mun, ECT",
-      "val": 2239946.49
+      "val": 2332385.78
     },
     {
       "nome": "MANUTECOM - MANUTENCAO DE INFRAESTRUTURAS LTDA",
@@ -244651,6 +246865,20 @@ const DASHBOARD_DATA = {
       "val": 1115100.0
     },
     {
+      "nome": "L PELLE COMERCIO DE INFORMATICA LTDA",
+      "cnpj": "01.363.700/0001-03",
+      "qtdNEs": 6,
+      "omds": "1º D Sup, BCMS, BMSA",
+      "val": 973234.5
+    },
+    {
+      "nome": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "13.378.981/0001-57",
+      "qtdNEs": 39,
+      "omds": "1º D Sup, BCMS, BMSA, Ba Ap Log, ECT",
+      "val": 948709.12
+    },
+    {
       "nome": "AIRPHOENIX SERVICOS INTERNACIONAIS LTDA",
       "cnpj": "04.254.554/0001-76",
       "qtdNEs": 4,
@@ -244670,20 +246898,6 @@ const DASHBOARD_DATA = {
       "qtdNEs": 2,
       "omds": "ECT",
       "val": 890000.0
-    },
-    {
-      "nome": "TRIANGULO CONSTRUTORA E SERVICOS LTDA",
-      "cnpj": "21.219.926/0001-42",
-      "qtdNEs": 3,
-      "omds": "BCMS, Ba Ap Log",
-      "val": 840849.84
-    },
-    {
-      "nome": "REI DAS OBRAS CONSTRUTORA LTDA.",
-      "cnpj": "28.452.344/0001-50",
-      "qtdNEs": 8,
-      "omds": "1º D Sup",
-      "val": 812947.25
     }
   ],
   "topProcessos": [
@@ -244754,6 +246968,12 @@ const DASHBOARD_DATA = {
       "val": 668103.42
     },
     {
+      "proc": "PE 81/2026",
+      "objeto": "CONTRATACAO DE SERVICO DE INSTALACAO DE VIDEOMONITORAMENTO NO BMSA //UGG 160304 PE 81/2026 2026NC407",
+      "omds": "BMSA",
+      "val": 645000.0
+    },
+    {
       "proc": "INEX 75/2026",
       "objeto": "2026NC005827 DA DIRETORIA DE GESTAO ORCAMENTARIA, INEX 75/2026, CONFORME REQ DO FISCAL DE CONTRATO. ",
       "omds": "1º D Sup",
@@ -244770,15 +246990,1297 @@ const DASHBOARD_DATA = {
       "objeto": "2026NC408681/COEX DE 10JUN26, PE 18/2023 - 160069 - CENTRO DE OBTENCOES DO EX RCITO, CONFORME REQ 04",
       "omds": "1º D Sup",
       "val": 544870.0
-    },
-    {
-      "proc": "PE 90001/2026",
-      "objeto": "AQUISICAO DE MATERIAL PERMANENTE PARA O ALMOXARIFADO DO BMSA // UGG 160270 - PE 90001/2026 // 2026NC",
-      "omds": "1º D Sup, BMSA, ECT",
-      "val": 528785.62
     }
   ],
   "todasNEs": [
+    {
+      "ne": "2026NE000516",
+      "ug": "160238",
+      "omSigla": "Ba Ap Log",
+      "credor": "FACILITA SERVICOS E COMERCIO DE PRODUTOS INDUSTRIAIS E",
+      "cnpj": "13004212000199",
+      "valor": 476.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC417959",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19380.0
+    },
+    {
+      "ne": "2026NE000411",
+      "ug": "160246",
+      "omSigla": "D C Mun",
+      "credor": "GENAP EMPREENDIMENTOS LTDA",
+      "cnpj": "33323653000160",
+      "valor": 45000.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC423010",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 90000.0
+    },
+    {
+      "ne": "2026NE000552",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+      "cnpj": "29681868000186",
+      "valor": 6133.5,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000553",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "ANGRA LUZ COMERCIO E DISTRIBUIDORA DE MATERIAIS ELETRIC",
+      "cnpj": "13652354000162",
+      "valor": 601.2,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000554",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "ATLANTA COMERCIO LTDA",
+      "cnpj": "28100000000182",
+      "valor": 1017.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000555",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "FORTE RAIZ MATERIAIS DE LIMPEZA E HIGIENE PESSOAL LTDA",
+      "cnpj": "57494198000124",
+      "valor": 2200.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000556",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MAX QUALITY COMERCIO LTDA",
+      "cnpj": "42810782000174",
+      "valor": 890.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000557",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "LEOPARDO ATACADISTA LTDA",
+      "cnpj": "62434545000163",
+      "valor": 5031.54,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000558",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "PVD ATACADISTA LTDA",
+      "cnpj": "57785352000117",
+      "valor": 1106.97,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000559",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+      "cnpj": "10463704000154",
+      "valor": 748.86,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000560",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "JPC COMERCIO DE PECAS E PRESTACAO DE SERVICOS LTDA",
+      "cnpj": "31423546000189",
+      "valor": 1455.42,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000561",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "AZUQ IMPORTACAO DE MULTIMARCAS LTDA",
+      "cnpj": "55201668000199",
+      "valor": 58.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000562",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "GFP SUPRIMENTOS LTDA",
+      "cnpj": "64349898000190",
+      "valor": 1894.4,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000563",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MAX-FER TOOLS COMERCIAL LTDA",
+      "cnpj": "54793517000104",
+      "valor": 180.9,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000564",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "CAIAN LTDA",
+      "cnpj": "53211921000160",
+      "valor": 1390.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000565",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "LUMEN SUPRIMENTAL E LOCACOES LTDA",
+      "cnpj": "34777255000187",
+      "valor": 542.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000566",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "G.R CARNEIRO LTDA",
+      "cnpj": "43032617000100",
+      "valor": 17666.98,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000567",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRA",
+      "cnpj": "52386933000162",
+      "valor": 277.36,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000568",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+      "cnpj": "65229985000177",
+      "valor": 1252.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000569",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "RARIDADE COMERCIO E SERVICO LTDA",
+      "cnpj": "62763892000130",
+      "valor": 3180.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000570",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "GR DISTRIBUICAO E SERVICOS LTDA",
+      "cnpj": "34530491000102",
+      "valor": 3535.6,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000571",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "ESTRUTURAL COMERCIO E SERVICOS DE ITAGUAI / RJ LTDA",
+      "cnpj": "51638027000145",
+      "valor": 6100.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000572",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "ATRIUM INDUSTRIA E COMERCIO DE FERRAGENS LTDA",
+      "cnpj": "46423434000103",
+      "valor": 263.3,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000573",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MATERIAIS DE CONSTRUCAO DINO LTDA",
+      "cnpj": "33922923000150",
+      "valor": 12740.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000574",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "AUTOLUK - COMERCIO DE PNEUMATICOS E PECAS LTDA",
+      "cnpj": "20063556000134",
+      "valor": 880.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000575",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MAFRA E CHAGAS SERVICOS DE MATERIAL DE CONSTRUCAO LTDA",
+      "cnpj": "36485009000187",
+      "valor": 1850.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000576",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "REOBOT COMERCIO E SERVICOS LTDA",
+      "cnpj": "11088488000177",
+      "valor": 4064.2,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000577",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "DOUGLAS CORDEIRO LTDA",
+      "cnpj": "27176482000191",
+      "valor": 2060.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000578",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MALUNA COMERCIAL LTDA",
+      "cnpj": "59113312000154",
+      "valor": 2988.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000579",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "AGRA COMERCIO DE FERRAMENTAS LTDA",
+      "cnpj": "10463704000154",
+      "valor": 3258.4,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000580",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MADIMBA EMPREENDIMENTOS LTDA",
+      "cnpj": "47759958000124",
+      "valor": 1950.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000581",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "M. CAVALCANTE MERCANTIL LTDA",
+      "cnpj": "32474127000139",
+      "valor": 2741.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000582",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "M. DA CONCEICAO TINTAS LTDA",
+      "cnpj": "02813983000100",
+      "valor": 4164.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000583",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "TY BORTHOLIN COMERCIAL LTDA",
+      "cnpj": "05291541000130",
+      "valor": 2683.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000584",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "REOBOT COMERCIO E SERVICOS LTDA",
+      "cnpj": "11088488000177",
+      "valor": 3325.4,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000585",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "CAIAN LTDA",
+      "cnpj": "53211921000160",
+      "valor": 1933.5,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000586",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "CURICICA MADEIRAS LTDA",
+      "cnpj": "65921003000103",
+      "valor": 26317.48,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000587",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+      "cnpj": "49935709000178",
+      "valor": 3360.76,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000588",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "DF MAQUINAS E FERRAMENTAS LTDA",
+      "cnpj": "21793208000185",
+      "valor": 13376.25,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000589",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "DAP MATERIAIS DE CONSTRUCAO LTDA",
+      "cnpj": "37160129000177",
+      "valor": 6480.0,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000590",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "TOR4 PRODUTOS SERVICOS E CONSULTORIA LTDA",
+      "cnpj": "46127843000154",
+      "valor": 200.82,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000591",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "CURICICA MADEIRAS LTDA",
+      "cnpj": "65921003000103",
+      "valor": 114.96,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC422806",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 355356.56
+    },
+    {
+      "ne": "2026NE000592",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "EVF COMERCIO E SERVICOS LTDA",
+      "cnpj": "59058235000187",
+      "valor": 11999.92,
+      "data": "02/12/2026",
+      "processo": "PE 90006/2025",
+      "ncOrigem": "2026NC000742",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 23999.84
+    },
+    {
+      "ne": "2026NE000593",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+      "cnpj": "29681868000186",
+      "valor": 1999.2,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC000742",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 3998.4
+    },
+    {
+      "ne": "2026NE000594",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "PRINCESS SOLUCOES EM SERVICOS E COMERCIO LTDA",
+      "cnpj": "49935709000178",
+      "valor": 476.94,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC000742",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 953.88
+    },
+    {
+      "ne": "2026NE000595",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+      "cnpj": "29681868000186",
+      "valor": 499.8,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC000742",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 999.6
+    },
+    {
+      "ne": "2026NE000596",
+      "ug": "160304",
+      "omSigla": "BMSA",
+      "credor": "MV COMERCIO DE UTILIDADES & VARIEDADES LTDA",
+      "cnpj": "29681868000186",
+      "valor": 212.43,
+      "data": "02/12/2026",
+      "processo": "21A0",
+      "ncOrigem": "2026NC000742",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 424.86
+    },
+    {
+      "ne": "2026NE000537",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "13378981000157",
+      "valor": 10000.0,
+      "data": "02/12/2026",
+      "processo": "PE 90001/2025",
+      "ncOrigem": "2026NC422782",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 12998.8
+    },
+    {
+      "ne": "2026NE000538",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "VINICIUS CHAVES DOS SANTOS",
+      "cnpj": "05207424000145",
+      "valor": 3550.0,
+      "data": "02/12/2026",
+      "processo": "PE 90002/2026",
+      "ncOrigem": "2026NC410176",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 159461.35
+    },
+    {
+      "ne": "2026NE000539",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "RHAFE CONSULTORIA E PROJETOS LTDA.",
+      "cnpj": "03127133000111",
+      "valor": 60914.8,
+      "data": "02/12/2026",
+      "processo": "212B",
+      "ncOrigem": "2026NC419138",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 317252.48
+    },
+    {
+      "ne": "2026NE000540",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "cnpj": "60444437000146",
+      "valor": 92439.29,
+      "data": "02/12/2026",
+      "processo": "INEX 123/2026",
+      "ncOrigem": "2026NC019890",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 525548.75
+    },
+    {
+      "ne": "2026NE000541",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "C R CARLOTO PECAS E SERVICOS LTDA",
+      "cnpj": "04982434000195",
+      "valor": 0.0,
+      "data": "02/12/2026",
+      "processo": "PE 90006/2026",
+      "ncOrigem": "2026NC413139",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 1267746.1
+    },
+    {
+      "ne": "2026NE000542",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "L F COMERCIO DE ELETRONICOS LTDA",
+      "cnpj": "52585078000119",
+      "valor": 169.84,
+      "data": "02/12/2026",
+      "processo": "PE 90012/2026",
+      "ncOrigem": "2026NC410176",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 159461.35
+    },
+    {
+      "ne": "2026NE000543",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "CIMOVEIS COMERCIO DE MOVEIS LTDA",
+      "cnpj": "39659767000162",
+      "valor": 1097.6,
+      "data": "02/12/2026",
+      "processo": "PE 90030/2024",
+      "ncOrigem": "2026NC410176",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 159461.35
+    },
+    {
+      "ne": "2026NE000544",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "SUNERGY FARM AND CONSTRUCTION LTDA",
+      "cnpj": "54303736000168",
+      "valor": 4704.0,
+      "data": "02/12/2026",
+      "processo": "PE 90020/2025",
+      "ncOrigem": "2026NC413139",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 1267746.1
+    },
+    {
+      "ne": "2026NE000368",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GARDA COMERCIAL LTDA",
+      "cnpj": "64655198000124",
+      "valor": 1464.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000369",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "DINOVO COMERCIO E REPRESENTACAO LTDA",
+      "cnpj": "44680663000170",
+      "valor": 1048.2,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000370",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GR DISTRIBUICAO E SERVICOS LTDA",
+      "cnpj": "34530491000102",
+      "valor": 2047.6,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000371",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "PE & RJ COMERCIO E REPRESENTACOES LTDA",
+      "cnpj": "47378532000120",
+      "valor": 57.4,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 33/2026",
+      "ncOrigem": "2026NC000102",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 6952.73
+    },
+    {
+      "ne": "2026NE000372",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "VEIGA & GOMES COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "28864805000100",
+      "valor": 15344.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000373",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+      "cnpj": "50391734000117",
+      "valor": 5462.1,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90003/2025",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000374",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+      "cnpj": "50391734000117",
+      "valor": 466.9,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90003/2025",
+      "ncOrigem": "2026NC000102",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 6952.73
+    },
+    {
+      "ne": "2026NE000375",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "JK MULTI LTDA",
+      "cnpj": "47033478000181",
+      "valor": 15180.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000388",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "RARIDADE COMERCIO E SERVICO LTDA",
+      "cnpj": "62763892000130",
+      "valor": 4536.7,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000389",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "54.789.861 AGHATA DELA FAVERA DE AMORIM",
+      "cnpj": "54789861000120",
+      "valor": 983.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 25/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000390",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "B P BERALDE LTDA",
+      "cnpj": "66856347000149",
+      "valor": 2660.09,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000391",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "65.183.891 EUCLIDES MONTEIRO BAPTISTA",
+      "cnpj": "65183891000104",
+      "valor": 2260.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000392",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "BARBIN EMPRESARIAL LTDA",
+      "cnpj": "39999415000156",
+      "valor": 1346.64,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000393",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "ARTHUR ALBERTO BARROSO RODRIGUES E CIA LTDA",
+      "cnpj": "52622808000104",
+      "valor": 1002.44,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000394",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "VENDOR COMERCIO DE PRODUTOS LTDA",
+      "cnpj": "35279491000136",
+      "valor": 994.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000396",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+      "cnpj": "33388826000129",
+      "valor": 254.19,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000376",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "EDUARDO MALHEIRO DE SOUSA",
+      "cnpj": "13618893736",
+      "valor": 1333.8,
+      "data": "02/12/2026",
+      "processo": "212O",
+      "ncOrigem": "2026NC443064",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 2667.6
+    },
+    {
+      "ne": "2026NE000377",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GR DISTRIBUICAO E SERVICOS LTDA",
+      "cnpj": "34530491000102",
+      "valor": 2574.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000378",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GR DISTRIBUICAO E SERVICOS LTDA",
+      "cnpj": "34530491000102",
+      "valor": 577.44,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 33/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000379",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "RARIDADE COMERCIO E SERVICO LTDA",
+      "cnpj": "62763892000130",
+      "valor": 1739.89,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000380",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "BS SOLUCOES ACOS E FERRAGENS LTDA",
+      "cnpj": "33496591000199",
+      "valor": 1960.81,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 33/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000381",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "65.229.985 ARNALDO SOUSA LIMA FILHO",
+      "cnpj": "65229985000177",
+      "valor": 880.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000382",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "SLLIMA COMERCIO E SERVICOS OFFSHORE LTDA",
+      "cnpj": "48859449000136",
+      "valor": 630.32,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000383",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "MEGA PRODUTOS, LOCACOES E SERVICOS LTDA",
+      "cnpj": "29562351000178",
+      "valor": 142.2,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000384",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "34.290.872 SARA SOL VIANA",
+      "cnpj": "34290872000153",
+      "valor": 6800.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 34/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000385",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "VENDOR COMERCIO DE PRODUTOS LTDA",
+      "cnpj": "35279491000136",
+      "valor": 994.0,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000386",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "AMARILDO ALBERTO MARQUES RODRIGUES & CIA LTDA",
+      "cnpj": "33388826000129",
+      "valor": 254.19,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000387",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "BARBIN EMPRESARIAL LTDA",
+      "cnpj": "39999415000156",
+      "valor": 1346.64,
+      "data": "02/12/2026",
+      "processo": "DISPENSA 26/2026",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000395",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "13378981000157",
+      "valor": 130060.01,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90001/2025",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000397",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "13378981000157",
+      "valor": 73200.0,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90019/2025",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000398",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "SCOTT SERVICOS, COMERCIO E DISTRIBUICAO LTDA",
+      "cnpj": "13378981000157",
+      "valor": 91727.3,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90019/2025",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000399",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "MS COMERCIO E SERVICOS DE PRODUTOS INDUSTRIAIS E AUTOMO",
+      "cnpj": "37512517000170",
+      "valor": 70299.7,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90001/2024",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000400",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+      "cnpj": "50391734000117",
+      "valor": 4142.95,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90003/2025",
+      "ncOrigem": "2026NC000112",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 877.2
+    },
+    {
+      "ne": "2026NE000401",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "GENTILEZA COMERCIO DE MATERIAIS E SERVICOS LTDA",
+      "cnpj": "50391734000117",
+      "valor": 0.0,
+      "data": "02/12/2026",
+      "processo": "PREGAO 90003/2025",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000402",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "cnpj": "33739848000196",
+      "valor": 7216.0,
+      "data": "02/12/2026",
+      "processo": "PREGAO 00032/2026",
+      "ncOrigem": "2026NC423361",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 19299.98
+    },
+    {
+      "ne": "2026NE000137",
+      "ug": "167304",
+      "omSigla": "BMSA",
+      "credor": "IDA APARECIDA GUTIERREZ DOURADO",
+      "cnpj": "08640642000167",
+      "valor": 9899.91,
+      "data": "02/12/2026",
+      "processo": "PE 90001/2026",
+      "ncOrigem": "2026NC417763",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 24538.45
+    },
+    {
+      "ne": "2026NE000138",
+      "ug": "167304",
+      "omSigla": "BMSA",
+      "credor": "L PELLE COMERCIO DE INFORMATICA LTDA",
+      "cnpj": "01363700000103",
+      "valor": 645000.0,
+      "data": "02/12/2026",
+      "processo": "PE 81/2026",
+      "ncOrigem": "2026NC407958",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 1290000.0
+    },
     {
       "ne": "2026NE000507",
       "ug": "160238",
@@ -244805,7 +248307,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000509",
@@ -245494,6 +248996,34 @@ const DASHBOARD_DATA = {
       "pago": 26915.56
     },
     {
+      "ne": "2026NE000127",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "INOVABRAS PRODUTOS INTELIGENTES LTDA",
+      "cnpj": "18467445000141",
+      "valor": 105.0,
+      "data": "01/12/2026",
+      "processo": "21GN",
+      "ncOrigem": "2026NC001540",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 26915.56
+    },
+    {
+      "ne": "2026NE000128",
+      "ug": "167329",
+      "omSigla": "BCMS",
+      "credor": "ELETROQUIP COMERCIO E LICITACOES LTDA",
+      "cnpj": "05854663000197",
+      "valor": 89.78,
+      "data": "01/12/2026",
+      "processo": "21GN",
+      "ncOrigem": "2026NC001540",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 26915.56
+    },
+    {
       "ne": "2026NE000496",
       "ug": "160238",
       "omSigla": "Ba Ap Log",
@@ -245575,7 +249105,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000502",
@@ -245589,7 +249119,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000503",
@@ -246303,7 +249833,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC441072",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000294",
@@ -246317,7 +249847,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC441072",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000407",
@@ -246793,7 +250323,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC022242",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000480",
@@ -247011,7 +250541,7 @@ const DASHBOARD_DATA = {
       "omSigla": "Ba Ap Log",
       "credor": "JOAQUIM VITOR DE ARAUJO PEREIRA",
       "cnpj": "60327682361",
-      "valor": 17857.04,
+      "valor": 35714.08,
       "data": "16/11/2026",
       "processo": "212O",
       "ncOrigem": "2026NC437243",
@@ -247395,7 +250925,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437732",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000147",
@@ -247409,7 +250939,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437732",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000148",
@@ -247423,7 +250953,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437732",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000149",
@@ -247437,7 +250967,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437732",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000150",
@@ -247451,7 +250981,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437732",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000469",
@@ -247815,7 +251345,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437734",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000144",
@@ -247829,7 +251359,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000126",
@@ -248025,7 +251555,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000460",
@@ -248039,7 +251569,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000463",
@@ -248305,7 +251835,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC437734",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000125",
@@ -249789,7 +253319,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC436457",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000270",
@@ -249803,7 +253333,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC436457",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000436",
@@ -253023,7 +256553,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC433547",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000137",
@@ -253051,7 +256581,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC433547",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000112",
@@ -253079,7 +256609,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000343",
@@ -253345,7 +256875,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000095",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000391",
@@ -254129,7 +257659,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC431621",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000231",
@@ -254143,7 +257673,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC431579",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000132",
@@ -254157,7 +257687,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC406309",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000133",
@@ -254171,7 +257701,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC406309",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000134",
@@ -254857,7 +258387,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000333",
@@ -256117,7 +259647,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC425626",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000128",
@@ -257181,7 +260711,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC429402",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000122",
@@ -257195,7 +260725,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC429402",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000123",
@@ -257209,7 +260739,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC429402",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000124",
@@ -257251,7 +260781,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC429402",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000108",
@@ -257545,7 +261075,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000114",
@@ -257559,7 +261089,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000115",
@@ -257573,7 +261103,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000116",
@@ -257587,7 +261117,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000117",
@@ -257601,7 +261131,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000118",
@@ -257615,7 +261145,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000119",
@@ -257629,7 +261159,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000120",
@@ -258035,7 +261565,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC427429",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000212",
@@ -258049,7 +261579,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC427429",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000251",
@@ -258147,7 +261677,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000345",
@@ -258427,7 +261957,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC425626",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000111",
@@ -258875,7 +262405,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC427187",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000206",
@@ -258889,7 +262419,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC427187",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000369",
@@ -259197,7 +262727,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC426813",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000197",
@@ -259211,7 +262741,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC426813",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000034",
@@ -260513,7 +264043,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000340",
@@ -265385,7 +268915,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000293",
@@ -265399,7 +268929,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC013226",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000294",
@@ -266001,7 +269531,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000089",
@@ -267275,7 +270805,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000095",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000280",
@@ -267289,7 +270819,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000095",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 9000.0
+      "pago": 19700.0
     },
     {
       "ne": "2026NE000281",
@@ -271531,7 +275061,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC416815",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000060",
@@ -271559,7 +275089,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC416816",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000062",
@@ -271587,7 +275117,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC416816",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000064",
@@ -271643,7 +275173,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC416816",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000008",
@@ -272147,7 +275677,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC413323",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000057",
@@ -272175,7 +275705,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000235",
@@ -274541,7 +278071,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000224",
@@ -274555,7 +278085,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000225",
@@ -274569,7 +278099,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000226",
@@ -274583,7 +278113,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000148",
@@ -275073,7 +278603,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC413323",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000050",
@@ -275115,7 +278645,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC413324",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000053",
@@ -276669,7 +280199,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000012",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 3292.0
+      "pago": 8892.0
     },
     {
       "ne": "2026NE000186",
@@ -276697,7 +280227,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000017",
@@ -276977,7 +280507,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC413068",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000098",
@@ -276991,7 +280521,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC413068",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000110",
@@ -277845,7 +281375,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000004",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 3292.0
+      "pago": 8892.0
     },
     {
       "ne": "2026NE000014",
@@ -277957,7 +281487,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000171",
@@ -279035,7 +282565,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000040",
@@ -279049,7 +282579,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000041",
@@ -279063,7 +282593,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000002",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 22715.0
+      "pago": 26040.0
     },
     {
       "ne": "2026NE000042",
@@ -280463,7 +283993,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000144",
@@ -280673,7 +284203,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400193",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000078",
@@ -280687,7 +284217,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC410956",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000078",
@@ -281093,7 +284623,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC410828",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000071",
@@ -281373,7 +284903,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409537",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000031",
@@ -281443,7 +284973,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000036",
@@ -281457,7 +284987,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409536",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000037",
@@ -281513,7 +285043,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000127",
@@ -281975,7 +285505,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000103",
@@ -282409,7 +285939,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000100",
@@ -282577,7 +286107,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000092",
@@ -282703,7 +286233,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409577",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000054",
@@ -282717,7 +286247,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC409601",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000060",
@@ -282815,7 +286345,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000088",
@@ -282829,7 +286359,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC402352",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000089",
@@ -283193,7 +286723,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC000218",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 42745.74
+      "pago": 42969.34
     },
     {
       "ne": "2026NE000075",
@@ -285965,7 +289495,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405705",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000020",
@@ -285993,7 +289523,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405772",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000022",
@@ -286007,7 +289537,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405772",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000023",
@@ -286021,7 +289551,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405772",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000024",
@@ -286049,7 +289579,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405704",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000007",
@@ -286441,7 +289971,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC405705",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000010",
@@ -289465,7 +292995,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC403427",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000009",
@@ -290739,7 +294269,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400141",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 28521.54
+      "pago": 30009.88
     },
     {
       "ne": "2026NE000002",
@@ -290781,7 +294311,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400140",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 35485.74
+      "pago": 44736.71
     },
     {
       "ne": "2026NE000007",
@@ -291033,7 +294563,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400193",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000002",
@@ -291047,7 +294577,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400328",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000003",
@@ -291061,7 +294591,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400308",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 59640.37
+      "pago": 87844.45
     },
     {
       "ne": "2026NE000004",
@@ -291075,7 +294605,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400308",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000005",
@@ -291089,7 +294619,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400308",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     },
     {
       "ne": "2026NE000006",
@@ -291103,7 +294633,7 @@ const DASHBOARD_DATA = {
       "ncOrigem": "2026NC400193",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 171083.66
+      "pago": 207129.94
     }
   ]
 };
