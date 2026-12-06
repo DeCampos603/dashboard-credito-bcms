@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -70,4 +70,17 @@ jobs:
 
       - name: Publicar no GitHub Pages
         id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # O GitHub as vezes nao acha o artefato recem-enviado ("No artifacts named
+      # github-pages") ou responde "Deployment failed, try again later".
+      # Uma nova tentativa depois de um minuto resolve.
+      - name: Aguardar antes de tentar de novo
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publicar no GitHub Pages (nova tentativa)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
