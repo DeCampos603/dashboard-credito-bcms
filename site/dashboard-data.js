@@ -4,15 +4,15 @@ const DASHBOARD_DATA = {
     "posicaoData": "13/12/2026",
     "dataColetaHora": "23:32",
     "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "14/12/2026 às 01:34",
+    "atualizadoEm": "15/12/2026 às 05:46",
     "ultimaMovimentacao": "12/12/2026",
     "mesAtualNome": "Dezembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
     "orgaoSuperior": "Comando Logístico (COLOG) / Base de Apoio Logístico",
     "statusGeral": "Execução Avançada (99.74% Empenhado)",
-    "diasAteEncerramento": 17,
-    "totalNEs": 3422,
-    "totalNEsAuditadas": 2831,
+    "diasAteEncerramento": 16,
+    "totalNEs": 3443,
+    "totalNEsAuditadas": 2852,
     "valorTotalEmpenhado": 58602050.2
   },
   "unidades": [
@@ -890,9 +890,9 @@ const DASHBOARD_DATA = {
       "pinome": "UNIDADE GESTORA DE PRODUCAO",
       "v": 33.74,
       "prov": 1092.99,
-      "emp": 1059.25,
+      "emp": 283.5,
       "saldo": 33.74,
-      "taxa": 96.91,
+      "taxa": 25.94,
       "dias": 86,
       "dia": "16/09/2026",
       "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX .",
@@ -5703,7 +5703,17 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE SERVICOS DE MANUTENCAO PREVENTIVA E CORRETIVA DOS APARELHOS DE AR-CONDICIONADO. DIEX Nº 3321-SALC/CMDO/BCMS. EMPENHO IMEDIATO, CASO NAO SEJA EMPENHADO NO MESMO DIA SERA RECOLHIDO. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000404",
+          "dia": "11/12/2026",
+          "fav": "R L P COMERCIO E SERVICOS LTDA",
+          "doc": "14892351000169",
+          "val": 18000.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -7836,6 +7846,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -24169,6 +24188,15 @@ const DASHBOARD_DATA = {
           "prova": "Divergência de PI"
         },
         {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
           "ne": "2026NE000122",
           "dia": "28/10/2026",
           "fav": "POLICIA RODOVIARIA FEDERAL",
@@ -33662,6 +33690,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -58942,6 +58979,15 @@ const DASHBOARD_DATA = {
           "prova": "Divergência de PI"
         },
         {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
           "ne": "2026NE000122",
           "dia": "28/10/2026",
           "fav": "POLICIA RODOVIARIA FEDERAL",
@@ -63219,6 +63265,15 @@ const DASHBOARD_DATA = {
           "val": 6820.4,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000144",
+          "dia": "11/12/2026",
+          "fav": "ALPLAS COMERCIO DE EMBALAGENS E PRODUTOS PLASTICOS LTD",
+          "doc": "11053762000172",
+          "val": 650.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -63475,7 +63530,7 @@ const DASHBOARD_DATA = {
           "dia": "27/08/2026",
           "fav": "ARTHUR BARRETO DE PAULA",
           "doc": "01442690666",
-          "val": 3656.25,
+          "val": 4387.5,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -63590,7 +63645,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX ."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000145",
+          "dia": "11/12/2026",
+          "fav": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+          "doc": "41367726000144",
+          "val": 252.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000146",
+          "dia": "11/12/2026",
+          "fav": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+          "doc": "41367726000144",
+          "val": 31.5,
+          "proc": "",
+          "prova": "Divergência de PI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -66594,6 +66668,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -79710,6 +79793,15 @@ const DASHBOARD_DATA = {
           "prova": "Divergência de PI"
         },
         {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
           "ne": "2026NE000122",
           "dia": "28/10/2026",
           "fav": "POLICIA RODOVIARIA FEDERAL",
@@ -84632,7 +84724,53 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DESPESAS COM GUIAS DE ENCAMINHAMENTO ATENDE MAPEAMENTO RELATIVO AO MÊS DE DEZEMBRO - EMPENHO ATÉ 10 DEZ 26. MAPA PODE TER SIDO ELABORADO COM PI DIFERENTE DO PI DAS GUIAS ATENDIDAS."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000151",
+          "dia": "10/12/2026",
+          "fav": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+          "doc": "36449718000107",
+          "val": 306.63,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000152",
+          "dia": "10/12/2026",
+          "fav": "CLINICA MEDICA E ODONTOLOGICA BRITHANIA LTDA",
+          "doc": "24969603000164",
+          "val": 1086.12,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000153",
+          "dia": "10/12/2026",
+          "fav": "CLINICA DE FISIOTERAPIA DR MARIO BARBOSA DE CAMPO GRAND",
+          "doc": "05547779000183",
+          "val": 640.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000154",
+          "dia": "10/12/2026",
+          "fav": "CHECKUP COR DIAGNOSTICOS EM CARDIOLOGIA LTDA",
+          "doc": "17698205000195",
+          "val": 223.41,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000155",
+          "dia": "10/12/2026",
+          "fav": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+          "doc": "36449718000107",
+          "val": 5946.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -84669,7 +84807,17 @@ const DASHBOARD_DATA = {
           "obj": "PL ASST SOC EX PAFAM AQS NOTEBOOK PARA A SL DO ADJ CMDO DO CMDO DCMUN CFME SOL DIEX 2679 16NOV26 CREDITO EMPENHO ATE 11DEZ26 APLICAR OBSERVANDO A LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000156",
+          "dia": "11/12/2026",
+          "fav": "NPR COMERCIO E SERVICOS LTDA",
+          "doc": "56993250000124",
+          "val": 5071.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -86050,7 +86198,7 @@ const DASHBOARD_DATA = {
           "dia": "02/09/2026",
           "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
           "doc": "60444437000146",
-          "val": 102270.0,
+          "val": 158178.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -86493,7 +86641,7 @@ const DASHBOARD_DATA = {
           "dia": "16/10/2026",
           "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
           "doc": "17858631000149",
-          "val": 51135.0,
+          "val": 81135.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -88668,6 +88816,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -104147,6 +104304,15 @@ const DASHBOARD_DATA = {
           "prova": "Divergência de PI"
         },
         {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        },
+        {
           "ne": "2026NE000122",
           "dia": "28/10/2026",
           "fav": "POLICIA RODOVIARIA FEDERAL",
@@ -105507,6 +105673,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -109697,7 +109872,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE ESCOLA CANADENSE DA FREGUESIA CNPJ 23110333000179 MENS DEZ 26 MAJ BRAULIO CASTELUCI TESTA CPF 05657950747 BAR NR 03 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000139",
+          "dia": "10/12/2026",
+          "fav": "BRAULIO CASTELUCI TESTA",
+          "doc": "05657950747",
+          "val": 1177.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -109734,7 +109919,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE COLEGIO VILA VALQUEIRE CNPJ 07099577000141 MENS DEZ ST WAGNER SILVA LIMA CPF 08622988732 BAR NR 03 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000140",
+          "dia": "10/12/2026",
+          "fav": "WAGNER SILVA LIMA",
+          "doc": "08622988732",
+          "val": 1177.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -113422,6 +113617,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -129599,7 +129803,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS-MNT OP. OBS REGRAS DO BT30.406-01. (AQS DE AUDIOVISUAIS PARA A SALA DE REUNIAO) REF DIEX NO 3177-ALMOX/S4/1O D SUP DE 30/11/2026. EMPH IMEDIATO. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000557",
+          "dia": "11/12/2026",
+          "fav": "FULL TIME EMPREENDIMENTOS LTDA",
+          "doc": "17991542000176",
+          "val": 1441.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -129636,7 +129850,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS -PASA. OBS REGRAS DO BT30.406-01. (SV READEQUACAO ELETRICA DE ALTA TENSAO DO ST APRV - 1O D SUP) REF DIEX NO 3242-APROV/S4/1O D SUP DE 07/12/2026. EMPH IMEDIATO. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000555",
+          "dia": "11/12/2026",
+          "fav": "SUNERGY FARM AND CONSTRUCTION LTDA",
+          "doc": "54303736000168",
+          "val": 78980.0,
+          "proc": "PE 90020/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -130476,7 +130700,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE ADITAMENTO 4H BOL DGP 130_13 NOV 2026_CURSOS FAVORECIDO 2º SGT MATEUS CORDEIRO PINHO DE OLIVEIRA 17105979763 REFERENTE PLANEJAMENTO SIPEO 106951"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000558",
+          "dia": "11/12/2026",
+          "fav": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+          "doc": "17105979763",
+          "val": 1755.08,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000559",
+          "dia": "11/12/2026",
+          "fav": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+          "doc": "17105979763",
+          "val": 16147.9,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -132493,7 +132736,7 @@ const DASHBOARD_DATA = {
           "dia": "08/09/2026",
           "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
           "doc": "60444437000146",
-          "val": 132800.1,
+          "val": 207200.07,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -132956,7 +133199,7 @@ const DASHBOARD_DATA = {
           "dia": "20/10/2026",
           "fav": "AGUAS DO RIO 4 SPE S.A",
           "doc": "42644220000106",
-          "val": 32999.79,
+          "val": 65999.58,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -134389,6 +134632,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -146300,7 +146552,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDER DESPESAS COM AQUISICAO E INSTALACAO DE BENS MOVEIS PARA PNR FUNCIONAL DO CMT ECT , CONFORME DIEX Nº 1463-S4/ECT, DE 1º DEZ 26. PRAZO DE EMPENHO: IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000032",
+          "dia": "11/12/2026",
+          "fav": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+          "doc": "10522729000181",
+          "val": 6180.0,
+          "proc": "PREGAO ELETRONICO 90013/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000033",
+          "dia": "11/12/2026",
+          "fav": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+          "doc": "10522729000181",
+          "val": 1553.38,
+          "proc": "PREGAO ELETRONICO 90013/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -147303,7 +147574,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE ASSOCIACAO EDUCATIVA E ASSISTENCIAL MADRE CARMEN SALLES CNPJ 00093278000827 MENS DEZEMBRO 26 SGT RODRIGO DA FONSECA RODRIGUES CPF 09364500709 BAR 10 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLA"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000031",
+          "dia": "11/12/2026",
+          "fav": "RODRIGO DA FONSECA RODRIGUES",
+          "doc": "09364500709",
+          "val": 915.92,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -149968,7 +150249,17 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE SERVICOS DE MANUTENCAO PREVENTIVA E CORRETIVA DOS APARELHOS DE AR-CONDICIONADO. DIEX Nº 3321-SALC/CMDO/BCMS. EMPENHO IMEDIATO, CASO NAO SEJA EMPENHADO NO MESMO DIA SERA RECOLHIDO. - UTILIZAR O RECURSO CONFORME O CADERNO DE ORIENTACAO AOS AGENTES DA ADMINISTRACAO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000404",
+          "dia": "11/12/2026",
+          "fav": "R L P COMERCIO E SERVICOS LTDA",
+          "doc": "14892351000169",
+          "val": 18000.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -152101,6 +152392,15 @@ const DASHBOARD_DATA = {
           "val": 0.0,
           "proc": "PREGAO 90008/2025",
           "prova": "Divergência de PI"
+        },
+        {
+          "ne": "2026NE000403",
+          "dia": "10/12/2026",
+          "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+          "doc": "17858631000149",
+          "val": 40000.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
         },
         {
           "ne": "2026NE000122",
@@ -194045,6 +194345,15 @@ const DASHBOARD_DATA = {
           "val": 6820.4,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000144",
+          "dia": "11/12/2026",
+          "fav": "ALPLAS COMERCIO DE EMBALAGENS E PRODUTOS PLASTICOS LTD",
+          "doc": "11053762000172",
+          "val": 650.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
       ],
       "prazo_info": {
@@ -194301,7 +194610,7 @@ const DASHBOARD_DATA = {
           "dia": "27/08/2026",
           "fav": "ARTHUR BARRETO DE PAULA",
           "doc": "01442690666",
-          "val": 3656.25,
+          "val": 4387.5,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -194416,7 +194725,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DESPESA COM AQUISICAO DE INSUMOS PARA ATENDIMENTOS INTERNOS. QUARTA PARCELA. VEDADA AQUISICAO DE OPME E INSUMOS ONCOLOGICOS. REF. OUT, NOV E DEZ 26. EMPENHAR ATE 16OUT26. REFERENTE CIA C BA AP LOG EX ."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000145",
+          "dia": "11/12/2026",
+          "fav": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+          "doc": "41367726000144",
+          "val": 252.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000146",
+          "dia": "11/12/2026",
+          "fav": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+          "doc": "41367726000144",
+          "val": 31.5,
+          "proc": "",
+          "prova": "Divergência de PI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -210115,7 +210443,53 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE DESPESAS COM GUIAS DE ENCAMINHAMENTO ATENDE MAPEAMENTO RELATIVO AO MÊS DE DEZEMBRO - EMPENHO ATÉ 10 DEZ 26. MAPA PODE TER SIDO ELABORADO COM PI DIFERENTE DO PI DAS GUIAS ATENDIDAS."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000151",
+          "dia": "10/12/2026",
+          "fav": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+          "doc": "36449718000107",
+          "val": 306.63,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000152",
+          "dia": "10/12/2026",
+          "fav": "CLINICA MEDICA E ODONTOLOGICA BRITHANIA LTDA",
+          "doc": "24969603000164",
+          "val": 1086.12,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000153",
+          "dia": "10/12/2026",
+          "fav": "CLINICA DE FISIOTERAPIA DR MARIO BARBOSA DE CAMPO GRAND",
+          "doc": "05547779000183",
+          "val": 640.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000154",
+          "dia": "10/12/2026",
+          "fav": "CHECKUP COR DIAGNOSTICOS EM CARDIOLOGIA LTDA",
+          "doc": "17698205000195",
+          "val": 223.41,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000155",
+          "dia": "10/12/2026",
+          "fav": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+          "doc": "36449718000107",
+          "val": 5946.4,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -210152,7 +210526,17 @@ const DASHBOARD_DATA = {
           "obj": "PL ASST SOC EX PAFAM AQS NOTEBOOK PARA A SL DO ADJ CMDO DO CMDO DCMUN CFME SOL DIEX 2679 16NOV26 CREDITO EMPENHO ATE 11DEZ26 APLICAR OBSERVANDO A LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000156",
+          "dia": "11/12/2026",
+          "fav": "NPR COMERCIO E SERVICOS LTDA",
+          "doc": "56993250000124",
+          "val": 5071.0,
+          "proc": "",
+          "prova": "Célula Orçamentária SIAFI"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -211533,7 +211917,7 @@ const DASHBOARD_DATA = {
           "dia": "02/09/2026",
           "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
           "doc": "60444437000146",
-          "val": 102270.0,
+          "val": 158178.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -211976,7 +212360,7 @@ const DASHBOARD_DATA = {
           "dia": "16/10/2026",
           "fav": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
           "doc": "17858631000149",
-          "val": 51135.0,
+          "val": 81135.0,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -225867,7 +226251,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE ESCOLA CANADENSE DA FREGUESIA CNPJ 23110333000179 MENS DEZ 26 MAJ BRAULIO CASTELUCI TESTA CPF 05657950747 BAR NR 03 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000139",
+          "dia": "10/12/2026",
+          "fav": "BRAULIO CASTELUCI TESTA",
+          "doc": "05657950747",
+          "val": 1177.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -225904,7 +226298,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE COLEGIO VILA VALQUEIRE CNPJ 07099577000141 MENS DEZ ST WAGNER SILVA LIMA CPF 08622988732 BAR NR 03 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLACAO VIGENTE"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000140",
+          "dia": "10/12/2026",
+          "fav": "WAGNER SILVA LIMA",
+          "doc": "08622988732",
+          "val": 1177.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -240143,7 +240547,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS-MNT OP. OBS REGRAS DO BT30.406-01. (AQS DE AUDIOVISUAIS PARA A SALA DE REUNIAO) REF DIEX NO 3177-ALMOX/S4/1O D SUP DE 30/11/2026. EMPH IMEDIATO. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000557",
+          "dia": "11/12/2026",
+          "fav": "FULL TIME EMPREENDIMENTOS LTDA",
+          "doc": "17991542000176",
+          "val": 1441.0,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -240180,7 +240594,17 @@ const DASHBOARD_DATA = {
           "obj": "(40584-1O D SUP) C SUP-DIV SUBS -PASA. OBS REGRAS DO BT30.406-01. (SV READEQUACAO ELETRICA DE ALTA TENSAO DO ST APRV - 1O D SUP) REF DIEX NO 3242-APROV/S4/1O D SUP DE 07/12/2026. EMPH IMEDIATO. PRB DETAORC."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000555",
+          "dia": "11/12/2026",
+          "fav": "SUNERGY FARM AND CONSTRUCTION LTDA",
+          "doc": "54303736000168",
+          "val": 78980.0,
+          "proc": "PE 90020/2025",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -241020,7 +241444,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDE ADITAMENTO 4H BOL DGP 130_13 NOV 2026_CURSOS FAVORECIDO 2º SGT MATEUS CORDEIRO PINHO DE OLIVEIRA 17105979763 REFERENTE PLANEJAMENTO SIPEO 106951"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000558",
+          "dia": "11/12/2026",
+          "fav": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+          "doc": "17105979763",
+          "val": 1755.08,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000559",
+          "dia": "11/12/2026",
+          "fav": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+          "doc": "17105979763",
+          "val": 16147.9,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "",
         "fonte": "",
@@ -243037,7 +243480,7 @@ const DASHBOARD_DATA = {
           "dia": "08/09/2026",
           "fav": "LIGHT SERVICOS DE ELETRICIDADE S A",
           "doc": "60444437000146",
-          "val": 132800.1,
+          "val": 207200.07,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -243500,7 +243943,7 @@ const DASHBOARD_DATA = {
           "dia": "20/10/2026",
           "fav": "AGUAS DO RIO 4 SPE S.A",
           "doc": "42644220000106",
-          "val": 32999.79,
+          "val": 65999.58,
           "proc": "",
           "prova": "Auditado & Confirmado (UG+PI+ND)"
         }
@@ -251137,7 +251580,26 @@ const DASHBOARD_DATA = {
           "obj": "ATENDER DESPESAS COM AQUISICAO E INSTALACAO DE BENS MOVEIS PARA PNR FUNCIONAL DO CMT ECT , CONFORME DIEX Nº 1463-S4/ECT, DE 1º DEZ 26. PRAZO DE EMPENHO: IMEDIATO."
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000032",
+          "dia": "11/12/2026",
+          "fav": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+          "doc": "10522729000181",
+          "val": 6180.0,
+          "proc": "PREGAO ELETRONICO 90013/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        },
+        {
+          "ne": "2026NE000033",
+          "dia": "11/12/2026",
+          "fav": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+          "doc": "10522729000181",
+          "val": 1553.38,
+          "proc": "PREGAO ELETRONICO 90013/2024",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -252140,7 +252602,17 @@ const DASHBOARD_DATA = {
           "obj": "RESSARC CONTR SV ENS ESP ANEE ASSOCIACAO EDUCATIVA E ASSISTENCIAL MADRE CARMEN SALLES CNPJ 00093278000827 MENS DEZEMBRO 26 SGT RODRIGO DA FONSECA RODRIGUES CPF 09364500709 BAR 10 CMDO 1RM EMPH IMTO APLICAR CFM LEGISLA"
         }
       ],
-      "nes": [],
+      "nes": [
+        {
+          "ne": "2026NE000031",
+          "dia": "11/12/2026",
+          "fav": "RODRIGO DA FONSECA RODRIGUES",
+          "doc": "09364500709",
+          "val": 915.92,
+          "proc": "",
+          "prova": "Auditado & Confirmado (UG+PI+ND)"
+        }
+      ],
       "prazo_info": {
         "tipo": "empenho",
         "fonte": "descrição da NC (SIAFI)",
@@ -252256,18 +252728,18 @@ const DASHBOARD_DATA = {
       "val": 5365019.29
     },
     {
+      "nome": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "cnpj": "60.444.437/0001-46",
+      "qtdNEs": 33,
+      "omds": "1º D Sup, BCMS, BMSA, Ba Ap Log, D C Mun, ECT",
+      "val": 2851460.03
+    },
+    {
       "nome": "JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA",
       "cnpj": "03.992.117/0001-97",
       "qtdNEs": 17,
       "omds": "1º D Sup",
       "val": 2847928.11
-    },
-    {
-      "nome": "LIGHT SERVICOS DE ELETRICIDADE S A",
-      "cnpj": "60.444.437/0001-46",
-      "qtdNEs": 33,
-      "omds": "1º D Sup, BCMS, BMSA, Ba Ap Log, D C Mun, ECT",
-      "val": 2721152.06
     },
     {
       "nome": "GENAP EMPREENDIMENTOS LTDA",
@@ -252284,18 +252756,18 @@ const DASHBOARD_DATA = {
       "val": 2137722.91
     },
     {
+      "nome": "SUNERGY FARM AND CONSTRUCTION LTDA",
+      "cnpj": "54.303.736/0001-68",
+      "qtdNEs": 9,
+      "omds": "1º D Sup",
+      "val": 2023592.1
+    },
+    {
       "nome": "RIO DIESEL VEICULOS E PECAS S A",
       "cnpj": "30.741.961/0001-18",
       "qtdNEs": 2,
       "omds": "ECT",
       "val": 1948000.0
-    },
-    {
-      "nome": "SUNERGY FARM AND CONSTRUCTION LTDA",
-      "cnpj": "54.303.736/0001-68",
-      "qtdNEs": 8,
-      "omds": "1º D Sup",
-      "val": 1944612.1
     },
     {
       "nome": "STELLANTIS AUTOMOVEIS BRASIL LTDA.",
@@ -252365,7 +252837,7 @@ const DASHBOARD_DATA = {
       "proc": "PE 90020/2025",
       "objeto": "2026NC417723/ COEX DE 15/10/2026, PE 90020/2025 - 183023, CONF REQ DO SET APROV. FINALIDADE: MNT DE ",
       "omds": "1º D Sup",
-      "val": 1704045.3
+      "val": 1783025.3
     },
     {
       "proc": "PE 90248/2025",
@@ -252447,6 +252919,300 @@ const DASHBOARD_DATA = {
     }
   ],
   "todasNEs": [
+    {
+      "ne": "2026NE000555",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "SUNERGY FARM AND CONSTRUCTION LTDA",
+      "cnpj": "54303736000168",
+      "valor": 78980.0,
+      "data": "11/12/2026",
+      "processo": "PE 90020/2025",
+      "ncOrigem": "2026NC423810",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 1153094.89
+    },
+    {
+      "ne": "2026NE000556",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "GENIAL PRODUTOS E SERVICOS EM GERAL LTDA",
+      "cnpj": "26921034000102",
+      "valor": 14817.68,
+      "data": "11/12/2026",
+      "processo": "212B",
+      "ncOrigem": "2026NC723731",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 21450.0
+    },
+    {
+      "ne": "2026NE000557",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "FULL TIME EMPREENDIMENTOS LTDA",
+      "cnpj": "17991542000176",
+      "valor": 1441.0,
+      "data": "11/12/2026",
+      "processo": "212B",
+      "ncOrigem": "2026NC423731",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 21450.0
+    },
+    {
+      "ne": "2026NE000558",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+      "cnpj": "17105979763",
+      "valor": 1755.08,
+      "data": "11/12/2026",
+      "processo": "212O",
+      "ncOrigem": "2026NC444909",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 45981.53
+    },
+    {
+      "ne": "2026NE000559",
+      "ug": "160307",
+      "omSigla": "1º D Sup",
+      "credor": "MATEUS CORDEIRO PINHO DE OLIVEIRA",
+      "cnpj": "17105979763",
+      "valor": 16147.9,
+      "data": "11/12/2026",
+      "processo": "212O",
+      "ncOrigem": "2026NC444909",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 143480.62
+    },
+    {
+      "ne": "2026NE000404",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "R L P COMERCIO E SERVICOS LTDA",
+      "cnpj": "14892351000169",
+      "valor": 18000.0,
+      "data": "11/12/2026",
+      "processo": "2000",
+      "ncOrigem": "2026NC024613",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 36000.0
+    },
+    {
+      "ne": "2026NE000144",
+      "ug": "167238",
+      "omSigla": "Ba Ap Log",
+      "credor": "ALPLAS COMERCIO DE EMBALAGENS E PRODUTOS PLASTICOS LTD",
+      "cnpj": "11053762000172",
+      "valor": 650.0,
+      "data": "11/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC422837",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 47092.35
+    },
+    {
+      "ne": "2026NE000145",
+      "ug": "167238",
+      "omSigla": "Ba Ap Log",
+      "credor": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+      "cnpj": "41367726000144",
+      "valor": 252.0,
+      "data": "11/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC430872",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 7876.88
+    },
+    {
+      "ne": "2026NE000146",
+      "ug": "167238",
+      "omSigla": "Ba Ap Log",
+      "credor": "RBX XAVIER COMERCIO E SERVICOS DE INFORMATICA LTDA",
+      "cnpj": "41367726000144",
+      "valor": 31.5,
+      "data": "11/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC430872",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 2788.19
+    },
+    {
+      "ne": "2026NE000156",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "NPR COMERCIO E SERVICOS LTDA",
+      "cnpj": "56993250000124",
+      "valor": 5071.0,
+      "data": "11/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC445227",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 10142.0
+    },
+    {
+      "ne": "2026NE000032",
+      "ug": "167321",
+      "omSigla": "ECT",
+      "credor": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+      "cnpj": "10522729000181",
+      "valor": 6180.0,
+      "data": "11/12/2026",
+      "processo": "PREGAO ELETRONICO 90013/2024",
+      "ncOrigem": "2026NC005328",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 12360.0
+    },
+    {
+      "ne": "2026NE000033",
+      "ug": "167321",
+      "omSigla": "ECT",
+      "credor": "40MX COMERCIO E SERVICOS DE REFRIGERACAO E ALIMENTOS L",
+      "cnpj": "10522729000181",
+      "valor": 1553.38,
+      "data": "11/12/2026",
+      "processo": "PREGAO ELETRONICO 90013/2024",
+      "ncOrigem": "2026NC005328",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 3106.76
+    },
+    {
+      "ne": "2026NE000031",
+      "ug": "167321",
+      "omSigla": "ECT",
+      "credor": "RODRIGO DA FONSECA RODRIGUES",
+      "cnpj": "09364500709",
+      "valor": 915.92,
+      "data": "11/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC445099",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 9159.2
+    },
+    {
+      "ne": "2026NE000403",
+      "ug": "160329",
+      "omSigla": "BCMS",
+      "credor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "cnpj": "17858631000149",
+      "valor": 40000.0,
+      "data": "10/12/2026",
+      "processo": "212B",
+      "ncOrigem": "2026NC000006",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 140182.15
+    },
+    {
+      "ne": "2026NE000151",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+      "cnpj": "36449718000107",
+      "valor": 306.63,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC443676",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 44736.71
+    },
+    {
+      "ne": "2026NE000152",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "CLINICA MEDICA E ODONTOLOGICA BRITHANIA LTDA",
+      "cnpj": "24969603000164",
+      "valor": 1086.12,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC443676",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 44736.71
+    },
+    {
+      "ne": "2026NE000153",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "CLINICA DE FISIOTERAPIA DR MARIO BARBOSA DE CAMPO GRAND",
+      "cnpj": "05547779000183",
+      "valor": 640.0,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC443676",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 44736.71
+    },
+    {
+      "ne": "2026NE000154",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "CHECKUP COR DIAGNOSTICOS EM CARDIOLOGIA LTDA",
+      "cnpj": "17698205000195",
+      "valor": 223.41,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC443676",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 44736.71
+    },
+    {
+      "ne": "2026NE000155",
+      "ug": "167246",
+      "omSigla": "D C Mun",
+      "credor": "DIMAGEM DIAGNOSTICO POR IMAGEM LTDA",
+      "cnpj": "36449718000107",
+      "valor": 5946.4,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC443676",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 44736.71
+    },
+    {
+      "ne": "2026NE000139",
+      "ug": "167304",
+      "omSigla": "BMSA",
+      "credor": "BRAULIO CASTELUCI TESTA",
+      "cnpj": "05657950747",
+      "valor": 1177.0,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC444421",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 26294.0
+    },
+    {
+      "ne": "2026NE000140",
+      "ug": "167304",
+      "omSigla": "BMSA",
+      "credor": "WAGNER SILVA LIMA",
+      "cnpj": "08622988732",
+      "valor": 1177.0,
+      "data": "10/12/2026",
+      "processo": "2004",
+      "ncOrigem": "2026NC444422",
+      "status": "Liquidado",
+      "aLiquidar": 0.0,
+      "pago": 26294.0
+    },
     {
       "ne": "2026NE000412",
       "ug": "160246",
@@ -260951,13 +261717,13 @@ const DASHBOARD_DATA = {
       "omSigla": "ECT",
       "credor": "AGUAS DO RIO 4 SPE S.A",
       "cnpj": "42644220000106",
-      "valor": 32999.79,
+      "valor": 65999.58,
       "data": "20/10/2026",
       "processo": "2000",
       "ncOrigem": "2026NC020038",
       "status": "Liquidado",
       "aLiquidar": 0.0,
-      "pago": 65999.58
+      "pago": 131999.16
     },
     {
       "ne": "2026NE000319",
@@ -261651,7 +262417,7 @@ const DASHBOARD_DATA = {
       "omSigla": "BMSA",
       "credor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
       "cnpj": "17858631000149",
-      "valor": 51135.0,
+      "valor": 81135.0,
       "data": "16/10/2026",
       "processo": "2000",
       "ncOrigem": "2026NC019891",
@@ -267573,7 +268339,7 @@ const DASHBOARD_DATA = {
       "omSigla": "ECT",
       "credor": "LIGHT SERVICOS DE ELETRICIDADE S A",
       "cnpj": "60444437000146",
-      "valor": 132800.1,
+      "valor": 207200.07,
       "data": "08/09/2026",
       "processo": "2000",
       "ncOrigem": "2026NC015458",
@@ -268147,7 +268913,7 @@ const DASHBOARD_DATA = {
       "omSigla": "BMSA",
       "credor": "LIGHT SERVICOS DE ELETRICIDADE S A",
       "cnpj": "60444437000146",
-      "valor": 102270.0,
+      "valor": 158178.0,
       "data": "02/09/2026",
       "processo": "2000",
       "ncOrigem": "2026NC015451",
@@ -269743,7 +270509,7 @@ const DASHBOARD_DATA = {
       "omSigla": "Ba Ap Log",
       "credor": "ARTHUR BARRETO DE PAULA",
       "cnpj": "01442690666",
-      "valor": 3656.25,
+      "valor": 4387.5,
       "data": "27/08/2026",
       "processo": "2004",
       "ncOrigem": "2026NC427273",
