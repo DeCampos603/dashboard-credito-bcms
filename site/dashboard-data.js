@@ -4,7 +4,7 @@ const DASHBOARD_DATA = {
     "posicaoData": "15/12/2026",
     "dataColetaHora": "06:24",
     "dataColetaFonte": "Last-Modified do arquivo no Google Drive",
-    "atualizadoEm": "15/12/2026 às 07:58",
+    "atualizadoEm": "15/12/2026 às 18:41",
     "ultimaMovimentacao": "14/12/2026",
     "mesAtualNome": "Dezembro",
     "fonte": "SIAFI / Tesouro Gerencial / SICOF",
