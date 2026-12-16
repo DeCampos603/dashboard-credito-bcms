@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <script>try{var t=new URLSearchParams(location.search).get("tema")||localStorage.getItem("bcms.tema");if(t==="light"||t==="dark")document.querySelector('meta[name="color-scheme"]').content=t}catch(e){}</script>
-  <script src="../ui/ponte/bcms-ponte-legado.js"></script>
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0f3d3e" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#081415" media="(prefers-color-scheme: dark)">
@@ -17,8 +16,7 @@
   <link rel="preload" href="../ui/v1/fontes/Inter-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../ui/v1/bcms-tokens.css">
   <link rel="stylesheet" href="../ui/v1/bcms-base.css">
-  <link rel="stylesheet" href="../styles.css?v=4.0">
-  <link rel="stylesheet" href="../ui/ponte/apelidos-onex.css">
+  <link rel="stylesheet" href="../styles.css?v=4.1">
   <script src="../ui/v1/bcms-tema.js" defer></script>
 </head>
 <body>
@@ -29,7 +27,7 @@
 
   <div class="app-container">
 
-    <!-- 1. HEADER EXECUTIVO (BCMS EXCLUSIVO) -->
+    <!-- 1. HEADER EXECUTIVO (BCMS EXCLUSIVO — PETRÓLEO E MOSTARDA) -->
     <header class="executive-header">
       <div class="header-branding">
         <a class="bcms-portal-link" href="https://portal-bcms.vercel.app/" data-leva-tema>← Portal BCMS</a>
@@ -67,9 +65,7 @@
         <div class="unit-banner-info">
           <h2 id="unit-banner-nome">BCMS • Batalhão Central de Manutenção e Suprimento</h2>
           <p id="unit-banner-desc">Manutenção de viaturas, blindados e suprimento classe IX</p>
-          <div id="unit-banner-tags" class="unit-tags-row">
-            <!-- Tags de UGs e status -->
-          </div>
+          <div id="unit-banner-tags" class="unit-tags-row"></div>
           <div id="header-posicao-meta" class="header-posicao-meta">
           ● Posição 15/12/2026 (Últ. NC: 11/12/2026) • 16 dias para o encerramento do exercício
         </div>
@@ -115,16 +111,16 @@
       <div class="table-panel">
         <div class="table-toolbar">
           <div>
-            <h3 style="font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+            <h3 class="toolbar-heading">
               <span>Notas de Crédito em Tela · BCMS</span>
               <span id="tela-count-badge" class="badge-pill badge-cyan">0 itens</span>
             </h3>
-            <p style="font-size: 0.78rem; color: var(--text-muted);">
+            <p class="toolbar-subtitle">
               Créditos orçamentários disponíveis para empenho no BCMS (UG 160329 e 167329), prazos e dias em tela
             </p>
           </div>
 
-          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+          <div class="toolbar-controls">
             <div class="ug-pill-filters">
               <button type="button" class="ug-filter-btn is-active" data-ug-filter="all">Todas as UGs</button>
               <button type="button" class="ug-filter-btn" data-ug-filter="160">UG 160329 (OGU)</button>
@@ -144,33 +140,31 @@
         </div>
 
         <div class="tela-summary-bar">
-          <div>Total Disponível em Tela: <strong id="tela-total-val" style="color: var(--text-emerald); font-family: var(--font-mono);">R$ 0,00</strong></div>
-          <div>Média de Dias em Tela: <strong id="tela-dias-media" style="color: var(--text-amber); font-family: var(--font-mono);">0 dias</strong></div>
+          <div>Total Disponível em Tela: <strong id="tela-total-val" class="cell-val-ok">R$ 0,00</strong></div>
+          <div>Média de Dias em Tela: <strong id="tela-dias-media" class="cell-val-alerta">0 dias</strong></div>
         </div>
 
         <div class="table-wrapper">
           <table class="data-table">
             <thead>
               <tr>
-                <th class="sortable-th" data-table="tela" data-sort="nc" title="Ordenar por Nota de Crédito">Nota de Crédito <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="u" title="Ordenar por UG Gestora">UG Gestora <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="prazo" data-type="date" title="Ordenar por Prazo Limite">Prazo Limite <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="dias" data-type="number" title="Ordenar por Dias em Tela">Dias em Tela <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="nd" title="Ordenar por Natureza de Despesa">Natureza de Despesa (ND) <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="pi" title="Ordenar por Plano Interno">Plano Interno (PI) <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="tela" data-sort="obj" title="Ordenar por Objeto/Finalidade">Objeto / Finalidade <span class="sort-icon">↕</span></th>
-                <th class="sortable-th is-active" data-table="tela" data-sort="v" data-type="number" style="text-align: right;" title="Ordenar por Saldo em Tela">Saldo em Tela <span class="sort-icon">▼</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="nc">Nota de Crédito <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="u">UG Gestora <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="prazo" data-type="date">Prazo Limite <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="dias" data-type="number">Dias em Tela <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="nd">Natureza de Despesa (ND) <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="pi">Plano Interno (PI) <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="obj">Objeto / Finalidade <span class="sort-icon">↕</span></th>
+                <th class="sortable-th is-active cell-num" data-table="tela" data-sort="v" data-type="number">Saldo em Tela <span class="sort-icon">▼</span></th>
               </tr>
             </thead>
-            <tbody id="tela-table-body">
-              <!-- Injetado dinamicamente -->
-            </tbody>
+            <tbody id="tela-table-body"></tbody>
           </table>
         </div>
       </div>
     </main>
 
-    <!-- ABA 2: RESUMO DIÁRIO DE MOVIMENTAÇÕES -->
+    <!-- ABA 2: RESUMO DIÁRIO -->
     <section id="tab-resumo-diario" class="tab-pane">
       <div class="table-panel">
         <div class="viz-header">
@@ -204,13 +198,13 @@
           <div class="card-header-flex">
             <span class="card-label">Crédito Comprometido</span>
           </div>
-          <div class="card-value" id="kpi-emp-val" style="color: var(--text-accent);">R$ 0,00</div>
+          <div class="card-value card-value--accent" id="kpi-emp-val">R$ 0,00</div>
           <div class="card-meta-bar">
             <span>Comprometimento da Dotação</span>
             <span class="badge-pill badge-cyan" id="kpi-emp-pct">0,00%</span>
           </div>
           <div class="mini-progress-track">
-            <div class="mini-progress-fill" id="kpi-emp-bar" style="width: 0%; background: var(--text-accent);"></div>
+            <div class="mini-progress-fill fill-accent" id="kpi-emp-bar" style="width: 0%;"></div>
           </div>
         </article>
 
@@ -218,13 +212,13 @@
           <div class="card-header-flex">
             <span class="card-label">Saldo Disponível</span>
           </div>
-          <div class="card-value" id="kpi-cred-val" style="color: var(--text-emerald);">R$ 0,00</div>
+          <div class="card-value card-value--ok" id="kpi-cred-val">R$ 0,00</div>
           <div class="card-meta-bar">
             <span>Saldo Remanescente</span>
             <span class="badge-pill badge-emerald" id="kpi-cred-pct">0,00%</span>
           </div>
           <div class="mini-progress-track">
-            <div class="mini-progress-fill" id="kpi-cred-bar" style="width: 0%; background: var(--text-emerald);"></div>
+            <div class="mini-progress-fill fill-ok" id="kpi-cred-bar" style="width: 0%;"></div>
           </div>
         </article>
 
@@ -232,13 +226,13 @@
           <div class="card-header-flex">
             <span class="card-label">Despesa Liquidada</span>
           </div>
-          <div class="card-value" id="kpi-liq-val" style="color: var(--text-amber);">R$ 0,00</div>
+          <div class="card-value card-value--alerta" id="kpi-liq-val">R$ 0,00</div>
           <div class="card-meta-bar">
             <span>Atesto dos Fornecedores</span>
             <span class="badge-pill badge-amber" id="kpi-liq-pct">0,00%</span>
           </div>
           <div class="mini-progress-track">
-            <div class="mini-progress-fill" id="kpi-liq-bar" style="width: 0%; background: var(--text-amber);"></div>
+            <div class="mini-progress-fill fill-alerta" id="kpi-liq-bar" style="width: 0%;"></div>
           </div>
         </article>
 
@@ -271,7 +265,7 @@
         </article>
       </section>
 
-      <section class="viz-panel" style="margin-bottom: 2rem;">
+      <section class="viz-panel">
         <div class="viz-header">
           <div>
             <h3 id="chart-accel-title">Curva de Aceleração Orçamentária (Julho a Dezembro/2026)</h3>
@@ -287,13 +281,13 @@
       </section>
     </section>
 
-    <!-- ABA 4: RASTREABILIDADE CRÉDITO → EMPENHO -->
+    <!-- ABA 4: RASTREABILIDADE -->
     <section id="tab-rastreabilidade" class="tab-pane">
       <div class="table-panel">
         <div class="table-toolbar">
           <div>
-            <h3 style="font-size: 1.1rem; font-weight: 700;">Rastreabilidade de Notas de Crédito · BCMS</h3>
-            <p style="font-size: 0.78rem; color: var(--text-muted);">Clique em qualquer linha para abrir o detalhamento completo dos empenhos</p>
+            <h3 class="toolbar-heading">Rastreabilidade de Notas de Crédito · BCMS</h3>
+            <p class="toolbar-subtitle">Clique em qualquer linha para abrir o detalhamento completo dos empenhos</p>
           </div>
           <div class="search-input-wrap">
             <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -309,9 +303,9 @@
                 <th class="sortable-th" data-table="nc" data-sort="uasg">UG <span class="sort-icon">↕</span></th>
                 <th class="sortable-th" data-table="nc" data-sort="nd">ND <span class="sort-icon">↕</span></th>
                 <th class="sortable-th" data-table="nc" data-sort="obj">Finalidade do Recurso <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="nc" data-sort="prov" data-type="number">Dotação <span class="sort-icon">↕</span></th>
-                <th class="sortable-th is-active" data-table="nc" data-sort="saldo" data-type="number">Saldo Disponível <span class="sort-icon">▼</span></th>
-                <th class="sortable-th" data-table="nc" data-sort="taxa" data-type="number">% Executado <span class="sort-icon">↕</span></th>
+                <th class="sortable-th cell-num" data-table="nc" data-sort="prov" data-type="number">Dotação <span class="sort-icon">↕</span></th>
+                <th class="sortable-th is-active cell-num" data-table="nc" data-sort="saldo" data-type="number">Saldo Disponível <span class="sort-icon">▼</span></th>
+                <th class="sortable-th cell-num" data-table="nc" data-sort="taxa" data-type="number">% Executado <span class="sort-icon">↕</span></th>
               </tr>
             </thead>
             <tbody id="nc-table-body"></tbody>
@@ -325,11 +319,11 @@
       <div class="table-panel">
         <div class="table-toolbar">
           <div>
-            <h3 style="font-size: 1.1rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+            <h3 class="toolbar-heading">
               <span>Auditoria de Notas de Empenho · BCMS</span>
               <span id="ne-count-badge" class="badge-pill badge-cyan">534 NEs</span>
             </h3>
-            <p style="font-size: 0.78rem; color: var(--text-muted);">Notas de Empenho emitidas pelo BCMS (UG 160329 e 167329) com credores, CNPJ e processos</p>
+            <p class="toolbar-subtitle">Notas de Empenho emitidas pelo BCMS (UG 160329 e 167329) com credores, CNPJ e processos</p>
           </div>
           <div class="search-input-wrap">
             <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -345,7 +339,7 @@
                 <th class="sortable-th" data-table="ne" data-sort="ug">UG <span class="sort-icon">↕</span></th>
                 <th class="sortable-th" data-table="ne" data-sort="credor">Credor (Razão Social / CNPJ) <span class="sort-icon">↕</span></th>
                 <th class="sortable-th" data-table="ne" data-sort="processo">Processo Licitatório <span class="sort-icon">↕</span></th>
-                <th class="sortable-th" data-table="ne" data-sort="valor" data-type="number">Valor Empenhado <span class="sort-icon">↕</span></th>
+                <th class="sortable-th cell-num" data-table="ne" data-sort="valor" data-type="number">Valor Empenhado <span class="sort-icon">↕</span></th>
                 <th class="sortable-th is-active" data-table="ne" data-sort="data" data-type="date">Emissão <span class="sort-icon">▼</span></th>
                 <th class="sortable-th" data-table="ne" data-sort="status">Status <span class="sort-icon">↕</span></th>
               </tr>
@@ -460,7 +454,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="dashboard-data.js?v=202612152144" defer></script>
-  <script src="../dashboard-app.js?v=4.0" defer></script>
+  <script src="dashboard-data.js?v=202612152152" defer></script>
+  <script src="../dashboard-app.js?v=4.1" defer></script>
 </body>
 </html>

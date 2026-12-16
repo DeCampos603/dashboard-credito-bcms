@@ -135,15 +135,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const rankCritBtns = document.querySelectorAll(".rank-crit-btn");
   let currentRankCriteria = "taxaEmpenho"; // "taxaEmpenho", "taxaLiquidacao", "cred", "prov"
 
-  // Paleta Heráldica Oficial das Organizações Militares
+  // Paleta Heráldica (aplicada SOMENTE na versão consolidada Ba Ap Log — Decisão 8)
   const UNIT_THEME_COLORS = {
-    total:   { accent: "#38bdf8", rgb: "56, 189, 248",  label: "Consolidado Geral" },
-    BCMS:    { accent: "#ef4444", rgb: "239, 68, 68",   label: "BCMS" },
-    BAAPLOG: { accent: "#3b82f6", rgb: "59, 130, 246",  label: "Ba Ap Log" },
-    DCMUN:   { accent: "#0ea5e9", rgb: "14, 165, 233",  label: "D C Mun" },
-    BMSA:    { accent: "#8b5cf6", rgb: "139, 92, 246",  label: "BMSA" },
-    DSUP1:   { accent: "#10b981", rgb: "16, 185, 129",  label: "1º D Sup" },
-    ECT:     { accent: "#f59e0b", rgb: "245, 158, 11",  label: "ECT" }
+    total:   { accent: "var(--bcms-pri)", label: "Consolidado Geral" },
+    BCMS:    { accent: "light-dark(#c81e1e, #f87171)", label: "BCMS" },
+    BAAPLOG: { accent: "light-dark(#1d4ed8, #60a5fa)", label: "Ba Ap Log" },
+    DCMUN:   { accent: "light-dark(#0369a1, #38bdf8)", label: "D C Mun" },
+    BMSA:    { accent: "light-dark(#6d28d9, #a78bfa)", label: "BMSA" },
+    DSUP1:   { accent: "light-dark(#047857, #34d399)", label: "1º D Sup" },
+    ECT:     { accent: "light-dark(#b45309, #fbbf24)", label: "ECT" }
   };
 
   function applyUnitColorScheme(unitId) {
@@ -153,41 +153,39 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const cfg = UNIT_THEME_COLORS[unitId] || UNIT_THEME_COLORS.total;
     const root = document.documentElement;
-
     root.style.setProperty("--unit-accent", cfg.accent);
-    root.style.setProperty("--unit-accent-rgb", cfg.rgb);
-    root.style.setProperty("--unit-glow", `rgba(${cfg.rgb}, 0.25)`);
-    root.style.setProperty("--unit-border", `rgba(${cfg.rgb}, 0.55)`);
-    root.style.setProperty("--unit-bg-tint", `rgba(${cfg.rgb}, 0.08)`);
+  }
+
+  // Controle de renderização sob demanda das abas inativas (evita bloqueio da thread principal na abertura)
+  const dirtyTabs = new Set([
+    "tab-creditos-tela",
+    "tab-ranqueamento",
+    "tab-resumo-diario",
+    "tab-visao-geral",
+    "tab-rastreabilidade",
+    "tab-empenhos",
+    "tab-fornecedores",
+    "tab-riscos"
+  ]);
+
+  function renderTabIfDirty(tabId) {
+    if (!dirtyTabs.has(tabId)) return;
+    dirtyTabs.delete(tabId);
+    if (tabId === "tab-creditos-tela") renderCreditosEmTela();
+    else if (tabId === "tab-ranqueamento") renderRankingCard();
+    else if (tabId === "tab-resumo-diario") renderResumoDiario();
+    else if (tabId === "tab-visao-geral") {
+      updateKPIs();
+      renderVelocityChart();
+    } else if (tabId === "tab-rastreabilidade") renderNCTable();
+    else if (tabId === "tab-empenhos") renderNETable();
+    else if (tabId === "tab-fornecedores") renderFornecedoresEProcessos();
+    else if (tabId === "tab-riscos") renderRiscosSeparadosPorUnidade();
   }
 
   // ========================================================================
-  // 1. RENDERIZAÇÃO DA VITRINE INICIAL DE LOGOS DAS UNIDADES & FEEDBACK TÁTIL
+  // 1. RENDERIZAÇÃO DA VITRINE INICIAL DE LOGOS DAS UNIDADES
   // ========================================================================
-  function createCardRipple(event, card) {
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const circle = document.createElement("span");
-    const diameter = Math.max(rect.width, rect.height);
-    const radius = diameter / 2;
-
-    const clientX = event && event.clientX ? event.clientX : rect.left + rect.width / 2;
-    const clientY = event && event.clientY ? event.clientY : rect.top + rect.height / 2;
-
-    circle.style.width = circle.style.height = `${diameter}px`;
-    circle.style.left = `${clientX - rect.left - radius}px`;
-    circle.style.top = `${clientY - rect.top - radius}px`;
-    circle.classList.add("card-ripple-wave");
-
-    const omRgb = card.style.getPropertyValue("--om-rgb") || card.style.getPropertyValue("--rank-rgb") || "56, 189, 248";
-    circle.style.background = `radial-gradient(circle, rgba(${omRgb}, 0.75) 0%, rgba(${omRgb}, 0.2) 55%, transparent 75%)`;
-
-    card.appendChild(circle);
-    setTimeout(() => {
-      circle.remove();
-    }, 600);
-  }
-
   function renderLogosShowcase() {
     if (!logosContainer) return;
 
@@ -203,11 +201,11 @@ document.addEventListener("DOMContentLoaded", () => {
             : "badge-amber";
 
         const logoHtml = unit.logo
-          ? `<img src="${unit.logo}" alt="Brasão de ${unit.sigla}" class="omds-crest-img">`
-          : `<div class="omds-consolidado-icon">🏛️</div>`;
+          ? `<img src="${unit.logo}" alt="Brasão de ${unit.sigla}" class="omds-crest-img" width="60" height="68" loading="eager">`
+          : `<div class="omds-consolidado-icon" aria-hidden="true">6</div>`;
 
         return `
-          <div class="logo-card ${activeClass}" data-unit-id="${unit.id}">
+          <button type="button" class="logo-card ${activeClass}" data-unit-id="${unit.id}" aria-pressed="${isActive}">
             <div class="logo-img-wrap">
               ${logoHtml}
             </div>
@@ -216,14 +214,13 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="logo-card-badge ${badgeColorClass}">
               ${unit.taxaEmpenho.toFixed(1)}% Empenhado
             </div>
-          </div>
+          </button>
         `;
       })
       .join("");
 
     logosContainer.querySelectorAll(".logo-card").forEach((card) => {
-      card.addEventListener("click", (e) => {
-        createCardRipple(e, card);
+      card.addEventListener("click", () => {
         const unitId = card.getAttribute("data-unit-id");
         selectUnit(unitId);
       });
@@ -270,7 +267,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const isSelected = u.id === currentUnitId;
         const selectedClass = isSelected ? "is-selected" : "";
-        const themeCfg = UNIT_THEME_COLORS[u.id] || { accent: u.accent, rgb: "56, 189, 248" };
+        const themeCfg = UNIT_THEME_COLORS[u.id] || { accent: "var(--bcms-pri)" };
 
         let criteriaValueBadge = "";
         if (currentRankCriteria === "taxaLiquidacao") {
@@ -284,11 +281,11 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         return `
-          <div class="rank-item-card ${selectedClass}" data-unit-id="${u.id}" style="--rank-accent: ${themeCfg.accent}; --rank-rgb: ${themeCfg.rgb};" title="Clique para selecionar ${u.sigla} e visualizar seus créditos">
+          <div class="rank-item-card ${selectedClass}" data-unit-id="${u.id}" role="button" tabindex="0" style="--rank-accent: ${themeCfg.accent};" title="Clique para selecionar ${u.sigla} e visualizar seus créditos">
             <div class="rank-card-header-row">
               <div class="rank-crest-and-info">
                 <div class="rank-crest-box">
-                  <img src="${u.logo}" alt="Brasão ${u.sigla}" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
+                  <img src="${u.logo}" alt="Brasão ${u.sigla}" width="40" height="46" loading="lazy">
                 </div>
                 <div class="rank-unit-text-wrap">
                   <div class="rank-unit-sigla">${u.sigla}</div>
@@ -298,7 +295,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
               <div class="rank-badge-wrap">
                 <div class="rank-podium-badge ${podiumClass}">
-                  <span class="medal-icon">${medalEmoji}</span>
+                  <span class="medal-icon" aria-hidden="true">${medalEmoji}</span>
                   <span class="medal-rank">${pos}º</span>
                 </div>
               </div>
@@ -306,7 +303,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             <div class="rank-progress-box">
               <div class="rank-progress-labels">
-                <span style="color: var(--text-muted); font-size: 0.7rem; font-weight: 600;">Comprometimento da Dotação</span>
+                <span>Comprometimento da Dotação</span>
                 <span class="rank-pct-badge">${criteriaValueBadge}</span>
               </div>
               <div class="rank-progress-track">
@@ -321,11 +318,11 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
               <div class="rank-metric-item">
                 <span class="rank-metric-lbl">Disponível</span>
-                <span class="rank-metric-val" style="color: var(--text-emerald);">${formatBRL(u.cred)}</span>
+                <span class="rank-metric-val cell-val-ok">${formatBRL(u.cred)}</span>
               </div>
               <div class="rank-metric-item">
                 <span class="rank-metric-lbl">Liquidado</span>
-                <span class="rank-metric-val" style="color: var(--text-amber);">${u.taxaLiquidacao.toFixed(1)}%</span>
+                <span class="rank-metric-val cell-val-alerta">${u.taxaLiquidacao.toFixed(1)}%</span>
               </div>
             </div>
           </div>
@@ -333,14 +330,20 @@ document.addEventListener("DOMContentLoaded", () => {
       })
       .join("");
 
-    // Click handler para os cards de ranqueamento com feedback tátil ripple
+    // Click/keyboard handler para os cards de ranqueamento
     rankingContainer.querySelectorAll(".rank-item-card").forEach((card) => {
-      card.addEventListener("click", (e) => {
-        createCardRipple(e, card);
+      const activate = () => {
         const unitId = card.getAttribute("data-unit-id");
         selectUnit(unitId);
         if (typeof window.switchTab === "function") {
           window.switchTab("tab-creditos-tela");
+        }
+      };
+      card.addEventListener("click", activate);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          activate();
         }
       });
     });
@@ -351,32 +354,32 @@ document.addEventListener("DOMContentLoaded", () => {
       rankingTableBody.innerHTML = units
         .map((u, index) => {
           const pos = index + 1;
-          let posBadge = `<span class="badge-pill" style="font-weight:800; font-family:var(--font-mono);">${pos}º</span>`;
-          if (pos === 1) posBadge = `<span class="badge-pill" style="background:rgba(234,179,8,0.2); color:#fef08a; border:1px solid #eab308; font-weight:800;">🥇 1º</span>`;
-          else if (pos === 2) posBadge = `<span class="badge-pill" style="background:rgba(203,213,225,0.2); color:#f8fafc; border:1px solid #cbd5e1; font-weight:800;">🥈 2º</span>`;
-          else if (pos === 3) posBadge = `<span class="badge-pill" style="background:rgba(217,119,6,0.2); color:#fed7aa; border:1px solid #d97706; font-weight:800;">🥉 3º</span>`;
+          let posBadge = `<span class="badge-pill badge-neutral">${pos}º</span>`;
+          if (pos === 1) posBadge = `<span class="badge-pill podium-pill--1">1º</span>`;
+          else if (pos === 2) posBadge = `<span class="badge-pill podium-pill--2">2º</span>`;
+          else if (pos === 3) posBadge = `<span class="badge-pill podium-pill--3">3º</span>`;
 
           return `
             <tr data-unit-id="${u.id}">
-              <td style="text-align: center;">${posBadge}</td>
+              <td>${posBadge}</td>
               <td>
                 <div style="display:flex; align-items:center; gap:0.65rem;">
-                  <img src="${u.logo}" alt="" style="width:24px; height:28px; object-fit:contain; flex-shrink:0;">
+                  <img src="${u.logo}" alt="" width="24" height="28" loading="lazy" style="object-fit:contain; flex-shrink:0;">
                   <div>
-                    <strong style="color:var(--text-primary); font-size:0.85rem;">${u.sigla}</strong>
-                    <div style="font-size:0.7rem; color:var(--text-muted);">${u.nome}</div>
+                    <strong>${u.sigla}</strong>
+                    <div class="toolbar-subtitle">${u.nome}</div>
                   </div>
                 </div>
               </td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 700;">${formatBRL(u.prov)}</td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 700; color: var(--text-accent);">${formatBRL(u.emp)}</td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 700; color: var(--text-emerald);">${formatBRL(u.cred)}</td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 700;">${formatBRL(u.liq)}</td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 800; color: var(--text-accent);">${u.taxaEmpenho.toFixed(2)}%</td>
-              <td style="text-align: right; font-family: var(--font-mono); font-weight: 800; color: var(--text-amber);">${u.taxaLiquidacao.toFixed(1)}%</td>
-              <td style="text-align: center;">
-                <button class="btn-select-unit-rank" data-unit-id="${u.id}" style="padding: 0.3rem 0.75rem; font-size: 0.72rem; border-radius: 8px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8; cursor: pointer; font-weight: 700; transition: all 0.2s ease;" title="Selecionar ${u.sigla} e abrir seus Créditos em Tela">
-                  Ver Créditos ➔
+              <td class="cell-num">${formatBRL(u.prov)}</td>
+              <td class="cell-num cell-val-accent">${formatBRL(u.emp)}</td>
+              <td class="cell-num cell-val-ok">${formatBRL(u.cred)}</td>
+              <td class="cell-num">${formatBRL(u.liq)}</td>
+              <td class="cell-num cell-val-accent">${u.taxaEmpenho.toFixed(2)}%</td>
+              <td class="cell-num cell-val-alerta">${u.taxaLiquidacao.toFixed(1)}%</td>
+              <td>
+                <button type="button" class="btn-select-unit-rank" data-unit-id="${u.id}" title="Selecionar ${u.sigla} e abrir seus Créditos em Tela">
+                  Ver Créditos →
                 </button>
               </td>
             </tr>
@@ -410,7 +413,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (logosContainer) {
       logosContainer.querySelectorAll(".logo-card").forEach((card) => {
-        card.classList.toggle("is-active", card.getAttribute("data-unit-id") === unitId);
+        const active = card.getAttribute("data-unit-id") === unitId;
+        card.classList.toggle("is-active", active);
+        card.setAttribute("aria-pressed", String(active));
       });
     }
 
@@ -421,7 +426,6 @@ document.addEventListener("DOMContentLoaded", () => {
         rankingTabBtn.style.display = "";
       } else {
         rankingTabBtn.style.display = "none";
-        // Se o usuário estiver na aba de ranqueamento e mudar para uma unidade específica, redireciona para Créditos em Tela
         if (activeTab === "tab-ranqueamento" && typeof window.switchTab === "function") {
           window.switchTab("tab-creditos-tela");
         }
@@ -437,37 +441,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     updateUnitBanner();
-    renderRankingCard();
-    updateKPIs();
-    renderCreditosEmTela();
-    renderResumoDiario();
-    renderVelocityChart();
-    renderNCTable();
-    renderNETable();
-    renderFornecedoresEProcessos();
-    renderRiscosSeparadosPorUnidade();
 
-    // Dispara micro-transição GPU suave no Banner, Brasão e Painel de Conteúdo Ativo
-    const banner = document.querySelector(".unit-overview-banner");
-    if (banner) {
-      banner.classList.remove("unit-crossfade");
-      void banner.offsetWidth; // Força reflow para reiniciar animação
-      banner.classList.add("unit-crossfade");
-    }
-
-    const bannerLogoWrap = document.querySelector(".unit-banner-logo-wrap");
-    if (bannerLogoWrap) {
-      bannerLogoWrap.classList.remove("crest-reveal");
-      void bannerLogoWrap.offsetWidth;
-      bannerLogoWrap.classList.add("crest-reveal");
-    }
-
-    const activePane = document.querySelector(".tab-pane.is-active");
-    if (activePane) {
-      activePane.classList.remove("unit-content-enter");
-      void activePane.offsetWidth;
-      activePane.classList.add("unit-content-enter");
-    }
+    // Marca todas as abas como pendentes e renderiza imediatamente apenas a aba ativa
+    [
+      "tab-creditos-tela",
+      "tab-ranqueamento",
+      "tab-resumo-diario",
+      "tab-visao-geral",
+      "tab-rastreabilidade",
+      "tab-empenhos",
+      "tab-fornecedores",
+      "tab-riscos"
+    ].forEach((id) => dirtyTabs.add(id));
+    renderTabIfDirty(activeTab);
   }
 
   // ========================================================================
@@ -478,8 +464,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (bannerLogo) {
       bannerLogo.innerHTML = unit.logo
-        ? `<img src="${unit.logo}" alt="Brasão de ${unit.sigla}" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">`
-        : `<div class="omds-consolidado-icon" style="width:72px; height:72px; font-size:2.4rem;">🏛️</div>`;
+        ? `<img src="${unit.logo}" alt="Brasão de ${unit.sigla}" width="64" height="72">`
+        : `<div class="omds-consolidado-icon" aria-hidden="true">6</div>`;
     }
 
     if (bannerNome) bannerNome.textContent = `${unit.sigla} • ${unit.nome}`;
@@ -488,12 +474,12 @@ document.addEventListener("DOMContentLoaded", () => {
     if (bannerTags) {
       const isConsolidado = unit.id === "total";
       const rankingBannerBtn = isConsolidado
-        ? `<button id="banner-btn-ranking" class="tag-pill" style="border-color: rgba(234, 179, 8, 0.5); color: #fef08a; background: rgba(234, 179, 8, 0.15); cursor: pointer; font-weight: 700;" title="Abrir Placar e Ranqueamento das 6 OMDS">🏆 Placar de Ranqueamento</button>`
+        ? `<button type="button" id="banner-btn-ranking" class="tag-pill tag-pill--ranking" title="Abrir Placar e Ranqueamento das 6 OMDS">Placar de Ranqueamento</button>`
         : "";
 
       bannerTags.innerHTML = `
-        <span class="tag-pill" style="border-color: rgba(56, 189, 248, 0.3); color: var(--text-accent);">UGs: ${unit.ugs.join(" | ")}</span>
-        <span class="tag-pill" style="border-color: rgba(16, 185, 129, 0.3); color: var(--text-emerald);">Execução: ${unit.taxaEmpenho.toFixed(2)}%</span>
+        <span class="tag-pill tag-pill--accent">UGs: ${unit.ugs.join(" | ")}</span>
+        <span class="tag-pill tag-pill--ok">Execução: ${unit.taxaEmpenho.toFixed(2)}%</span>
         <span class="tag-pill">Exercício 2026</span>
         ${rankingBannerBtn}
       `;
@@ -715,15 +701,12 @@ document.addEventListener("DOMContentLoaded", () => {
       ? DASHBOARD_DATA.meta.diasAteEncerramento
       : 0;
     let html = `
-      <div class="bento-card" style="border-color: rgba(244, 63, 94, 0.3); margin-bottom: 1.5rem;">
-        <div style="display: flex; gap: 1rem; align-items: center;">
-          <span style="font-size: 2.2rem;">🚨</span>
-          <div>
-            <h4 style="font-size: 1rem; font-weight: 700; color: var(--text-rose);">Alerta Institucional: ${diasEnc} Dias para o Encerramento do Exercício Financeiro</h4>
-            <p style="font-size: 0.8rem; color: var(--text-secondary);">
-              Créditos orçamentários parados há mais de 45 dias ou sem empenho até a virada do SIAFI serão estornados às autoridades concedentes.
-            </p>
-          </div>
+      <div class="risk-alert-card">
+        <div>
+          <h4>Alerta Institucional: ${diasEnc} Dias para o Encerramento do Exercício Financeiro</h4>
+          <p>
+            Créditos orçamentários parados há mais de 45 dias ou sem empenho até a virada do SIAFI serão estornados às autoridades concedentes.
+          </p>
         </div>
       </div>
     `;
@@ -747,15 +730,15 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="risk-unit-block">
           <div class="risk-unit-header">
             <div style="display: flex; align-items: center; gap: 0.85rem;">
-              ${unit && unit.logo ? `<img src="${unit.logo}" style="width:36px; height:36px; object-fit:contain;">` : `<span style="font-size:1.5rem;">🏛️</span>`}
+              ${unit && unit.logo ? `<img src="${unit.logo}" alt="" width="34" height="38" loading="lazy" style="object-fit:contain;">` : ``}
               <div>
-                <strong style="font-size: 1.05rem; color: var(--text-primary);">${unit ? unit.nome : uId}</strong>
-                <div style="font-size: 0.75rem; color: var(--text-muted);">UGs: ${unit ? unit.ugs.join(" | ") : uId}</div>
+                <strong style="font-size: 1rem; color: var(--text-primary);">${unit ? unit.nome : uId}</strong>
+                <div class="toolbar-subtitle">UGs: ${unit ? unit.ugs.join(" | ") : uId}</div>
               </div>
             </div>
-            <div style="display: flex; gap: 0.75rem; align-items: center;">
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center;">
               <span class="badge-pill ${severityBadge}">Saldo em Tela: ${formatBRL(saldoParadoTotal)}</span>
-              <span class="badge-pill" style="background: rgba(255,255,255,0.06); color: var(--text-secondary);">${criticos.length} alertas</span>
+              <span class="badge-pill badge-neutral">${criticos.length} alertas</span>
             </div>
           </div>
 
@@ -767,25 +750,25 @@ document.addEventListener("DOMContentLoaded", () => {
                     .map((c) => {
                       const isUg167 = c.u === "167";
                       return `
-                      <div class="empenho-mini-card" style="border-color: ${c.dias > 60 ? 'rgba(244,63,94,0.3)' : 'rgba(245,158,11,0.3)'};">
-                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
-                          <div style="display: flex; gap: 0.5rem; align-items: center;">
+                      <div class="empenho-mini-card ${c.dias > 60 ? "empenho-mini-card--crit" : "empenho-mini-card--warn"}">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.35rem;">
+                          <div style="display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: center;">
                             <span class="nc-code-pill">${c.nc}</span>
-                            <span class="badge-pill ${isUg167 ? 'badge-emerald' : 'badge-cyan'}">UG ${c.u}</span>
+                            <span class="badge-pill ${isUg167 ? 'badge-emerald' : 'badge-cyan'}">UG ${c.uasg || c.u}</span>
                             <span class="badge-pill ${c.dias > 60 ? 'badge-rose' : 'badge-amber'}">${c.dias} dias parado</span>
                           </div>
-                          <span style="font-family: var(--font-mono); font-weight: 800; color: var(--text-rose); font-size: 0.85rem;">${formatBRL(c.v)}</span>
+                          <span class="cell-num" style="font-weight: 700; color: var(--text-rose);">${formatBRL(c.v)}</span>
                         </div>
-                        <div style="font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 0.25rem;">${c.obj || c.ndnome}</div>
-                        <div style="font-size: 0.72rem; color: var(--text-muted); display: flex; justify-content: space-between;">
+                        <div style="font-size: 0.84rem; color: var(--text-primary); margin-bottom: 0.25rem;">${c.obj || c.ndnome}</div>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: space-between;">
                           <span>ND: ${c.nd} • PI: ${c.pi}</span>
-                          <span style="color: var(--text-amber); font-weight: 700;">Prazo limite: ${c.prazo}</span>
+                          <span class="cell-val-alerta">Prazo limite: ${c.prazo}</span>
                         </div>
                       </div>
                     `;
                     })
                     .join("")
-                : `<div style="font-size: 0.8rem; color: var(--text-emerald); padding: 0.5rem 0;">Nenhum crédito em situação de risco crítico para esta unidade.</div>`
+                : `<div class="cell-val-ok" style="font-size: 0.85rem; padding: 0.5rem 0;">Nenhum crédito em situação de risco crítico para esta unidade.</div>`
             }
           </div>
         </div>
@@ -855,9 +838,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (kpiLiqBar) kpiLiqBar.style.width = `${Math.min(liqPct, 100)}%`;
   }
 
+  const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
   function animateNumber(element, targetValue) {
     if (!element) return;
-    const duration = 350;
+    if (reduceMotionQuery.matches) {
+      element.textContent = formatBRL(targetValue);
+      return;
+    }
+    const duration = 260;
     const startTime = performance.now();
 
     function step(now) {
@@ -874,15 +863,35 @@ document.addEventListener("DOMContentLoaded", () => {
     requestAnimationFrame(step);
   }
 
+  function resolveCssColor(varName, fallback) {
+    const probe = document.createElement("span");
+    probe.style.color = `var(${varName})`;
+    probe.style.position = "absolute";
+    probe.style.visibility = "hidden";
+    document.body.appendChild(probe);
+    const resolved = getComputedStyle(probe).color || fallback;
+    probe.remove();
+    return resolved;
+  }
+
   function renderVelocityChart() {
     const container = document.getElementById("chart-container");
     if (!container) return;
 
     const timeline = DASHBOARD_DATA.timeline || [];
     if (!timeline.length) {
-      container.innerHTML = `<div style="text-align:center; padding:2rem; color:var(--text-muted);">Sem série histórica disponível.</div>`;
+      container.innerHTML = `<div class="table-empty-cell">Sem série histórica disponível.</div>`;
       return;
     }
+
+    // Cores resolvidas dinamicamente da paleta ui/v1 (light-dark() -> rgb real)
+    const cProv = resolveCssColor("--bcms-texto-2", "#4a5a58");
+    const cEmp = resolveCssColor("--bcms-pri", "#0f3d3e");
+    const cLiq = resolveCssColor("--bcms-ok", "#1b6b3a");
+    const cGrid = resolveCssColor("--bcms-linha", "#d2dcdb");
+    const cBg = resolveCssColor("--bcms-superficie", "#ffffff");
+    const cAxis = resolveCssColor("--bcms-texto-2", "#4a5a58");
+
     const width = 820;
     const height = 260;
     const pad = { top: 25, right: 25, bottom: 35, left: 70 };
@@ -925,9 +934,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const yVal = (maxVal / 3) * i;
       const yPos = getY(yVal);
       gridLines += `
-        <line x1="${pad.left}" y1="${yPos}" x2="${width - pad.right}" y2="${yPos}" class="chart-grid-line" />
-        <text x="${pad.left - 8}" y="${yPos + 4}" text-anchor="end" class="chart-axis-text">
-          ${(yVal / 1000000).toFixed(0)}M
+        <line x1="${pad.left}" y1="${yPos}" x2="${width - pad.right}" y2="${yPos}" stroke="${cGrid}" stroke-dasharray="4 4" />
+        <text x="${pad.left - 8}" y="${yPos + 4}" text-anchor="end" fill="${cAxis}" class="chart-axis-text">
+          ${(yVal / 1000000).toFixed(1)}M
         </text>
       `;
     }
@@ -936,27 +945,27 @@ document.addEventListener("DOMContentLoaded", () => {
     let points = "";
     timeline.forEach((d, i) => {
       const x = getX(i);
-      labels += `<text x="${x}" y="${height - 10}" text-anchor="middle" class="chart-axis-text">${d.data}</text>`;
+      labels += `<text x="${x}" y="${height - 10}" text-anchor="middle" fill="${cAxis}" class="chart-axis-text">${d.data}</text>`;
       points += `
-        <circle cx="${x}" cy="${getY(d.emp)}" stroke="#38bdf8" class="chart-point">
+        <circle cx="${x}" cy="${getY(d.emp)}" r="4" fill="${cBg}" stroke="${cEmp}" stroke-width="2" class="chart-point">
           <title>${d.data}: Empenhado ${formatBRL(d.emp)}</title>
         </circle>
       `;
     });
 
     container.innerHTML = `
-      <svg viewBox="0 0 ${width} ${height}" class="svg-chart">
+      <svg viewBox="0 0 ${width} ${height}" class="svg-chart" role="img" aria-label="Curva de Aceleração Orçamentária">
         <defs>
           <linearGradient id="gradientEmpArea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4" />
-            <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+            <stop offset="0%" stop-color="${cEmp}" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="${cEmp}" stop-opacity="0.0" />
           </linearGradient>
         </defs>
         ${gridLines}
-        <path d="${areaPath}" class="chart-area-emp" />
-        <path d="${provPath}" class="chart-path-prov" />
-        <path d="${empPath}" class="chart-path-emp" />
-        <path d="${liqPath}" class="chart-path-liq" />
+        <path d="${areaPath}" fill="url(#gradientEmpArea)" />
+        <path d="${provPath}" fill="none" stroke="${cProv}" stroke-width="2" stroke-linecap="round" />
+        <path d="${empPath}" fill="none" stroke="${cEmp}" stroke-width="3" stroke-linecap="round" />
+        <path d="${liqPath}" fill="none" stroke="${cLiq}" stroke-width="2" stroke-linecap="round" />
         ${points}
         ${labels}
       </svg>
@@ -1049,15 +1058,15 @@ document.addEventListener("DOMContentLoaded", () => {
       .map(
         (ne) => `
         <tr>
-          <td><span class="nc-code-pill" style="border-color: rgba(16,185,129,0.3); color: var(--text-emerald);">${ne.ne}</span></td>
+          <td><span class="nc-code-pill nc-code-pill--ok">${ne.ne}</span></td>
           <td><strong>${isBcmsOnly ? `UG ${ne.ug}` : ne.omSigla}</strong></td>
           <td>
-            <div style="font-weight: 600; color: var(--text-primary);">${ne.credor}</div>
-            <div style="font-size: 0.72rem; color: var(--text-muted);">CNPJ: ${ne.cnpj}</div>
+            <div style="font-weight: 600;">${ne.credor}</div>
+            <div class="toolbar-subtitle">CNPJ: ${ne.cnpj}</div>
           </td>
-          <td><span style="font-size: 0.75rem; color: var(--text-accent); font-family: var(--font-mono);">${ne.processo}</span></td>
-          <td style="font-family: var(--font-mono); font-weight: 700;">${formatBRL(ne.valor)}</td>
-          <td style="font-size: 0.75rem; color: var(--text-muted);">${ne.data}</td>
+          <td><span class="kv-mono kv-accent">${ne.processo}</span></td>
+          <td class="cell-num">${formatBRL(ne.valor)}</td>
+          <td>${ne.data}</td>
           <td><span class="badge-pill badge-cyan">${ne.status}</span></td>
         </tr>
       `
@@ -1080,15 +1089,15 @@ document.addEventListener("DOMContentLoaded", () => {
       fornecedoresList.innerHTML = DASHBOARD_DATA.topFornecedores
         .map(
           (f, idx) => `
-          <div class="empenho-mini-card" style="display: flex; justify-content: space-between; align-items: center;">
-            <div style="display: flex; gap: 0.85rem; align-items: center;">
-              <span style="font-size: 1.1rem; font-weight: 800; color: var(--text-muted); font-family: var(--font-mono); width: 24px;">#${idx + 1}</span>
-              <div>
-                <div style="font-weight: 700; color: var(--text-primary); font-size: 0.85rem;">${f.nome}</div>
-                <div style="font-size: 0.72rem; color: var(--text-muted);">CNPJ: ${f.cnpj} • ${f.qtdNEs} NEs • OM: ${f.omds}</div>
+          <div class="empenho-mini-card" style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <div style="display: flex; gap: 0.85rem; align-items: center; min-width: 0;">
+              <span style="font-size: 1rem; font-weight: 700; color: var(--text-muted); font-family: var(--font-mono); width: 28px;">#${idx + 1}</span>
+              <div style="min-width: 0;">
+                <div style="font-weight: 700; color: var(--text-primary); font-size: 0.88rem; overflow-wrap: anywhere;">${f.nome}</div>
+                <div class="toolbar-subtitle">CNPJ: ${f.cnpj} • ${f.qtdNEs} NEs${isBcmsOnly ? "" : ` • OM: ${f.omds}`}</div>
               </div>
             </div>
-            <div style="font-family: var(--font-mono); font-weight: 800; color: var(--text-emerald); font-size: 0.95rem;">
+            <div class="cell-num cell-val-ok" style="font-size: 0.92rem;">
               ${formatBRL(f.val)}
             </div>
           </div>
@@ -1100,14 +1109,14 @@ document.addEventListener("DOMContentLoaded", () => {
     if (processosList) {
       processosList.innerHTML = DASHBOARD_DATA.topProcessos
         .map(
-          (p, idx) => `
-          <div class="empenho-mini-card" style="display: flex; justify-content: space-between; align-items: center;">
-            <div>
-              <span class="nc-code-pill" style="margin-bottom: 0.25rem; display: inline-block;">${p.proc}</span>
-              <div style="font-size: 0.8rem; color: var(--text-secondary);">${p.objeto}</div>
-              <div style="font-size: 0.72rem; color: var(--text-muted);">Solicitante: ${p.omds}</div>
+          (p) => `
+          <div class="empenho-mini-card" style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <div style="min-width: 0; flex: 1 1 220px;">
+              <span class="nc-code-pill" style="margin-bottom: 0.25rem;">${p.proc}</span>
+              <div style="font-size: 0.84rem; color: var(--text-primary); overflow-wrap: anywhere;">${p.objeto}</div>
+              ${isBcmsOnly ? "" : `<div class="toolbar-subtitle">Solicitante: ${p.omds}</div>`}
             </div>
-            <div style="font-family: var(--font-mono); font-weight: 800; color: var(--text-accent); font-size: 0.95rem;">
+            <div class="cell-num cell-val-accent" style="font-size: 0.92rem;">
               ${formatBRL(p.val)}
             </div>
           </div>
@@ -1235,7 +1244,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }).join("");
       } else {
         movContainer.innerHTML = `
-          <div style="font-size: 0.75rem; color: var(--text-muted); padding: 0.5rem; background: rgba(255,255,255,0.02); border-radius: 8px;">
+          <div class="drawer-info-card" style="font-size: 0.8rem; color: var(--text-muted);">
             Aporte inicial descentralizado diretamente para a unidade no exercício de 2026.
           </div>
         `;
@@ -1248,16 +1257,16 @@ document.addEventListener("DOMContentLoaded", () => {
       if (nesList.length > 0) {
         empenhosContainer.innerHTML = nesList.map((ne) => `
           <div class="empenho-mini-card">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-              <span class="nc-code-pill" style="border-color: rgba(16,185,129,0.3); color: var(--text-emerald); font-weight: 700;">${ne.ne}</span>
-              <span style="font-family: var(--font-mono); font-weight: 700; color: var(--text-primary); font-size: 0.85rem;">${formatBRL(ne.val)}</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
+              <span class="nc-code-pill nc-code-pill--ok">${ne.ne}</span>
+              <span class="cell-num" style="font-weight: 700;">${formatBRL(ne.val)}</span>
             </div>
-            <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-primary);">${ne.fav || "Credor"}</div>
-            <div style="font-size: 0.72rem; color: var(--text-muted); display: flex; justify-content: space-between; margin-top: 0.25rem;">
+            <div style="font-size: 0.84rem; font-weight: 600; color: var(--text-primary);">${ne.fav || "Credor"}</div>
+            <div style="font-size: 0.76rem; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.25rem;">
               <span>CNPJ: ${ne.doc || "—"}</span>
-              <span style="color: var(--text-accent); font-family: var(--font-mono);">${ne.proc || "Processo"}</span>
+              <span class="kv-mono kv-accent">${ne.proc || "Processo"}</span>
             </div>
-            <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.25rem; display: flex; justify-content: space-between;">
+            <div style="font-size: 0.74rem; color: var(--text-muted); margin-top: 0.35rem; display: flex; justify-content: space-between; align-items: center;">
               <span>Data: ${ne.dia || "—"}</span>
               <span class="badge-pill badge-cyan">${ne.prova || "Auditado"}</span>
             </div>
@@ -1265,7 +1274,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `).join("");
       } else {
         empenhosContainer.innerHTML = `
-          <div style="font-size: 0.75rem; color: var(--text-muted); padding: 0.75rem; background: rgba(255,255,255,0.02); border-radius: 8px; border: 1px dashed var(--border-subtle); text-align: center;">
+          <div class="drawer-info-card" style="font-size: 0.8rem; color: var(--text-muted); text-align: center; border-style: dashed;">
             Nenhum empenho emitido até o momento. Saldo integral disponível para execução pela unidade gestora.
           </div>
         `;
@@ -1357,17 +1366,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     allTabPanes.forEach((p) => {
-      if (p.id === tabId) {
-        p.classList.add("is-active");
-        p.classList.remove("unit-content-enter");
-        void p.offsetWidth;
-        p.classList.add("unit-content-enter");
-      } else {
-        p.classList.remove("is-active");
-      }
+      p.classList.toggle("is-active", p.id === tabId);
     });
 
     activeTab = tabId;
+    renderTabIfDirty(tabId);
   };
 
   tabNavBtns.forEach((btn) => {
@@ -1883,11 +1886,19 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("focus", syncHref);
   });
 
+  // Redesenha o gráfico SVG quando o tema mudar (botão, ?tema=, outra aba ou troca do SO)
+  const redrawChartOnTheme = () => {
+    if (!dirtyTabs.has("tab-visao-geral")) {
+      requestAnimationFrame(() => renderVelocityChart());
+    }
+  };
+  document.addEventListener("bcms:tema", redrawChartOnTheme);
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", redrawChartOnTheme);
+
   updateHeaderMetadata();
   setupSortableHeaders();
   if (!isBcmsOnly) {
     renderLogosShowcase();
-    renderRankingCard();
   }
   selectUnit(isBcmsOnly ? "BCMS" : "total");
 });

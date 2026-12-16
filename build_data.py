@@ -711,7 +711,7 @@ def _build_bundle(
 def _write_output(out_dir: Path, data_dict: dict, cache_ver: str):
     out_dir.mkdir(parents=True, exist_ok=True)
     js_path = out_dir / "dashboard-data.js"
-    js_output = "const DASHBOARD_DATA = " + json.dumps(data_dict, ensure_ascii=False, indent=2) + ";\n\n" + FORMAT_HELPERS_JS
+    js_output = "const DASHBOARD_DATA = " + json.dumps(data_dict, ensure_ascii=False, separators=(",", ":")) + ";\n\n" + FORMAT_HELPERS_JS
     js_path.write_text(js_output, encoding="utf-8")
     print(f"✓ Sucesso! Gerado {js_path} ({js_path.stat().st_size} bytes)")
 
