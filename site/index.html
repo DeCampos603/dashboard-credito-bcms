@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{var t=new URLSearchParams(location.search).get("tema")||localStorage.getItem("bcms.tema");if(t==="light"||t==="dark")document.querySelector('meta[name="color-scheme"]').content=t}catch(e){}</script>
+  <script src="ui/ponte/bcms-ponte-legado.js"></script>
   <title>SICOF 3.0 — Sistema Integrado de Inteligência Orçamentária</title>
   <link rel="icon" type="image/png" href="assets/logos/BCMS.png">
   
@@ -12,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="styles.css?v=3.9">
+  <script src="ui/v1/bcms-tema.js" defer></script>
 </head>
 <body>
 
@@ -34,8 +38,8 @@
       </div>
 
       <div class="header-actions">
-        <!-- Botão Alternador de Tema Branco / Alto Contraste -->
-        <button id="btn-toggle-theme" class="btn-theme-toggle" title="Alternar entre Modo Escuro e Tema Branco de Alto Contraste (WCAG AAA)" aria-label="Alternar tema de contraste">
+        <!-- Botão Alternador de Tema -->
+        <button id="btn-toggle-theme" type="button" class="btn-theme-toggle" data-bcms-tema title="Alternar entre Modo Escuro e Tema Claro" aria-label="Alternar tema de contraste">
           <span id="theme-btn-icon" style="font-size: 1.1rem;">☀️</span>
           <span id="theme-btn-text" style="font-weight: 700;">Tema Branco (Alto Contraste)</span>
         </button>

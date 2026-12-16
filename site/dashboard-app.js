@@ -145,19 +145,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function applyTheme(theme) {
-    const root = document.documentElement;
-    if (theme === "light") {
-      root.setAttribute("data-theme", "light");
-      if (themeBtnIcon) themeBtnIcon.textContent = "🌙";
-      if (themeBtnText) themeBtnText.textContent = "Modo Escuro";
-      try { localStorage.setItem("sicof_theme", "light"); } catch(e){}
-    } else {
-      root.removeAttribute("data-theme");
-      if (themeBtnIcon) themeBtnIcon.textContent = "☀️";
-      if (themeBtnText) themeBtnText.textContent = "Tema Branco (Alto Contraste)";
-      try { localStorage.setItem("sicof_theme", "dark"); } catch(e){}
-    }
+  function syncThemeButtonLabel() {
+    const isLight = document.documentElement.dataset.theme === "light";
+    if (themeBtnIcon) themeBtnIcon.textContent = isLight ? "🌙" : "☀️";
+    if (themeBtnText) themeBtnText.textContent = isLight ? "Modo Escuro" : "Tema Claro";
   }
 
   // ========================================================================
@@ -1815,21 +1806,10 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ========================================================================
-  // 11. INICIALIZAÇÃO INICIAL & CONTROLE DE TEMA (ALTO CONTRASTE)
+  // 11. INICIALIZAÇÃO INICIAL & SINCRONIZAÇÃO DE RÓTULO DO TEMA (ui/v1)
   // ========================================================================
-  // Carrega preferência do usuário ou padrão escuro
-  let initialTheme = "dark";
-  try {
-    initialTheme = localStorage.getItem("sicof_theme") || "dark";
-  } catch (e) {}
-  applyTheme(initialTheme);
-
-  if (btnToggleTheme) {
-    btnToggleTheme.addEventListener("click", () => {
-      const isLight = document.documentElement.getAttribute("data-theme") === "light";
-      applyTheme(isLight ? "dark" : "light");
-    });
-  }
+  syncThemeButtonLabel();
+  document.addEventListener("bcms:tema", syncThemeButtonLabel);
 
   function updateHeaderMetadata() {
     const meta = DASHBOARD_DATA.meta || {};
