@@ -81,3 +81,9 @@ Acesse no navegador: `http://localhost:8090/`.
 ---
 
 *Base de Apoio Logístico do Exército — SIAFI / Tesouro Gerencial / SICOF 3.0*
+
+## Autoria e direitos
+
+Desenvolvido por **3º Sgt De Campos**, Aux SALC do Batalhão Central de Manutenção e Suprimento (BCMS).
+
+Todos os direitos reservados. Sistema de uso interno da administração militar: ter acesso ao código não autoriza seu uso, cópia ou distribuição. Veja [LICENSE](LICENSE).
