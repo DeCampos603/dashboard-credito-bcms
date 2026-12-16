@@ -4,12 +4,6 @@
  */
 
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Inicializar Fundo Animado WebGL (somente quando #motion-canvas e MotionBackground existirem)
-  const motionBg =
-    typeof MotionBackground === "function" && document.getElementById("motion-canvas")
-      ? new MotionBackground("motion-canvas")
-      : null;
-
   // Escopo do painel: Ba Ap Log consolidado (6 OMDS) vs BCMS exclusivo (UG 160329 + 167329)
   const isBcmsOnly =
     (DASHBOARD_DATA.meta && DASHBOARD_DATA.meta.escopo === "bcms") ||
@@ -17,6 +11,22 @@ document.addEventListener("DOMContentLoaded", () => {
     (Array.isArray(DASHBOARD_DATA.unidades) &&
       DASHBOARD_DATA.unidades.length === 1 &&
       DASHBOARD_DATA.unidades[0].id === "BCMS");
+  const assetPrefix = isBcmsOnly ? "../" : "";
+
+  // Carregamento sob demanda das bibliotecas de exportação Excel (evita 1.8 MB de JS bloqueante na abertura)
+  const loadedScripts = new Map();
+  function loadScriptOnce(src) {
+    if (loadedScripts.has(src)) return loadedScripts.get(src);
+    const p = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src;
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error(`Falha ao carregar ${src}`));
+      document.head.appendChild(s);
+    });
+    loadedScripts.set(src, p);
+    return p;
+  }
 
   // 2. Estado Global
   let currentUnitId = isBcmsOnly ? "BCMS" : "total"; // "total" no consolidado Ba Ap Log; "BCMS" no site exclusivo BCMS
@@ -114,11 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const searchGlobalInput = document.getElementById("global-search-input");
   const drawerBackdrop = document.getElementById("drawer-backdrop");
   const drawerCloseBtn = document.getElementById("drawer-close-btn");
-  const btnToggleShader = document.getElementById("btn-toggle-shader");
   const btnExport = document.getElementById("btn-export");
-  const btnToggleTheme = document.getElementById("btn-toggle-theme");
-  const themeBtnIcon = document.getElementById("theme-btn-icon");
-  const themeBtnText = document.getElementById("theme-btn-text");
 
   // Elementos do Card de Ranqueamento das Unidades
   const rankingContainer = document.getElementById("ranking-items-container");
@@ -150,20 +156,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     root.style.setProperty("--unit-accent", cfg.accent);
     root.style.setProperty("--unit-accent-rgb", cfg.rgb);
-    root.style.setProperty("--unit-glow", `rgba(${cfg.rgb}, 0.45)`);
+    root.style.setProperty("--unit-glow", `rgba(${cfg.rgb}, 0.25)`);
     root.style.setProperty("--unit-border", `rgba(${cfg.rgb}, 0.55)`);
-    root.style.setProperty("--unit-bg-tint", `rgba(${cfg.rgb}, 0.1)`);
-
-    // Sincroniza o shader WebGL de fundo com a cor heráldica da OM
-    if (motionBg && typeof motionBg.setAccentColor === "function") {
-      motionBg.setAccentColor(cfg.accent);
-    }
-  }
-
-  function syncThemeButtonLabel() {
-    const isLight = document.documentElement.dataset.theme === "light";
-    if (themeBtnIcon) themeBtnIcon.textContent = isLight ? "🌙" : "☀️";
-    if (themeBtnText) themeBtnText.textContent = isLight ? "Modo Escuro" : "Tema Claro";
+    root.style.setProperty("--unit-bg-tint", `rgba(${cfg.rgb}, 0.08)`);
   }
 
   // ========================================================================
@@ -1429,17 +1424,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Alternador de Shader
-  if (btnToggleShader) {
-    btnToggleShader.addEventListener("click", () => {
-      const active = motionBg.toggle();
-      btnToggleShader.innerHTML = active ? `<span>✨ Shader 60fps</span>` : `<span>⚡ Modo Econômico</span>`;
-    });
-  }
-
-  // ========================================================================
-  // CONTROLE DO PLACAR DE RANQUEAMENTO (CRITÉRIOS E COLAPSO)
-  // ========================================================================
+  // Controle do Placar de Ranqueamento
   if (rankCritBtns) {
     rankCritBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1536,6 +1521,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const unit = DASHBOARD_DATA.unidades.find((u) => u.id === currentUnitId) || DASHBOARD_DATA.unidades[0];
     const totalVal = items.reduce((acc, c) => acc + c.v, 0);
+
+    // Carrega ExcelJS sob demanda no primeiro clique
+    if (typeof ExcelJS === "undefined") {
+      try {
+        await loadScriptOnce(`${assetPrefix}exceljs.min.js`);
+      } catch (e) {
+        console.warn("ExcelJS indisponível, tentando SheetJS:", e);
+      }
+    }
+    if (typeof ExcelJS === "undefined" && typeof XLSX === "undefined") {
+      try {
+        await loadScriptOnce(`${assetPrefix}xlsx.full.min.js`);
+      } catch (e) {
+        console.warn("SheetJS indisponível:", e);
+      }
+    }
 
     // Se ExcelJS estiver disponível, gera XLSX estilizado com paleta do site
     if (typeof ExcelJS !== "undefined") {
@@ -1836,10 +1837,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ========================================================================
-  // 11. INICIALIZAÇÃO INICIAL & SINCRONIZAÇÃO DE RÓTULO DO TEMA (ui/v1)
+  // 11. INICIALIZAÇÃO & LINKS COM TEMA (ui/v1)
   // ========================================================================
-  syncThemeButtonLabel();
-  document.addEventListener("bcms:tema", syncThemeButtonLabel);
 
   function updateHeaderMetadata() {
     const meta = DASHBOARD_DATA.meta || {};
