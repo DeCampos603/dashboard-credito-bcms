@@ -10,9 +10,7 @@ from ncs_ocultas import eh_nc_oculta
 def build(root_dir=None):
     if root_dir is None:
         p = Path(__file__).resolve().parent
-        if p.name == "prototipo-v3":
-            root_dir = p.parent
-        elif (p / "data").exists():
+        if (p / "data").exists():
             root_dir = p
         elif (p / "Dashboard-Credito-BCMS" / "data").exists():
             root_dir = p / "Dashboard-Credito-BCMS"
@@ -658,8 +656,6 @@ function formatPercent(val) {
 """
 
     targets = [ROOT / "site" / "dashboard-data.js"]
-    if (ROOT / "prototipo-v3").exists():
-        targets.append(ROOT / "prototipo-v3" / "dashboard-data.js")
 
     for t in targets:
         t.parent.mkdir(parents=True, exist_ok=True)
@@ -674,7 +670,7 @@ function formatPercent(val) {
     riscos_sub_txt = f"Análise preventiva de créditos parados, prazos críticos e risco de estorno no encerramento ({dias_restantes} dias)"
 
     cache_ver = datetime.datetime.now(tz_br).strftime("%Y%m%d%H%M")
-    for html_path in (ROOT / "site" / "index.html", ROOT / "prototipo-v3" / "index.html"):
+    for html_path in (ROOT / "site" / "index.html",):
         if html_path.exists():
             ht = html_path.read_text(encoding="utf-8")
             ht = re.sub(
