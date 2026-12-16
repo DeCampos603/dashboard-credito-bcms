@@ -7,122 +7,229 @@ from collections import defaultdict
 from prazo_nc import resolver_prazo
 from ncs_ocultas import eh_nc_oculta
 
-def build(root_dir=None):
-    if root_dir is None:
-        p = Path(__file__).resolve().parent
-        if (p / "data").exists():
-            root_dir = p
-        elif (p / "Dashboard-Credito-BCMS" / "data").exists():
-            root_dir = p / "Dashboard-Credito-BCMS"
-        else:
-            root_dir = Path("Dashboard-Credito-BCMS").resolve() if Path("Dashboard-Credito-BCMS").exists() else p
 
-    ROOT = Path(root_dir)
-    data_json_path = ROOT / "data" / "data.json"
-    resumos_path = ROOT / "data" / "resumos_nc.json"
-    history_path = ROOT / "data" / "history.json"
+UG_TO_SIGLA = {
+    "160329": "BCMS", "167329": "BCMS",
+    "160238": "Ba Ap Log", "167238": "Ba Ap Log",
+    "160246": "D C Mun", "167246": "D C Mun",
+    "160304": "BMSA", "167304": "BMSA",
+    "160307": "1º D Sup", "167307": "1º D Sup",
+    "160321": "ECT", "167321": "ECT",
+}
 
-    assert data_json_path.exists(), f"Erro: {data_json_path} não encontrado!"
-    assert history_path.exists(), f"Erro: {history_path} não encontrado!"
+UG_NAMES = {
+    "160504": "CMAT - Centro de Material Bélico / COLOG",
+    "160073": "SGS / DGO - Diretoria de Gestão Orçamentária",
+    "160505": "DSup - Diretoria de Suprimento / COLOG",
+    "167505": "D Sau - Diretoria de Saúde (FUSEx)",
+    "167504": "D Sau - Diretoria de Saúde (Apoio Hospitalar)",
+    "167503": "D Sau - Diretoria de Saúde (Descentralização)",
+    "160298": "Comando Militar do Leste (CML)",
+    "160539": "DMAvEx - Diretoria de Material de Aviação",
+    "160502": "DEC - Departamento de Engenharia e Construção",
+    "160035": "CCOMGEX - Cmdo Comunicações e Guerra Eletrônica",
+    "167086": "D Sau - Fundo de Saúde do Exército",
+    "160238": "Ba Ap Log - Base de Apoio Logístico",
+    "167238": "Ba Ap Log (Fundo de Saúde)",
+    "160329": "BCMS - Batalhão Central de Manutenção e Suprimento",
+    "167329": "BCMS (Fundo de Saúde)",
+    "160304": "BMSA - Batalhão de Manutenção e Suprimento de Armamento",
+    "167304": "BMSA (Fundo de Saúde)",
+    "160307": "1º D Sup - 1º Depósito de Suprimento",
+    "167307": "1º D Sup (Fundo de Saúde)",
+    "160321": "ECT - Estabelecimento Central de Transportes",
+    "167321": "ECT (Fundo de Saúde)",
+    "160246": "D C Mun - Depósito Central de Munições",
+    "167246": "D C Mun (Fundo de Saúde)",
+}
 
-    data_json = json.loads(data_json_path.read_text(encoding="utf-8"))
-    resumos = json.loads(resumos_path.read_text(encoding="utf-8")) if resumos_path.exists() else {}
-    history = json.loads(history_path.read_text(encoding="utf-8"))
+OM_DEFINITIONS = [
+    {
+        "id": "BCMS",
+        "sigla": "BCMS",
+        "nome": "Batalhão Central de Manutenção e Suprimento",
+        "descricao": "Manutenção de viaturas, blindados e suprimento classe IX",
+        "logo": "assets/logos/BCMS.png",
+        "accent": "#ef4444",
+        "ug_ord": "160329",
+        "ug_sau": "167329",
+        "ugs": ["160329 (Ordinário)", "167329 (Saúde)"],
+    },
+    {
+        "id": "BAAPLOG",
+        "sigla": "Ba Ap Log",
+        "nome": "Base de Apoio Logístico",
+        "descricao": "Comando logístico regional e administração geral das operações",
+        "logo": "assets/logos/BAAPLOG.png",
+        "accent": "#3b82f6",
+        "ug_ord": "160238",
+        "ug_sau": "167238",
+        "ugs": ["160238 (Ordinário)", "167238 (Saúde)"],
+    },
+    {
+        "id": "DCMUN",
+        "sigla": "D C Mun",
+        "nome": "Depósito Central de Munições",
+        "descricao": "Gestão, armazenagem e segurança estratégica de munições",
+        "logo": "assets/logos/DCMUN.png",
+        "accent": "#0ea5e9",
+        "ug_ord": "160246",
+        "ug_sau": "167246",
+        "ugs": ["160246 (Ordinário)", "167246 (Saúde)"],
+    },
+    {
+        "id": "BMSA",
+        "sigla": "BMSA",
+        "nome": "Batalhão de Manutenção e Suprimento de Armamento",
+        "descricao": "Manutenção pesada de armamento leve e pesado do Exército",
+        "logo": "assets/logos/BMSA.png",
+        "accent": "#8b5cf6",
+        "ug_ord": "160304",
+        "ug_sau": "167304",
+        "ugs": ["160304 (Ordinário)", "167304 (Saúde)"],
+    },
+    {
+        "id": "DSUP1",
+        "sigla": "1º D Sup",
+        "nome": "1º Depósito de Suprimento",
+        "descricao": "Distribuição e gestão de suprimentos logísticos regionais",
+        "logo": "assets/logos/1DSUP.png",
+        "accent": "#10b981",
+        "ug_ord": "160307",
+        "ug_sau": "167307",
+        "ugs": ["160307 (Ordinário)", "167307 (Saúde)"],
+    },
+    {
+        "id": "ECT",
+        "sigla": "ECT",
+        "nome": "Estabelecimento Central de Transportes",
+        "descricao": "Gestão estratégica de frotas operacionais e transporte rodoviário",
+        "logo": "assets/logos/Ect.png",
+        "accent": "#f59e0b",
+        "ug_ord": "160321",
+        "ug_sau": "167321",
+        "ugs": ["160321 (Ordinário)", "167321 (Saúde)"],
+    },
+]
 
-    teladata = data_json.get("teladata", {})
-    daydata = data_json.get("daydata", {})
-    ncdata = data_json.get("ncdata", {})
+BCMS_OM_DEFINITIONS = [om for om in OM_DEFINITIONS if om["id"] == "BCMS"]
+
+MESES_PT = {
+    1: "Janeiro", 2: "Fevereiro", 3: "Março", 4: "Abril",
+    5: "Maio", 6: "Junho", 7: "Julho", 8: "Agosto",
+    9: "Setembro", 10: "Outubro", 11: "Novembro", 12: "Dezembro",
+}
+
+FORMAT_HELPERS_JS = """// Utilitários de formatação BRL oficial
+function formatBRL(val) {
+  if (val === null || val === undefined || isNaN(val)) return "R$ 0,00";
+  const safe = Math.abs(val) < 0.005 ? 0 : val;
+  return new Intl.NumberFormat("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  }).format(safe);
+}
+
+function formatPercent(val) {
+  if (val === null || val === undefined || isNaN(val)) return "0,00%";
+  const safe = Math.abs(val) < 0.005 ? 0 : val;
+  return safe.toFixed(2).replace(".", ",") + "%";
+}
+"""
+
+
+def _cents(val) -> int:
+    return int(round(float(val or 0.0) * 100))
+
+
+def _resolve_siafi_totais(data_json, history):
     emp = data_json.get("empenhodata", {})
     siafi_totais = emp.get("om_totais_siafi", {}) or {}
-    nes_raw = emp.get("nes", []) or []
-    nc_to_nes = emp.get("nc_to_nes", {}) or {}
+    if siafi_totais and sum(float(v.get("prov", 0.0) or 0.0) for k, v in siafi_totais.items() if k in UG_TO_SIGLA) > 0:
+        return siafi_totais
 
-    # Fallback deterministico caso empenhodata esteja vazio ou incompleto
-    UG_TO_SIGLA = {
-        "160329": "BCMS", "167329": "BCMS",
-        "160238": "Ba Ap Log", "167238": "Ba Ap Log",
-        "160246": "D C Mun", "167246": "D C Mun",
-        "160304": "BMSA", "167304": "BMSA",
-        "160307": "1º D Sup", "167307": "1º D Sup",
-        "160321": "ECT", "167321": "ECT",
-    }
-    if not siafi_totais or sum(float(v.get("prov", 0.0) or 0.0) for k, v in siafi_totais.items() if k in UG_TO_SIGLA) <= 0:
-        fallback_source = data_json.get("res_totais") or (history[-1] if history else {})
-        rebuilt = {}
-        if isinstance(fallback_source, dict):
-            for ug_cod, sigla in UG_TO_SIGLA.items():
-                src = fallback_source.get(ug_cod)
-                if isinstance(src, dict):
-                    entry = {
-                        "prov": round(float(src.get("prov", 0.0) or 0.0), 2),
-                        "conc": round(float(src.get("conc", 0.0) or 0.0), 2),
-                        "cred": round(float(src.get("cred", 0.0) or 0.0), 2),
-                        "emp": round(float(src.get("emp", 0.0) or 0.0), 2),
-                        "liq": round(float(src.get("liq", 0.0) or 0.0), 2),
-                        "pag": round(float(src.get("pag", 0.0) or 0.0), 2),
-                    }
-                    rebuilt[ug_cod] = entry
-                    if sigla not in rebuilt:
-                        rebuilt[sigla] = {"prov": 0.0, "conc": 0.0, "cred": 0.0, "emp": 0.0, "liq": 0.0, "pag": 0.0}
-                    for fld in ("prov", "conc", "cred", "emp", "liq", "pag"):
-                        rebuilt[sigla][fld] = round(rebuilt[sigla][fld] + entry[fld], 2)
-        if not rebuilt and isinstance(data_json.get("celulas"), dict):
-            for cid, c in data_json["celulas"].items():
-                ug_cod = str(c.get("uasg") or "").strip()
-                sigla = UG_TO_SIGLA.get(ug_cod)
-                if not sigla:
-                    continue
-                if ug_cod not in rebuilt:
-                    rebuilt[ug_cod] = {"prov": 0.0, "conc": 0.0, "cred": 0.0, "emp": 0.0, "liq": 0.0, "pag": 0.0}
+    fallback_source = data_json.get("res_totais") or (history[-1] if history else {})
+    rebuilt = {}
+    if isinstance(fallback_source, dict):
+        for ug_cod, sigla in UG_TO_SIGLA.items():
+            src = fallback_source.get(ug_cod)
+            if isinstance(src, dict):
+                entry = {
+                    fld: round(float(src.get(fld, 0.0) or 0.0), 2)
+                    for fld in ("prov", "conc", "cred", "emp", "liq", "pag")
+                }
+                rebuilt[ug_cod] = entry
                 if sigla not in rebuilt:
-                    rebuilt[sigla] = {"prov": 0.0, "conc": 0.0, "cred": 0.0, "emp": 0.0, "liq": 0.0, "pag": 0.0}
-                prov_c = float(c.get("r", 0.0) or 0.0)
-                emp_c = float(c.get("e", 0.0) or 0.0)
-                liq_c = float(c.get("l", 0.0) or 0.0)
-                pag_c = float(c.get("p", 0.0) or 0.0)
-                cred_c = float(c.get("d", 0.0) or 0.0)
+                    rebuilt[sigla] = {fld: 0.0 for fld in ("prov", "conc", "cred", "emp", "liq", "pag")}
+                for fld in ("prov", "conc", "cred", "emp", "liq", "pag"):
+                    rebuilt[sigla][fld] = (_cents(rebuilt[sigla][fld]) + _cents(entry[fld])) / 100.0
+    if not rebuilt and isinstance(data_json.get("celulas"), dict):
+        for cid, c in data_json["celulas"].items():
+            ug_cod = str(c.get("uasg") or "").strip()
+            sigla = UG_TO_SIGLA.get(ug_cod)
+            if not sigla:
+                continue
+            if ug_cod not in rebuilt:
+                rebuilt[ug_cod] = {fld: 0.0 for fld in ("prov", "conc", "cred", "emp", "liq", "pag")}
+            if sigla not in rebuilt:
+                rebuilt[sigla] = {fld: 0.0 for fld in ("prov", "conc", "cred", "emp", "liq", "pag")}
+            for dst_fld, src_fld in (("prov", "r"), ("emp", "e"), ("liq", "l"), ("pag", "p"), ("cred", "d")):
+                inc = _cents(c.get(src_fld, 0.0))
                 for target in (rebuilt[ug_cod], rebuilt[sigla]):
-                    target["prov"] = round(target["prov"] + prov_c, 2)
-                    target["emp"] = round(target["emp"] + emp_c, 2)
-                    target["liq"] = round(target["liq"] + liq_c, 2)
-                    target["pag"] = round(target["pag"] + pag_c, 2)
-                    target["cred"] = round(target["cred"] + cred_c, 2)
-        if rebuilt:
-            siafi_totais = rebuilt
-            print("⚠ [FALLBACK] siafi_totais reconstruído a partir de res_totais/history/celulas.")
+                    target[dst_fld] = (_cents(target[dst_fld]) + inc) / 100.0
+    if rebuilt:
+        print("⚠ [FALLBACK] siafi_totais reconstruído a partir de res_totais/history/celulas.")
+        return rebuilt
+    return siafi_totais
 
-    UG_NAMES = {
-        "160504": "CMAT - Centro de Material Bélico / COLOG",
-        "160073": "SGS / DGO - Diretoria de Gestão Orçamentária",
-        "160505": "DSup - Diretoria de Suprimento / COLOG",
-        "167505": "D Sau - Diretoria de Saúde (FUSEx)",
-        "167504": "D Sau - Diretoria de Saúde (Apoio Hospitalar)",
-        "167503": "D Sau - Diretoria de Saúde (Descentralização)",
-        "160298": "Comando Militar do Leste (CML)",
-        "160539": "DMAvEx - Diretoria de Material de Aviação",
-        "160502": "DEC - Departamento de Engenharia e Construção",
-        "160035": "CCOMGEX - Cmdo Comunicações e Guerra Eletrônica",
-        "167086": "D Sau - Fundo de Saúde do Exército",
-        "160238": "Ba Ap Log - Base de Apoio Logístico",
-        "167238": "Ba Ap Log (Fundo de Saúde)",
-        "160329": "BCMS - Batalhão Central de Manutenção e Suprimento",
-        "167329": "BCMS (Fundo de Saúde)",
-        "160304": "BMSA - Batalhão de Manutenção e Suprimento de Armamento",
-        "167304": "BMSA (Fundo de Saúde)",
-        "160307": "1º D Sup - 1º Depósito de Suprimento",
-        "167307": "1º D Sup (Fundo de Saúde)",
-        "160321": "ECT - Estabelecimento Central de Transportes",
-        "167321": "ECT (Fundo de Saúde)",
-        "160246": "D C Mun - Depósito Central de Munições",
-        "167246": "D C Mun (Fundo de Saúde)"
+
+def _build_bundle(
+    data_json,
+    resumos,
+    history,
+    siafi_totais,
+    om_definitions,
+    *,
+    scope: str,
+    include_consolidado: bool,
+    logo_prefix: str = "",
+):
+    allowed_om_ids = {om["id"] for om in om_definitions}
+    allowed_ugs = {om["ug_ord"] for om in om_definitions} | {om["ug_sau"] for om in om_definitions}
+    allowed_siglas = {om["sigla"] for om in om_definitions}
+
+    teladata_all = data_json.get("teladata", {})
+    daydata_all = data_json.get("daydata", {})
+    ncdata_all = data_json.get("ncdata", {})
+    emp = data_json.get("empenhodata", {})
+    nes_raw_all = emp.get("nes", []) or []
+    nc_to_nes_all = emp.get("nc_to_nes", {}) or {}
+
+    # Filtragem rigorosa por escopo (todas as 6 OMDS vs BCMS 160329/167329)
+    ncdata = {k: v for k, v in ncdata_all.items() if k.split("_")[0] in allowed_om_ids}
+    teladata = {
+        k: v
+        for k, v in teladata_all.items()
+        if k.split("_")[0] in allowed_om_ids
+        and (not v.get("uasg") or str(v.get("uasg")).strip() in allowed_ugs)
     }
+    daydata = {k: v for k, v in daydata_all.items() if k.split("_")[0] in allowed_om_ids}
+    nes_raw = [
+        n
+        for n in nes_raw_all
+        if str(n.get("ug") or "").strip() in allowed_ugs
+        or (not n.get("ug") and n.get("om_sigla") in allowed_siglas)
+    ]
 
     # 1. Mapa Completo de Notas de Crédito
     mapa_ncs = {}
 
     for k, v in ncdata.items():
         nc_code = v.get("nc")
-        if not nc_code or eh_nc_oculta(nc_code): continue
+        if not nc_code or eh_nc_oculta(nc_code):
+            continue
         short_nc = nc_code[-10:] if len(nc_code) >= 10 else nc_code
         om_key = k.split("_")[0]
         concedente_ug = nc_code[:6] if len(nc_code) >= 6 else ""
@@ -149,14 +256,14 @@ def build(root_dir=None):
                 "prazo": "",
                 "obj": v.get("obj", ""),
                 "movimentacoes": [],
-                "nes": []
+                "nes": [],
             }
         entry = mapa_ncs[nc_code]
         val = float(v.get("val", 0.0))
         if val >= 0:
-            entry["val_alocado"] += val
+            entry["val_alocado"] = round(entry["val_alocado"] + val, 2)
         else:
-            entry["val_reduzido"] += abs(val)
+            entry["val_reduzido"] = round(entry["val_reduzido"] + abs(val), 2)
 
         entry["movimentacoes"].append({
             "dia": v.get("dia", ""),
@@ -164,7 +271,7 @@ def build(root_dir=None):
             "nd": v.get("nd", ""),
             "ndn": v.get("ndn", ""),
             "val": val,
-            "obj": v.get("obj", "")
+            "obj": v.get("obj", ""),
         })
 
     # Cruzar com teladata
@@ -184,14 +291,21 @@ def build(root_dir=None):
             if v.get("pi"):
                 mapa_ncs[nc_code]["pi"] = v.get("pi")
 
-    # Prazo: lido do texto da NC (SIAFI); resumos_nc.json só quando o texto não traz prazo.
-    # Nunca estimar pelo tempo em tela (antes: 15/11, 30/11 ou 15/12 conforme "dias").
     for nc_code, entry in mapa_ncs.items():
         entry["prazo"], entry["prazo_info"] = resolver_prazo(
-            entry["obj"], entry["dia"], resumos.get(nc_code, {}).get("prazo"))
+            entry["obj"], entry["dia"], resumos.get(nc_code, {}).get("prazo")
+        )
 
-    # Cruzar com nc_to_nes
-    for nc_key, nes_list in nc_to_nes.items():
+    # Cruzar com nc_to_nes (filtrando NEs estritamente pelas UGs do escopo)
+    for nc_key, nes_list in nc_to_nes_all.items():
+        scoped_nes = [
+            n
+            for n in nes_list
+            if str(n.get("ug") or "").strip() in allowed_ugs
+            or (not n.get("ug") and n.get("om_sigla") in allowed_siglas)
+        ]
+        if not scoped_nes:
+            continue
         matched = None
         if nc_key in mapa_ncs:
             matched = mapa_ncs[nc_key]
@@ -209,9 +323,9 @@ def build(root_dir=None):
                     "doc": n.get("doc", ""),
                     "val": float(n.get("val", 0.0)),
                     "proc": n.get("proc", ""),
-                    "prova": n.get("prova", "Confirmado")
+                    "prova": n.get("prova", "Confirmado"),
                 }
-                for n in nes_list
+                for n in scoped_nes
             ]
 
     # Adicionar ponteiros por código curto
@@ -229,9 +343,10 @@ def build(root_dir=None):
             continue
         dias = int(v.get("dias", 0))
         val_disp = float(v.get("v", 0.0))
-        
-        prazo, prazo_info = resolver_prazo(v.get("obj", ""), v.get("dia", ""),
-                                           resumos.get(nc_num, {}).get("prazo"))
+
+        prazo, prazo_info = resolver_prazo(
+            v.get("obj", ""), v.get("dia", ""), resumos.get(nc_num, {}).get("prazo")
+        )
 
         info_mapa = mapa_ncs.get(nc_num, {})
         val_alocado = info_mapa.get("val_alocado", val_disp * 1.5)
@@ -239,7 +354,7 @@ def build(root_dir=None):
         val_emp = sum(n["val"] for n in nes_nc) if nes_nc else max(0.0, val_alocado - val_disp)
         if val_alocado <= 0:
             val_alocado = val_disp + val_emp
-            
+
         taxa_exec = (val_emp / val_alocado * 100) if val_alocado > 0 else 0.0
 
         creditos_em_tela.append({
@@ -262,12 +377,12 @@ def build(root_dir=None):
             "obj": v.get("obj", ""),
             "prazo": prazo,
             "prazo_info": prazo_info,
-            "concedente": info_mapa.get("concedente_nome", "Órgão Concedente")
+            "concedente": info_mapa.get("concedente_nome", "Órgão Concedente"),
         })
 
     creditos_em_tela.sort(key=lambda x: x["v"], reverse=True)
 
-    # 3. Processar Resumo Diário de Movimentações (com filtro defensivo contra NCs ocultas)
+    # 3. Processar Resumo Diário de Movimentações
     resumo_diario = {}
     for k, v in daydata.items():
         om_key = k.split("_")[0]
@@ -276,8 +391,8 @@ def build(root_dir=None):
         if ncs_orig and not ncs_visiveis:
             continue
         if len(ncs_visiveis) != len(ncs_orig):
-            rec_cents = sum(int(round(float(r[3]) * 100)) for r in ncs_visiveis if float(r[3]) > 0)
-            red_cents = sum(int(round(float(r[3]) * 100)) for r in ncs_visiveis if float(r[3]) < 0)
+            rec_cents = sum(_cents(r[3]) for r in ncs_visiveis if float(r[3]) > 0)
+            red_cents = sum(_cents(r[3]) for r in ncs_visiveis if float(r[3]) < 0)
             day_item = {
                 **v,
                 "n": len(ncs_visiveis),
@@ -288,82 +403,11 @@ def build(root_dir=None):
             }
         else:
             day_item = v
-        if om_key not in resumo_diario:
-            resumo_diario[om_key] = []
-        resumo_diario[om_key].append(day_item)
+        resumo_diario.setdefault(om_key, []).append(day_item)
 
-    # 4. Unidades com Nomenclaturas Oficiais e Totais Dinâmicos
-    om_definitions = [
-        {
-            "id": "BCMS",
-            "sigla": "BCMS",
-            "nome": "Batalhão Central de Manutenção e Suprimento",
-            "descricao": "Manutenção de viaturas, blindados e suprimento classe IX",
-            "logo": "assets/logos/BCMS.png",
-            "accent": "#ef4444",
-            "ug_ord": "160329",
-            "ug_sau": "167329",
-            "ugs": ["160329 (Ordinário)", "167329 (Saúde)"]
-        },
-        {
-            "id": "BAAPLOG",
-            "sigla": "Ba Ap Log",
-            "nome": "Base de Apoio Logístico",
-            "descricao": "Comando logístico regional e administração geral das operações",
-            "logo": "assets/logos/BAAPLOG.png",
-            "accent": "#3b82f6",
-            "ug_ord": "160238",
-            "ug_sau": "167238",
-            "ugs": ["160238 (Ordinário)", "167238 (Saúde)"]
-        },
-        {
-            "id": "DCMUN",
-            "sigla": "D C Mun",
-            "nome": "Depósito Central de Munições",
-            "descricao": "Gestão, armazenagem e segurança estratégica de munições",
-            "logo": "assets/logos/DCMUN.png",
-            "accent": "#0ea5e9",
-            "ug_ord": "160246",
-            "ug_sau": "167246",
-            "ugs": ["160246 (Ordinário)", "167246 (Saúde)"]
-        },
-        {
-            "id": "BMSA",
-            "sigla": "BMSA",
-            "nome": "Batalhão de Manutenção e Suprimento de Armamento",
-            "descricao": "Manutenção pesada de armamento leve e pesado do Exército",
-            "logo": "assets/logos/BMSA.png",
-            "accent": "#8b5cf6",
-            "ug_ord": "160304",
-            "ug_sau": "167304",
-            "ugs": ["160304 (Ordinário)", "167304 (Saúde)"]
-        },
-        {
-            "id": "DSUP1",
-            "sigla": "1º D Sup",
-            "nome": "1º Depósito de Suprimento",
-            "descricao": "Distribuição e gestão de suprimentos logísticos regionais",
-            "logo": "assets/logos/1DSUP.png",
-            "accent": "#10b981",
-            "ug_ord": "160307",
-            "ug_sau": "167307",
-            "ugs": ["160307 (Ordinário)", "167307 (Saúde)"]
-        },
-        {
-            "id": "ECT",
-            "sigla": "ECT",
-            "nome": "Estabelecimento Central de Transportes",
-            "descricao": "Gestão estratégica de frotas operacionais e transporte rodoviário",
-            "logo": "assets/logos/Ect.png",
-            "accent": "#f59e0b",
-            "ug_ord": "160321",
-            "ug_sau": "167321",
-            "ugs": ["160321 (Ordinário)", "167321 (Saúde)"]
-        }
-    ]
-
+    # 4. Unidades com Nomenclaturas Oficiais e Totais Dinâmicos (em centavos)
     unidades = []
-    tot_prov, tot_emp, tot_liq, tot_pag, tot_cred, tot_conc = 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+    tot_prov_c = tot_emp_c = tot_liq_c = tot_pag_c = tot_cred_c = tot_conc_c = 0
 
     for om_def in om_definitions:
         sigla = om_def["sigla"]
@@ -371,100 +415,110 @@ def build(root_dir=None):
         t_ord = siafi_totais.get(om_def["ug_ord"], {})
         t_sau = siafi_totais.get(om_def["ug_sau"], {})
 
-        prov = float(t_om.get("prov", 0.0))
-        emp_val = float(t_om.get("emp", 0.0))
-        liq = float(t_om.get("liq", 0.0))
-        pag = float(t_om.get("pag", 0.0))
-        cred = float(t_om.get("cred", 0.0))
-        conc = float(t_om.get("conc", 0.0))
+        prov = round(float(t_om.get("prov", 0.0)), 2)
+        emp_val = round(float(t_om.get("emp", 0.0)), 2)
+        liq = round(float(t_om.get("liq", 0.0)), 2)
+        pag = round(float(t_om.get("pag", 0.0)), 2)
+        cred = round(float(t_om.get("cred", 0.0)), 2)
+        conc = round(float(t_om.get("conc", 0.0)), 2)
 
-        tot_prov += prov
-        tot_emp += emp_val
-        tot_liq += liq
-        tot_pag += pag
-        tot_cred += cred
-        tot_conc += conc
+        tot_prov_c += _cents(prov)
+        tot_emp_c += _cents(emp_val)
+        tot_liq_c += _cents(liq)
+        tot_pag_c += _cents(pag)
+        tot_cred_c += _cents(cred)
+        tot_conc_c += _cents(conc)
 
         taxa_emp = (emp_val / prov * 100) if prov > 0 else 0.0
         taxa_liq = (liq / emp_val * 100) if emp_val > 0 else 0.0
         taxa_pag = (pag / liq * 100) if liq > 0 else 0.0
 
-        ord_prov = float(t_ord.get("prov", 0.0))
-        ord_emp = float(t_ord.get("emp", 0.0))
-        ord_liq = float(t_ord.get("liq", 0.0))
-        ord_pag = float(t_ord.get("pag", 0.0))
-        ord_cred = float(t_ord.get("cred", 0.0))
+        ord_prov = round(float(t_ord.get("prov", 0.0)), 2)
+        ord_emp = round(float(t_ord.get("emp", 0.0)), 2)
+        ord_liq = round(float(t_ord.get("liq", 0.0)), 2)
+        ord_pag = round(float(t_ord.get("pag", 0.0)), 2)
+        ord_cred = round(float(t_ord.get("cred", 0.0)), 2)
 
-        sau_prov = float(t_sau.get("prov", 0.0))
-        sau_emp = float(t_sau.get("emp", 0.0))
-        sau_liq = float(t_sau.get("liq", 0.0))
-        sau_pag = float(t_sau.get("pag", 0.0))
-        sau_cred = float(t_sau.get("cred", 0.0))
+        sau_prov = round(float(t_sau.get("prov", 0.0)), 2)
+        sau_emp = round(float(t_sau.get("emp", 0.0)), 2)
+        sau_liq = round(float(t_sau.get("liq", 0.0)), 2)
+        sau_pag = round(float(t_sau.get("pag", 0.0)), 2)
+        sau_cred = round(float(t_sau.get("cred", 0.0)), 2)
 
-        unidades.append({
+        unit_entry = {
             "id": om_def["id"],
             "sigla": sigla,
             "nome": om_def["nome"],
             "descricao": om_def["descricao"],
-            "logo": om_def["logo"],
-            "accent": om_def["accent"],
+            "logo": f"{logo_prefix}{om_def['logo']}",
             "ugs": om_def["ugs"],
-            "prov": round(prov, 2),
-            "emp": round(emp_val, 2),
-            "liq": round(liq, 2),
-            "pag": round(pag, 2),
-            "cred": round(cred, 2),
-            "conc": round(conc, 2),
+            "prov": prov,
+            "emp": emp_val,
+            "liq": liq,
+            "pag": pag,
+            "cred": cred,
+            "conc": conc,
             "taxaEmpenho": round(taxa_emp, 2),
             "taxaLiquidacao": round(taxa_liq, 2),
             "taxaPagamento": round(taxa_pag, 2),
             "sub": {
                 "ordinario": {
                     "ug": om_def["ug_ord"],
-                    "prov": round(ord_prov, 2),
-                    "emp": round(ord_emp, 2),
-                    "liq": round(ord_liq, 2),
-                    "pag": round(ord_pag, 2),
-                    "cred": round(ord_cred, 2),
-                    "taxaEmp": round((ord_emp / ord_prov * 100) if ord_prov > 0 else 0, 2)
+                    "prov": ord_prov,
+                    "emp": ord_emp,
+                    "liq": ord_liq,
+                    "pag": ord_pag,
+                    "cred": ord_cred,
+                    "taxaEmp": round((ord_emp / ord_prov * 100) if ord_prov > 0 else 0, 2),
                 },
                 "saude": {
                     "ug": om_def["ug_sau"],
-                    "prov": round(sau_prov, 2),
-                    "emp": round(sau_emp, 2),
-                    "liq": round(sau_liq, 2),
-                    "pag": round(sau_pag, 2),
-                    "cred": round(sau_cred, 2),
-                    "taxaEmp": round((sau_emp / sau_prov * 100) if sau_prov > 0 else 0, 2)
-                }
-            }
-        })
+                    "prov": sau_prov,
+                    "emp": sau_emp,
+                    "liq": sau_liq,
+                    "pag": sau_pag,
+                    "cred": sau_cred,
+                    "taxaEmp": round((sau_emp / sau_prov * 100) if sau_prov > 0 else 0, 2),
+                },
+            },
+        }
+        if include_consolidado:
+            unit_entry["accent"] = om_def["accent"]
+        unidades.append(unit_entry)
+
+    tot_prov = tot_prov_c / 100.0
+    tot_emp = tot_emp_c / 100.0
+    tot_liq = tot_liq_c / 100.0
+    tot_pag = tot_pag_c / 100.0
+    tot_cred = tot_cred_c / 100.0
+    tot_conc = tot_conc_c / 100.0
 
     taxa_emp_total = (tot_emp / tot_prov * 100) if tot_prov > 0 else 0.0
     taxa_liq_total = (tot_liq / tot_emp * 100) if tot_emp > 0 else 0.0
     taxa_pag_total = (tot_pag / tot_liq * 100) if tot_liq > 0 else 0.0
 
-    unidade_total = {
-        "id": "total",
-        "sigla": "CONSOLIDADO",
-        "nome": "Todas as Unidades (Visão Global)",
-        "descricao": "Base de Apoio Logístico e todas as 5 OMDS Subordinadas",
-        "logo": None,
-        "accent": "#38bdf8",
-        "ugs": ["Consolidado Geral (12 UGs)"],
-        "prov": round(tot_prov, 2),
-        "emp": round(tot_emp, 2),
-        "liq": round(tot_liq, 2),
-        "pag": round(tot_pag, 2),
-        "cred": round(tot_cred, 2),
-        "conc": round(tot_conc, 2),
-        "taxaEmpenho": round(taxa_emp_total, 2),
-        "taxaLiquidacao": round(taxa_liq_total, 2),
-        "taxaPagamento": round(taxa_pag_total, 2)
-    }
-    unidades.insert(0, unidade_total)
+    if include_consolidado:
+        unidade_total = {
+            "id": "total",
+            "sigla": "CONSOLIDADO",
+            "nome": "Base de Apoio Logístico (Consolidado 6 OMDS)",
+            "descricao": "Visão consolidada da Base de Apoio Logístico e das 5 OMDS Subordinadas",
+            "logo": None,
+            "accent": "#0f3d3e",
+            "ugs": ["Consolidado Geral (12 UGs)"],
+            "prov": tot_prov,
+            "emp": tot_emp,
+            "liq": tot_liq,
+            "pag": tot_pag,
+            "cred": tot_cred,
+            "conc": tot_conc,
+            "taxaEmpenho": round(taxa_emp_total, 2),
+            "taxaLiquidacao": round(taxa_liq_total, 2),
+            "taxaPagamento": round(taxa_pag_total, 2),
+        }
+        unidades.insert(0, unidade_total)
 
-    # 5. Timeline dinâmica
+    # 5. Timeline dinâmica (estritamente filtrada para as UGs do escopo)
     timeline = []
     if history:
         step = max(1, len(history) // 10)
@@ -474,22 +528,33 @@ def build(root_dir=None):
 
         for h in selected_history:
             d_str = h.get("data", "")
-            t = h.get("total", {})
             try:
                 parts = d_str.split("-")
                 label = f"{parts[2]}/{parts[1]}"
             except Exception:
                 label = d_str
-            timeline.append({
-                "data": label,
-                "prov": round(float(t.get("prov", 0.0)), 2),
-                "emp": round(float(t.get("emp", 0.0)), 2),
-                "liq": round(float(t.get("liq", 0.0)), 2),
-                "pag": round(float(t.get("pag", 0.0)), 2),
-                "cred": round(float(t.get("cred", 0.0)), 2)
-            })
 
-    # 6. Top Fornecedores e Processos
+            if include_consolidado and isinstance(h.get("total"), dict):
+                t = h["total"]
+                point = {
+                    "data": label,
+                    "prov": round(float(t.get("prov", 0.0)), 2),
+                    "emp": round(float(t.get("emp", 0.0)), 2),
+                    "liq": round(float(t.get("liq", 0.0)), 2),
+                    "pag": round(float(t.get("pag", 0.0)), 2),
+                    "cred": round(float(t.get("cred", 0.0)), 2),
+                }
+            else:
+                acc = {fld: 0 for fld in ("prov", "emp", "liq", "pag", "cred")}
+                for ug_cod in allowed_ugs:
+                    u_snap = h.get(ug_cod)
+                    if isinstance(u_snap, dict):
+                        for fld in acc:
+                            acc[fld] += _cents(u_snap.get(fld, 0.0))
+                point = {"data": label, **{fld: acc[fld] / 100.0 for fld in acc}}
+            timeline.append(point)
+
+    # 6. Top Fornecedores e Processos (estritamente do escopo)
     fav_map = defaultdict(lambda: {"val": 0.0, "qtd": 0, "cnpjs": set(), "oms": set()})
     proc_map = defaultdict(lambda: {"val": 0.0, "qtd": 0, "descs": [], "oms": set()})
 
@@ -502,22 +567,25 @@ def build(root_dir=None):
         proc = (n.get("proc") or "").strip()
         desc = (n.get("desc") or "").strip()
         ne_code = n.get("ne", "")
-        ug = n.get("ug", "")
+        ug = str(n.get("ug") or "").strip()
         dia = n.get("dia", "")
         nc = n.get("nc", "")
 
         if fav:
             fav_map[fav]["val"] += val
             fav_map[fav]["qtd"] += 1
-            if doc: fav_map[fav]["cnpjs"].add(doc)
-            if om: fav_map[fav]["oms"].add(om)
+            if doc:
+                fav_map[fav]["cnpjs"].add(doc)
+            if om:
+                fav_map[fav]["oms"].add(om)
 
         if proc:
             proc_map[proc]["val"] += val
             proc_map[proc]["qtd"] += 1
             if desc and len(proc_map[proc]["descs"]) < 2:
                 proc_map[proc]["descs"].append(desc[:100])
-            if om: proc_map[proc]["oms"].add(om)
+            if om:
+                proc_map[proc]["oms"].add(om)
 
         todas_nes.append({
             "ne": ne_code,
@@ -531,7 +599,7 @@ def build(root_dir=None):
             "ncOrigem": nc,
             "status": "Liquidado" if (float(n.get("pago", 0)) > 0 or float(n.get("a_liquidar", 0)) == 0) else "Emitido",
             "aLiquidar": round(float(n.get("a_liquidar", 0.0)), 2),
-            "pago": round(float(n.get("pago", 0.0)), 2)
+            "pago": round(float(n.get("pago", 0.0)), 2),
         })
 
     todas_nes.sort(key=lambda x: (x["data"].split("/")[::-1] if "/" in x["data"] else [x["data"]]), reverse=True)
@@ -543,13 +611,13 @@ def build(root_dir=None):
             cnpj_fmt = f"{cnpj_str[:2]}.{cnpj_str[2:5]}.{cnpj_str[5:8]}/{cnpj_str[8:12]}-{cnpj_str[12:]}"
         else:
             cnpj_fmt = cnpj_str
-            
+
         top_fornecedores.append({
             "nome": name,
             "cnpj": cnpj_fmt,
             "qtdNEs": info["qtd"],
             "omds": ", ".join(sorted(info["oms"])),
-            "val": round(info["val"], 2)
+            "val": round(info["val"], 2),
         })
 
     top_processos = []
@@ -559,7 +627,7 @@ def build(root_dir=None):
             "proc": proc_name,
             "objeto": objeto,
             "omds": ", ".join(sorted(info["oms"])),
-            "val": round(info["val"], 2)
+            "val": round(info["val"], 2),
         })
 
     # Data de posição, última movimentação real (NC) e encerramento
@@ -568,8 +636,6 @@ def build(root_dir=None):
     tz_br = datetime.timezone(datetime.timedelta(hours=-3))
     hoje = datetime.datetime.now(tz_br).date()
 
-    # Posição = dia em que a planilha foi colhida (Last-Modified do arquivo no Drive),
-    # não o dia em que o GitHub Actions rodou. Sem essa data, cai na data do build e avisa.
     data_coleta = meta_meta.get("data_coleta", "")
     if data_coleta:
         posicao_data = data_coleta
@@ -589,7 +655,9 @@ def build(root_dir=None):
                     datas_nc.append(datetime.datetime.strptime(d_str, "%d/%m/%Y").date())
                 except ValueError:
                     pass
-    for c_val in data_json.get("celulas", {}).values():
+    for cid, c_val in data_json.get("celulas", {}).items():
+        if cid.split("_")[0] not in allowed_om_ids:
+            continue
         for nc_row in c_val.get("ncs", []):
             if len(nc_row) > 5:
                 d_str = str(nc_row[5] or "").strip()
@@ -600,18 +668,19 @@ def build(root_dir=None):
                         pass
     ultima_data_nc = max(datas_nc).strftime("%d/%m/%Y") if datas_nc else ""
 
-    MESES_PT = {
-        1: "Janeiro", 2: "Fevereiro", 3: "Março", 4: "Abril",
-        5: "Maio", 6: "Junho", 7: "Julho", 8: "Agosto",
-        9: "Setembro", 10: "Outubro", 11: "Novembro", 12: "Dezembro"
-    }
     mes_atual_nome = MESES_PT.get(hoje.month, "Novembro")
-
     fim_exercicio = datetime.date(hoje.year, 12, 31)
     dias_restantes = max(0, (fim_exercicio - hoje).days)
 
+    orgao_superior = (
+        "Comando Logístico (COLOG) / Base de Apoio Logístico"
+        if include_consolidado
+        else "Batalhão Central de Manutenção e Suprimento (BCMS) · UG 160329 / 167329"
+    )
+
     data_dict = {
         "meta": {
+            "escopo": scope,
             "exercicio": str(hoje.year),
             "posicaoData": posicao_data,
             "dataColetaHora": meta_meta.get("data_coleta_hora", ""),
@@ -620,12 +689,12 @@ def build(root_dir=None):
             "ultimaMovimentacao": ultima_data_nc,
             "mesAtualNome": mes_atual_nome,
             "fonte": "SIAFI / Tesouro Gerencial / SICOF",
-            "orgaoSuperior": "Comando Logístico (COLOG) / Base de Apoio Logístico",
+            "orgaoSuperior": orgao_superior,
             "statusGeral": f"Execução Avançada ({round(taxa_emp_total, 2)}% Empenhado)",
             "diasAteEncerramento": dias_restantes,
             "totalNEs": len(todas_nes),
             "totalNEsAuditadas": len([n for n in todas_nes if n["valor"] > 0]),
-            "valorTotalEmpenhado": round(tot_emp, 2)
+            "valorTotalEmpenhado": round(tot_emp, 2),
         },
         "unidades": unidades,
         "creditosEmTela": creditos_em_tela,
@@ -634,80 +703,131 @@ def build(root_dir=None):
         "timeline": timeline,
         "topFornecedores": top_fornecedores,
         "topProcessos": top_processos,
-        "todasNEs": todas_nes
+        "todasNEs": todas_nes,
     }
+    return data_dict
 
-    js_output = "const DASHBOARD_DATA = " + json.dumps(data_dict, ensure_ascii=False, indent=2) + ";\n\n"
-    js_output += """// Utilitários de formatação BRL oficial
-function formatBRL(val) {
-  if (val === null || val === undefined || isNaN(val)) return "R$ 0,00";
-  return new Intl.NumberFormat("pt-BR", {
-    style: "currency",
-    currency: "BRL",
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2
-  }).format(val);
-}
 
-function formatPercent(val) {
-  if (val === null || val === undefined || isNaN(val)) return "0,00%";
-  return val.toFixed(2).replace(".", ",") + "%";
-}
-"""
+def _write_output(out_dir: Path, data_dict: dict, cache_ver: str):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    js_path = out_dir / "dashboard-data.js"
+    js_output = "const DASHBOARD_DATA = " + json.dumps(data_dict, ensure_ascii=False, indent=2) + ";\n\n" + FORMAT_HELPERS_JS
+    js_path.write_text(js_output, encoding="utf-8")
+    print(f"✓ Sucesso! Gerado {js_path} ({js_path.stat().st_size} bytes)")
 
-    targets = [ROOT / "site" / "dashboard-data.js"]
+    html_path = out_dir / "index.html"
+    if not html_path.exists():
+        return
 
-    for t in targets:
-        t.parent.mkdir(parents=True, exist_ok=True)
-        t.write_text(js_output, encoding="utf-8")
-        print(f"✓ Sucesso! Gerado {t} ({t.stat().st_size} bytes)")
+    meta = data_dict["meta"]
+    ultima_data_nc = meta.get("ultimaMovimentacao", "")
+    posicao_data = meta.get("posicaoData", "")
+    dias_restantes = meta.get("diasAteEncerramento", 0)
+    mes_atual_nome = meta.get("mesAtualNome", "")
+    exercicio = meta.get("exercicio", "")
+    total_nes = meta.get("totalNEs", 0)
 
-    # Atualiza textos estáticos de fallback nos arquivos index.html
     ult_nc_txt = f" (Últ. NC: {ultima_data_nc})" if ultima_data_nc else ""
     pos_header_txt = f"● Posição {posicao_data}{ult_nc_txt} • {dias_restantes} dias para o encerramento do exercício"
-    nes_fmt_txt = f"{len(todas_nes):,}".replace(",", ".") + " NEs"
-    chart_title_txt = f"Curva de Aceleração Orçamentária (Julho a {mes_atual_nome}/{hoje.year})"
+    nes_fmt_txt = f"{total_nes:,}".replace(",", ".") + " NEs"
+    chart_title_txt = f"Curva de Aceleração Orçamentária (Julho a {mes_atual_nome}/{exercicio})"
     riscos_sub_txt = f"Análise preventiva de créditos parados, prazos críticos e risco de estorno no encerramento ({dias_restantes} dias)"
 
-    cache_ver = datetime.datetime.now(tz_br).strftime("%Y%m%d%H%M")
-    for html_path in (ROOT / "site" / "index.html",):
-        if html_path.exists():
-            ht = html_path.read_text(encoding="utf-8")
-            ht = re.sub(
-                r'(<div\s+id="header-posicao-meta"[^>]*>)[\s\S]*?(</div>)',
-                rf'\g<1>\n          {pos_header_txt}\n        \2',
-                ht,
-                count=1
-            )
-            ht = re.sub(
-                r'(<h3\s+id="chart-accel-title"[^>]*>).*?(</h3>)',
-                rf'\g<1>{chart_title_txt}\2',
-                ht,
-                count=1
-            )
-            ht = re.sub(
-                r'(<span\s+id="ne-count-badge"[^>]*>).*?(</span>)',
-                rf'\g<1>{nes_fmt_txt}\2',
-                ht,
-                count=1
-            )
-            ht = re.sub(
-                r'(<p\s+id="riscos-subtitle"[^>]*>).*?(</p>)',
-                rf'\g<1>{riscos_sub_txt}\2',
-                ht,
-                count=1
-            )
-            ht = re.sub(
-                r'(<script\s+src="dashboard-data\.js)(?:\?v=[^"]*)?(")',
-                rf'\g<1>?v={cache_ver}\2',
-                ht,
-                count=1
-            )
-            html_path.write_text(ht, encoding="utf-8")
-            print(f"✓ Metadados HTML atualizados em {html_path}")
+    ht = html_path.read_text(encoding="utf-8")
+    ht = re.sub(
+        r'(<div\s+id="header-posicao-meta"[^>]*>)[\s\S]*?(</div>)',
+        rf'\g<1>\n          {pos_header_txt}\n        \2',
+        ht,
+        count=1,
+    )
+    ht = re.sub(
+        r'(<h3\s+id="chart-accel-title"[^>]*>).*?(</h3>)',
+        rf'\g<1>{chart_title_txt}\2',
+        ht,
+        count=1,
+    )
+    ht = re.sub(
+        r'(<span\s+id="ne-count-badge"[^>]*>).*?(</span>)',
+        rf'\g<1>{nes_fmt_txt}\2',
+        ht,
+        count=1,
+    )
+    ht = re.sub(
+        r'(<p\s+id="riscos-subtitle"[^>]*>).*?(</p>)',
+        rf'\g<1>{riscos_sub_txt}\2',
+        ht,
+        count=1,
+    )
+    ht = re.sub(
+        r'(<script\s+src="dashboard-data\.js)(?:\?v=[^"]*)?(")',
+        rf'\g<1>?v={cache_ver}\2',
+        ht,
+        count=1,
+    )
+    html_path.write_text(ht, encoding="utf-8")
+    print(f"✓ Metadados HTML atualizados em {html_path}")
 
-    print(f"Total NEs: {len(todas_nes)} | Total Créditos em Tela: {len(creditos_em_tela)} | Total NCs Indexadas: {len(mapa_ncs)}")
+
+def build(root_dir=None):
+    if root_dir is None:
+        p = Path(__file__).resolve().parent
+        if (p / "data").exists():
+            root_dir = p
+        elif (p / "Dashboard-Credito-BCMS" / "data").exists():
+            root_dir = p / "Dashboard-Credito-BCMS"
+        else:
+            root_dir = Path("Dashboard-Credito-BCMS").resolve() if Path("Dashboard-Credito-BCMS").exists() else p
+
+    ROOT = Path(root_dir)
+    data_json_path = ROOT / "data" / "data.json"
+    resumos_path = ROOT / "data" / "resumos_nc.json"
+    history_path = ROOT / "data" / "history.json"
+
+    assert data_json_path.exists(), f"Erro: {data_json_path} não encontrado!"
+    assert history_path.exists(), f"Erro: {history_path} não encontrado!"
+
+    data_json = json.loads(data_json_path.read_text(encoding="utf-8"))
+    resumos = json.loads(resumos_path.read_text(encoding="utf-8")) if resumos_path.exists() else {}
+    history = json.loads(history_path.read_text(encoding="utf-8"))
+    siafi_totais = _resolve_siafi_totais(data_json, history)
+
+    tz_br = datetime.timezone(datetime.timedelta(hours=-3))
+    cache_ver = datetime.datetime.now(tz_br).strftime("%Y%m%d%H%M")
+
+    # Saída 1: Base de Apoio Logístico (Consolidado das 6 OMDS) -> site/
+    baaplog_data = _build_bundle(
+        data_json,
+        resumos,
+        history,
+        siafi_totais,
+        OM_DEFINITIONS,
+        scope="baaplog",
+        include_consolidado=True,
+        logo_prefix="",
+    )
+    _write_output(ROOT / "site", baaplog_data, cache_ver)
+
+    # Saída 2: BCMS Exclusivo (UG 160329 + 167329) -> site/bcms/
+    bcms_data = _build_bundle(
+        data_json,
+        resumos,
+        history,
+        siafi_totais,
+        BCMS_OM_DEFINITIONS,
+        scope="bcms",
+        include_consolidado=False,
+        logo_prefix="../",
+    )
+    _write_output(ROOT / "site" / "bcms", bcms_data, cache_ver)
+
+    print(
+        f"[Ba Ap Log] NEs: {len(baaplog_data['todasNEs'])} | Em Tela: {len(baaplog_data['creditosEmTela'])} | NCs: {len(baaplog_data['mapaNCs'])}"
+    )
+    print(
+        f"[BCMS]      NEs: {len(bcms_data['todasNEs'])} | Em Tela: {len(bcms_data['creditosEmTela'])} | NCs: {len(bcms_data['mapaNCs'])}"
+    )
     return True
+
 
 if __name__ == "__main__":
     build()

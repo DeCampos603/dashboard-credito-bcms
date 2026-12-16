@@ -4,11 +4,22 @@
  */
 
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Inicializar Fundo Animado WebGL
-  const motionBg = new MotionBackground("motion-canvas");
+  // 1. Inicializar Fundo Animado WebGL (somente quando #motion-canvas e MotionBackground existirem)
+  const motionBg =
+    typeof MotionBackground === "function" && document.getElementById("motion-canvas")
+      ? new MotionBackground("motion-canvas")
+      : null;
+
+  // Escopo do painel: Ba Ap Log consolidado (6 OMDS) vs BCMS exclusivo (UG 160329 + 167329)
+  const isBcmsOnly =
+    (DASHBOARD_DATA.meta && DASHBOARD_DATA.meta.escopo === "bcms") ||
+    document.documentElement.dataset.escopo === "bcms" ||
+    (Array.isArray(DASHBOARD_DATA.unidades) &&
+      DASHBOARD_DATA.unidades.length === 1 &&
+      DASHBOARD_DATA.unidades[0].id === "BCMS");
 
   // 2. Estado Global
-  let currentUnitId = "total"; // "total", "BCMS", "BAAPLOG", "DCMUN", "BMSA", "DSUP1", "ECT"
+  let currentUnitId = isBcmsOnly ? "BCMS" : "total"; // "total" no consolidado Ba Ap Log; "BCMS" no site exclusivo BCMS
   let currentSubFilter = "all"; // "all", "ordinario", "saude"
   let currentUGFilter = "all";  // "all", "160", "167"
   let activeTab = "tab-creditos-tela";
@@ -130,6 +141,10 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   function applyUnitColorScheme(unitId) {
+    // Decisão 8: cor por unidade (--unit-accent) SOMENTE na versão consolidada Ba Ap Log.
+    // A versão exclusiva do BCMS mantém estritamente a paleta ui/v1 Petróleo e Mostarda.
+    if (isBcmsOnly) return;
+
     const cfg = UNIT_THEME_COLORS[unitId] || UNIT_THEME_COLORS.total;
     const root = document.documentElement;
 
@@ -398,9 +413,11 @@ document.addEventListener("DOMContentLoaded", () => {
     // Aplica esquema cromático heráldico e sincroniza com o shader WebGL
     applyUnitColorScheme(unitId);
 
-    logosContainer.querySelectorAll(".logo-card").forEach((card) => {
-      card.classList.toggle("is-active", card.getAttribute("data-unit-id") === unitId);
-    });
+    if (logosContainer) {
+      logosContainer.querySelectorAll(".logo-card").forEach((card) => {
+        card.classList.toggle("is-active", card.getAttribute("data-unit-id") === unitId);
+      });
+    }
 
     // Visibilidade estrita da aba de Ranqueamento: SOMENTE na aba CONSOLIDADO (total)
     const rankingTabBtn = document.querySelector('.tab-nav-btn[data-tab="tab-ranqueamento"]');
@@ -599,9 +616,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!resumoDiarioContainer) return;
 
     let dayDataMap = DASHBOARD_DATA.resumoDiario;
-    let unitsToShow = currentUnitId === "total"
-      ? ["BCMS", "BAAPLOG", "DCMUN", "BMSA", "DSUP1", "ECT"]
-      : [currentUnitId];
+    let unitsToShow =
+      currentUnitId === "total"
+        ? DASHBOARD_DATA.unidades.filter((u) => u.id !== "total").map((u) => u.id)
+        : [currentUnitId];
 
     let html = "";
 
@@ -684,9 +702,10 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderRiscosSeparadosPorUnidade() {
     if (!riscosList) return;
 
-    let unitsToShow = currentUnitId === "total"
-      ? ["BCMS", "BAAPLOG", "DCMUN", "BMSA", "DSUP1", "ECT"]
-      : [currentUnitId];
+    let unitsToShow =
+      currentUnitId === "total"
+        ? DASHBOARD_DATA.unidades.filter((u) => u.id !== "total").map((u) => u.id)
+        : [currentUnitId];
 
     if (riscosHeaderTitle) {
       if (currentUnitId === "total") {
@@ -864,16 +883,21 @@ document.addEventListener("DOMContentLoaded", () => {
     const container = document.getElementById("chart-container");
     if (!container) return;
 
-    const timeline = DASHBOARD_DATA.timeline;
+    const timeline = DASHBOARD_DATA.timeline || [];
+    if (!timeline.length) {
+      container.innerHTML = `<div style="text-align:center; padding:2rem; color:var(--text-muted);">Sem série histórica disponível.</div>`;
+      return;
+    }
     const width = 820;
     const height = 260;
     const pad = { top: 25, right: 25, bottom: 35, left: 70 };
 
-    const maxVal = Math.max(...timeline.map((d) => d.prov)) * 1.08;
+    const maxVal = Math.max(1, ...timeline.map((d) => d.prov || 0)) * 1.08;
     const chartW = width - pad.left - pad.right;
     const chartH = height - pad.top - pad.bottom;
 
-    const getX = (i) => pad.left + (i / (timeline.length - 1)) * chartW;
+    const denom = Math.max(1, timeline.length - 1);
+    const getX = (i) => pad.left + (i / denom) * chartW;
     const getY = (val) => pad.top + chartH - (val / maxVal) * chartH;
 
     let provPath = "";
@@ -978,7 +1002,7 @@ document.addEventListener("DOMContentLoaded", () => {
       .map((nc) => `
         <tr data-nc="${nc.nc}">
           <td><span class="nc-code-pill">${nc.nc}</span></td>
-          <td><strong>${nc.om}</strong></td>
+          <td><strong>${isBcmsOnly ? `UG ${nc.uasg || nc.u}` : nc.om}</strong></td>
           <td><span style="font-family: var(--font-mono); font-size: 0.75rem;">${nc.nd}</span></td>
           <td><div class="finalidade-truncate" title="${nc.obj}">${nc.obj}</div></td>
           <td style="font-family: var(--font-mono);">${formatBRL(nc.prov || nc.v * 1.5)}</td>
@@ -1031,7 +1055,7 @@ document.addEventListener("DOMContentLoaded", () => {
         (ne) => `
         <tr>
           <td><span class="nc-code-pill" style="border-color: rgba(16,185,129,0.3); color: var(--text-emerald);">${ne.ne}</span></td>
-          <td><strong>${ne.omSigla}</strong></td>
+          <td><strong>${isBcmsOnly ? `UG ${ne.ug}` : ne.omSigla}</strong></td>
           <td>
             <div style="font-weight: 600; color: var(--text-primary);">${ne.credor}</div>
             <div style="font-size: 0.72rem; color: var(--text-muted);">CNPJ: ${ne.cnpj}</div>
@@ -1253,6 +1277,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
+    drawerBackdrop.removeAttribute("inert");
+    drawerBackdrop.setAttribute("aria-hidden", "false");
     drawerBackdrop.classList.add("is-open");
     document.body.style.overflow = "hidden";
   }
@@ -1260,6 +1286,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function closeDrawer() {
     if (!drawerBackdrop) return;
     drawerBackdrop.classList.remove("is-open");
+    drawerBackdrop.setAttribute("aria-hidden", "true");
+    drawerBackdrop.setAttribute("inert", "");
     document.body.style.overflow = "";
   }
 
@@ -1513,7 +1541,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (typeof ExcelJS !== "undefined") {
       try {
         const workbook = new ExcelJS.Workbook();
-        workbook.creator = "SICOF 3.0 — Base de Apoio Logístico do Exército";
+        workbook.creator = isBcmsOnly
+          ? "Crédito · BCMS (UG 160329 / 167329)"
+          : "Crédito · Base de Apoio Logístico";
         workbook.lastModifiedBy = "SIAFI / Tesouro Gerencial";
         workbook.created = new Date();
         workbook.modified = new Date();
@@ -1840,9 +1870,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // Links marcados com [data-leva-tema] levam o tema escolhido de volta ao Portal BCMS
+  document.querySelectorAll("a[data-leva-tema]").forEach((link) => {
+    const syncHref = () => {
+      if (window.BCMS_TEMA && typeof window.BCMS_TEMA.comTema === "function") {
+        const base = link.dataset.hrefBase || link.getAttribute("href");
+        if (!base) return;
+        link.dataset.hrefBase = base;
+        link.href = window.BCMS_TEMA.comTema(base);
+      }
+    };
+    link.addEventListener("pointerdown", syncHref);
+    link.addEventListener("focus", syncHref);
+  });
+
   updateHeaderMetadata();
   setupSortableHeaders();
-  renderLogosShowcase();
-  renderRankingCard();
-  selectUnit("total");
+  if (!isBcmsOnly) {
+    renderLogosShowcase();
+    renderRankingCard();
+  }
+  selectUnit(isBcmsOnly ? "BCMS" : "total");
 });

@@ -1,5 +1,6 @@
 const DASHBOARD_DATA = {
   "meta": {
+    "escopo": "baaplog",
     "exercicio": "2026",
     "posicaoData": "15/12/2026",
     "dataColetaHora": "06:24",
@@ -19,10 +20,10 @@ const DASHBOARD_DATA = {
     {
       "id": "total",
       "sigla": "CONSOLIDADO",
-      "nome": "Todas as Unidades (Visão Global)",
-      "descricao": "Base de Apoio Logístico e todas as 5 OMDS Subordinadas",
+      "nome": "Base de Apoio Logístico (Consolidado 6 OMDS)",
+      "descricao": "Visão consolidada da Base de Apoio Logístico e das 5 OMDS Subordinadas",
       "logo": null,
-      "accent": "#38bdf8",
+      "accent": "#0f3d3e",
       "ugs": [
         "Consolidado Geral (12 UGs)"
       ],
@@ -42,7 +43,6 @@ const DASHBOARD_DATA = {
       "nome": "Batalhão Central de Manutenção e Suprimento",
       "descricao": "Manutenção de viaturas, blindados e suprimento classe IX",
       "logo": "assets/logos/BCMS.png",
-      "accent": "#ef4444",
       "ugs": [
         "160329 (Ordinário)",
         "167329 (Saúde)"
@@ -75,7 +75,8 @@ const DASHBOARD_DATA = {
           "cred": 162.38,
           "taxaEmp": 99.99
         }
-      }
+      },
+      "accent": "#ef4444"
     },
     {
       "id": "BAAPLOG",
@@ -83,7 +84,6 @@ const DASHBOARD_DATA = {
       "nome": "Base de Apoio Logístico",
       "descricao": "Comando logístico regional e administração geral das operações",
       "logo": "assets/logos/BAAPLOG.png",
-      "accent": "#3b82f6",
       "ugs": [
         "160238 (Ordinário)",
         "167238 (Saúde)"
@@ -116,7 +116,8 @@ const DASHBOARD_DATA = {
           "cred": 1058.32,
           "taxaEmp": 99.84
         }
-      }
+      },
+      "accent": "#3b82f6"
     },
     {
       "id": "DCMUN",
@@ -124,7 +125,6 @@ const DASHBOARD_DATA = {
       "nome": "Depósito Central de Munições",
       "descricao": "Gestão, armazenagem e segurança estratégica de munições",
       "logo": "assets/logos/DCMUN.png",
-      "accent": "#0ea5e9",
       "ugs": [
         "160246 (Ordinário)",
         "167246 (Saúde)"
@@ -157,7 +157,8 @@ const DASHBOARD_DATA = {
           "cred": 234.85,
           "taxaEmp": 99.92
         }
-      }
+      },
+      "accent": "#0ea5e9"
     },
     {
       "id": "BMSA",
@@ -165,7 +166,6 @@ const DASHBOARD_DATA = {
       "nome": "Batalhão de Manutenção e Suprimento de Armamento",
       "descricao": "Manutenção pesada de armamento leve e pesado do Exército",
       "logo": "assets/logos/BMSA.png",
-      "accent": "#8b5cf6",
       "ugs": [
         "160304 (Ordinário)",
         "167304 (Saúde)"
@@ -198,7 +198,8 @@ const DASHBOARD_DATA = {
           "cred": 6320.08,
           "taxaEmp": 99.52
         }
-      }
+      },
+      "accent": "#8b5cf6"
     },
     {
       "id": "DSUP1",
@@ -206,7 +207,6 @@ const DASHBOARD_DATA = {
       "nome": "1º Depósito de Suprimento",
       "descricao": "Distribuição e gestão de suprimentos logísticos regionais",
       "logo": "assets/logos/1DSUP.png",
-      "accent": "#10b981",
       "ugs": [
         "160307 (Ordinário)",
         "167307 (Saúde)"
@@ -239,7 +239,8 @@ const DASHBOARD_DATA = {
           "cred": 1471.96,
           "taxaEmp": 99.93
         }
-      }
+      },
+      "accent": "#10b981"
     },
     {
       "id": "ECT",
@@ -247,7 +248,6 @@ const DASHBOARD_DATA = {
       "nome": "Estabelecimento Central de Transportes",
       "descricao": "Gestão estratégica de frotas operacionais e transporte rodoviário",
       "logo": "assets/logos/Ect.png",
-      "accent": "#f59e0b",
       "ugs": [
         "160321 (Ordinário)",
         "167321 (Saúde)"
@@ -280,7 +280,8 @@ const DASHBOARD_DATA = {
           "cred": 4.19,
           "taxaEmp": 99.99
         }
-      }
+      },
+      "accent": "#f59e0b"
     }
   ],
   "creditosEmTela": [
@@ -5444,7 +5445,7 @@ const DASHBOARD_DATA = {
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "10/11/2026",
       "val_alocado": 0.0,
-      "val_reduzido": 315.89000000000004,
+      "val_reduzido": 315.89,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -5819,8 +5820,8 @@ const DASHBOARD_DATA = {
       "ndn": "APLICACOES DIRETAS",
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "26/11/2026",
-      "val_alocado": 10.010000000000002,
-      "val_reduzido": 10.010000000000002,
+      "val_alocado": 10.01,
+      "val_reduzido": 10.01,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -21879,7 +21880,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "13/07/2026",
-      "val_alocado": 41846.200000000004,
+      "val_alocado": 41846.2,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -22327,7 +22328,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "13/10/2026",
-      "val_alocado": 7832.889999999999,
+      "val_alocado": 7832.89,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -44180,7 +44181,7 @@ const DASHBOARD_DATA = {
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "13/11/2026",
       "val_alocado": 12.12,
-      "val_reduzido": 12.120000000000001,
+      "val_reduzido": 12.12,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -46639,7 +46640,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "10/02/2026",
-      "val_alocado": 2734.0699999999997,
+      "val_alocado": 2734.07,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -54012,7 +54013,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "25/06/2026",
-      "val_alocado": 5287.389999999999,
+      "val_alocado": 5287.39,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -54179,7 +54180,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "12/08/2026",
-      "val_alocado": 116595.29000000001,
+      "val_alocado": 116595.29,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -54280,7 +54281,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "14/08/2026",
-      "val_alocado": 51580.560000000005,
+      "val_alocado": 51580.56,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -60310,7 +60311,7 @@ const DASHBOARD_DATA = {
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "11/12/2026",
       "val_alocado": 1022.32,
-      "val_reduzido": 1022.3199999999999,
+      "val_reduzido": 1022.32,
       "saldo_tela": 396.05,
       "dias_tela": 3,
       "prazo": "Não informado na NC",
@@ -76936,7 +76937,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "23/06/2026",
-      "val_alocado": 32067.780000000002,
+      "val_alocado": 32067.78,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -77632,7 +77633,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "18/09/2026",
-      "val_alocado": 64433.119999999995,
+      "val_alocado": 64433.12,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -78008,7 +78009,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "10/12/2026",
-      "val_alocado": 9771.029999999999,
+      "val_alocado": 9771.03,
       "val_reduzido": 0.0,
       "saldo_tela": 1697.08,
       "dias_tela": 1,
@@ -83061,7 +83062,7 @@ const DASHBOARD_DATA = {
       "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "01/04/2026",
-      "val_alocado": 9548.380000000001,
+      "val_alocado": 9548.38,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -102356,7 +102357,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "29/06/2026",
-      "val_alocado": 4997.5599999999995,
+      "val_alocado": 4997.56,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -102565,7 +102566,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "28/08/2026",
-      "val_alocado": 15929.419999999998,
+      "val_alocado": 15929.42,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -111789,7 +111790,7 @@ const DASHBOARD_DATA = {
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "30/09/2026",
       "val_alocado": 0.0,
-      "val_reduzido": 6.079999999999999,
+      "val_reduzido": 6.08,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -117679,8 +117680,8 @@ const DASHBOARD_DATA = {
       "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "25/11/2026",
-      "val_alocado": 505.71999999999997,
-      "val_reduzido": 505.71999999999997,
+      "val_alocado": 505.72,
+      "val_reduzido": 505.72,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -130494,7 +130495,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "02/09/2026",
-      "val_alocado": 47049.479999999996,
+      "val_alocado": 47049.48,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -138699,8 +138700,8 @@ const DASHBOARD_DATA = {
       "ndn": "APLICACOES DIRETAS",
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "10/11/2026",
-      "val_alocado": 9.219999999999999,
-      "val_reduzido": 9.219999999999999,
+      "val_alocado": 9.22,
+      "val_reduzido": 9.22,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -145241,7 +145242,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "16/04/2026",
-      "val_alocado": 2320.9700000000003,
+      "val_alocado": 2320.97,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -145528,7 +145529,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "31/08/2026",
-      "val_alocado": 48606.28999999999,
+      "val_alocado": 48606.29,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -150072,7 +150073,7 @@ const DASHBOARD_DATA = {
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "10/11/2026",
       "val_alocado": 0.0,
-      "val_reduzido": 315.89000000000004,
+      "val_reduzido": 315.89,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -150447,8 +150448,8 @@ const DASHBOARD_DATA = {
       "ndn": "APLICACOES DIRETAS",
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "26/11/2026",
-      "val_alocado": 10.010000000000002,
-      "val_reduzido": 10.010000000000002,
+      "val_alocado": 10.01,
+      "val_reduzido": 10.01,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -166051,7 +166052,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "13/07/2026",
-      "val_alocado": 41846.200000000004,
+      "val_alocado": 41846.2,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -166499,7 +166500,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "13/10/2026",
-      "val_alocado": 7832.889999999999,
+      "val_alocado": 7832.89,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -178291,7 +178292,7 @@ const DASHBOARD_DATA = {
       "op_principal": "DETALHAMENTO DE CREDITO",
       "dia": "13/11/2026",
       "val_alocado": 12.12,
-      "val_reduzido": 12.120000000000001,
+      "val_reduzido": 12.12,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -180619,7 +180620,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "10/02/2026",
-      "val_alocado": 2734.0699999999997,
+      "val_alocado": 2734.07,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -187844,7 +187845,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "25/06/2026",
-      "val_alocado": 5287.389999999999,
+      "val_alocado": 5287.39,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -188011,7 +188012,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "12/08/2026",
-      "val_alocado": 116595.29000000001,
+      "val_alocado": 116595.29,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -188112,7 +188113,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "14/08/2026",
-      "val_alocado": 51580.560000000005,
+      "val_alocado": 51580.56,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -204140,7 +204141,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "23/06/2026",
-      "val_alocado": 32067.780000000002,
+      "val_alocado": 32067.78,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -204836,7 +204837,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "18/09/2026",
-      "val_alocado": 64433.119999999995,
+      "val_alocado": 64433.12,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -205212,7 +205213,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "10/12/2026",
-      "val_alocado": 9771.029999999999,
+      "val_alocado": 9771.03,
       "val_reduzido": 0.0,
       "saldo_tela": 1697.08,
       "dias_tela": 1,
@@ -208862,7 +208863,7 @@ const DASHBOARD_DATA = {
       "ndn": "OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDICA",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "01/04/2026",
-      "val_alocado": 9548.380000000001,
+      "val_alocado": 9548.38,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -221431,7 +221432,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "29/06/2026",
-      "val_alocado": 4997.5599999999995,
+      "val_alocado": 4997.56,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -221640,7 +221641,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "28/08/2026",
-      "val_alocado": 15929.419999999998,
+      "val_alocado": 15929.42,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -228203,7 +228204,7 @@ const DASHBOARD_DATA = {
       "op_principal": "ANULACAO DE DESCENTRALIZACAO DE CREDITO",
       "dia": "30/09/2026",
       "val_alocado": 0.0,
-      "val_reduzido": 6.079999999999999,
+      "val_reduzido": 6.08,
       "saldo_tela": 0.0,
       "dias_tela": 0,
       "prazo": "Não informado na NC",
@@ -241320,7 +241321,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "02/09/2026",
-      "val_alocado": 47049.479999999996,
+      "val_alocado": 47049.48,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -250351,7 +250352,7 @@ const DASHBOARD_DATA = {
       "ndn": "DIARIAS - PESSOAL MILITAR",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "16/04/2026",
-      "val_alocado": 2320.9700000000003,
+      "val_alocado": 2320.97,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -250638,7 +250639,7 @@ const DASHBOARD_DATA = {
       "ndn": "INDENIZACOES E RESTITUICOES",
       "op_principal": "DESCENTRALIZACAO DE CREDITO",
       "dia": "31/08/2026",
-      "val_alocado": 48606.28999999999,
+      "val_alocado": 48606.29,
       "val_reduzido": 0.0,
       "saldo_tela": 0.0,
       "dias_tela": 0,
@@ -301211,15 +301212,17 @@ const DASHBOARD_DATA = {
 // Utilitários de formatação BRL oficial
 function formatBRL(val) {
   if (val === null || val === undefined || isNaN(val)) return "R$ 0,00";
+  const safe = Math.abs(val) < 0.005 ? 0 : val;
   return new Intl.NumberFormat("pt-BR", {
     style: "currency",
     currency: "BRL",
     minimumFractionDigits: 2,
     maximumFractionDigits: 2
-  }).format(val);
+  }).format(safe);
 }
 
 function formatPercent(val) {
   if (val === null || val === undefined || isNaN(val)) return "0,00%";
-  return val.toFixed(2).replace(".", ",") + "%";
+  const safe = Math.abs(val) < 0.005 ? 0 : val;
+  return safe.toFixed(2).replace(".", ",") + "%";
 }

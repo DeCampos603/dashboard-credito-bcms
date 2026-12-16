@@ -2,7 +2,7 @@
 """
 scripts/pipeline_sentinel.py
 Auditoria automatizada pré-deploy para o Dashboard de Créditos Orçamentários.
-Valida rigorosamente todas as 6 OMDS da Ba Ap Log Ex, consistência matemática e alvos críticos.
+Valida rigorosamente todas as 6 OMDS da Base de Apoio Logístico, consistência matemática e alvos críticos.
 """
 from datetime import datetime, timezone
 import json
@@ -152,12 +152,13 @@ def auditar_pipeline() -> None:
                 if row and eh_nc_oculta(row[0], cv.get("uasg"), regras=regras_ocultas):
                     vazamentos.append(f"data.json:celulas[{cid}]={row[0]}")
 
-        js_bundle_path = base_dir / "site" / "dashboard-data.js"
-        if js_bundle_path.exists():
-            js_txt = js_bundle_path.read_text(encoding="utf-8")
-            for rule_nc, _ in regras_ocultas:
-                if rule_nc in js_txt:
-                    vazamentos.append(f"site/dashboard-data.js contém {rule_nc}")
+        for rel_js in ("site/dashboard-data.js", "site/bcms/dashboard-data.js"):
+            js_bundle_path = base_dir / rel_js
+            if js_bundle_path.exists():
+                js_txt = js_bundle_path.read_text(encoding="utf-8")
+                for rule_nc, _ in regras_ocultas:
+                    if rule_nc in js_txt:
+                        vazamentos.append(f"{rel_js} contém {rule_nc}")
 
         if vazamentos:
             print("[ERRO DE SIGILO/OCULTAÇÃO] NC(s) configurada(s) em data/ncs_ocultas.json vazaram para a saída:")
@@ -165,6 +166,40 @@ def auditar_pipeline() -> None:
                 print(f"  - {v}")
             sys.exit(1)
         print(f"✓ Filtro de NCs Ocultadas validado: {len(regras_ocultas)} NC(s) suprimidas com zero vazamentos")
+
+    # 5b. Validação da separação Ba Ap Log x BCMS (site/bcms/dashboard-data.js)
+    bcms_js_path = base_dir / "site" / "bcms" / "dashboard-data.js"
+    baaplog_js_path = base_dir / "site" / "dashboard-data.js"
+    if bcms_js_path.exists() and baaplog_js_path.exists():
+        def _load_bundle_json(p: Path) -> dict:
+            txt = p.read_text(encoding="utf-8")
+            start = txt.index("{")
+            end = txt.rindex("};") + 1
+            return json.loads(txt[start:end])
+
+        b_all = _load_bundle_json(baaplog_js_path)
+        b_bcms = _load_bundle_json(bcms_js_path)
+
+        bcms_in_all = next((u for u in b_all["unidades"] if u["id"] == "BCMS"), None)
+        bcms_only = b_bcms["unidades"][0] if len(b_bcms["unidades"]) == 1 else None
+        if not bcms_in_all or not bcms_only or bcms_only["id"] != "BCMS":
+            print("[ERRO DIVISÃO BCMS] site/bcms/dashboard-data.js deve conter exclusivamente a unidade BCMS.")
+            sys.exit(1)
+
+        for fld in ("prov", "emp", "liq", "pag", "cred", "conc"):
+            if abs(float(bcms_in_all[fld]) - float(bcms_only[fld])) > 0.005:
+                print(f"[ERRO PARIDADE BCMS] Campo '{fld}' diverge: Ba Ap Log={bcms_in_all[fld]} vs BCMS={bcms_only[fld]}")
+                sys.exit(1)
+
+        allowed_ugs = {"160329", "167329"}
+        bad_tela = [c["uasg"] for c in b_bcms["creditosEmTela"] if c.get("om") != "BCMS" or c.get("uasg") not in allowed_ugs]
+        bad_nes = [n["ug"] for n in b_bcms["todasNEs"] if n.get("ug") not in allowed_ugs or n.get("omSigla") != "BCMS"]
+        bad_days = [k for k in b_bcms["resumoDiario"].keys() if k != "BCMS"]
+        bad_ncs = [nc["om"] for nc in b_bcms["mapaNCs"].values() if nc.get("om") != "BCMS"]
+        if bad_tela or bad_nes or bad_days or bad_ncs:
+            print(f"[ERRO ISOLAMENTO BCMS] Dados de outra OM vazaram para site/bcms/: tela={len(bad_tela)} nes={len(bad_nes)} days={bad_days} ncs={len(bad_ncs)}")
+            sys.exit(1)
+        print("✓ Isolamento e paridade numérica BCMS (UG 160329 + 167329) validados em site/bcms/dashboard-data.js")
 
     # 6. Validação de Metadados de Geração
     meta = data.get("metadata", {})

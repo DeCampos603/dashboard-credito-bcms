@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-escopo="bcms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>try{var t=new URLSearchParams(location.search).get("tema")||localStorage.getItem("bcms.tema");if(t==="light"||t==="dark")document.querySelector('meta[name="color-scheme"]').content=t}catch(e){}</script>
+  <script src="../ui/ponte/bcms-ponte-legado.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+  <title>Crédito · BCMS</title>
+  <meta name="description" content="Painel de execução orçamentária e notas de crédito do Batalhão Central de Manutenção e Suprimento (BCMS · UG 160329 e 167329).">
+  <link rel="icon" type="image/png" href="../assets/logos/BCMS.png">
+
+  <link rel="stylesheet" href="../styles.css?v=3.9">
+  <script src="../ui/v1/bcms-tema.js" defer></script>
+</head>
+<body>
+
+  <!-- Barra de Leitura Superior -->
+  <div class="reading-bar" aria-hidden="true"></div>
+
+  <div class="app-container">
+
+    <!-- 1. HEADER EXECUTIVO (BCMS EXCLUSIVO) -->
+    <header class="executive-header">
+      <div class="header-branding">
+        <a class="bcms-portal-link" href="https://portal-bcms.vercel.app/" data-leva-tema>← Portal BCMS</a>
+        <div class="brand-title">
+          <h1>Crédito · BCMS</h1>
+          <p>Batalhão Central de Manutenção e Suprimento · UG 160329 (OGU) e 167329 (FEx)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="btn-toggle-theme" type="button" class="btn-theme-toggle" data-bcms-tema title="Alternar entre Modo Escuro e Tema Claro" aria-label="Alternar tema de contraste">
+          <span id="theme-btn-icon" style="font-size: 1.1rem;">☀️</span>
+          <span id="theme-btn-text" style="font-weight: 700;">Tema Claro</span>
+        </button>
+
+        <button id="btn-export" type="button" class="btn-secondary btn-export-excel" title="Exportar Créditos em Tela do BCMS em Planilha Excel (.xlsx)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <span style="font-weight: 700;">Exportar Excel (.xlsx)</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. BANNER DA UNIDADE (BCMS — UG 160329 / 167329) -->
+    <section class="unit-overview-banner" aria-label="Resumo do BCMS">
+      <div class="unit-banner-left">
+        <div id="unit-banner-logo" class="unit-banner-logo-wrap">
+          <img src="../assets/logos/BCMS.png" alt="Brasão do BCMS" width="64" height="72">
+        </div>
+        <div class="unit-banner-info">
+          <h2 id="unit-banner-nome">BCMS • Batalhão Central de Manutenção e Suprimento</h2>
+          <p id="unit-banner-desc">Manutenção de viaturas, blindados e suprimento classe IX</p>
+          <div id="unit-banner-tags" class="unit-tags-row">
+            <!-- Tags de UGs e status -->
+          </div>
+          <div id="header-posicao-meta" class="header-posicao-meta">
+          ● Posição 15/12/2026 (Últ. NC: 11/12/2026) • 16 dias para o encerramento do exercício
+        </div>
+        </div>
+      </div>
+
+      <div class="unit-banner-right">
+        <div class="unit-sub-filters">
+          <button type="button" class="sub-filter-btn is-active" data-filter="all">Todas as Gestões</button>
+          <button type="button" class="sub-filter-btn" data-filter="ordinario">UG 160329 (OGU)</button>
+          <button type="button" class="sub-filter-btn" data-filter="saude">UG 167329 (FEx)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. NAVEGAÇÃO POR ABAS (BCMS EXCLUSIVO — SEM RANQUEAMENTO DE OMDS) -->
+    <nav class="sicof-tabs-nav" aria-label="Navegação do Painel">
+      <button type="button" class="tab-nav-btn is-active" data-tab="tab-creditos-tela">
+        <span>Créditos em Tela (Principal)</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-resumo-diario">
+        <span>Resumo Diário</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-visao-geral">
+        <span>Visão Geral &amp; Velocidade</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-rastreabilidade">
+        <span>Rastreabilidade Crédito → Empenho</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-empenhos">
+        <span>Auditoria de Empenhos</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-fornecedores">
+        <span>Fornecedores &amp; Processos</span>
+      </button>
+      <button type="button" class="tab-nav-btn" data-tab="tab-riscos">
+        <span>Monitor de Riscos</span>
+      </button>
+    </nav>
+
+    <!-- ABA 1 (PRINCIPAL): CRÉDITOS EM TELA -->
+    <main id="tab-creditos-tela" class="tab-pane is-active">
+      <div class="table-panel">
+        <div class="table-toolbar">
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+              <span>Notas de Crédito em Tela · BCMS</span>
+              <span id="tela-count-badge" class="badge-pill badge-cyan">0 itens</span>
+            </h3>
+            <p style="font-size: 0.78rem; color: var(--text-muted);">
+              Créditos orçamentários disponíveis para empenho no BCMS (UG 160329 e 167329), prazos e dias em tela
+            </p>
+          </div>
+
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <div class="ug-pill-filters">
+              <button type="button" class="ug-filter-btn is-active" data-ug-filter="all">Todas as UGs</button>
+              <button type="button" class="ug-filter-btn" data-ug-filter="160">UG 160329 (OGU)</button>
+              <button type="button" class="ug-filter-btn" data-ug-filter="167">UG 167329 (FEx)</button>
+            </div>
+
+            <div class="search-input-wrap">
+              <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="search-tela-input" class="search-input" aria-label="Buscar por NC, ND, PI ou objeto" placeholder="Buscar por NC, ND, PI ou objeto...">
+            </div>
+
+            <button type="button" id="btn-export-tela-tab" class="btn-secondary" title="Exportar Créditos em Tela do BCMS para Microsoft Excel (.xlsx)">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Exportar Excel (.xlsx)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="tela-summary-bar">
+          <div>Total Disponível em Tela: <strong id="tela-total-val" style="color: var(--text-emerald); font-family: var(--font-mono);">R$ 0,00</strong></div>
+          <div>Média de Dias em Tela: <strong id="tela-dias-media" style="color: var(--text-amber); font-family: var(--font-mono);">0 dias</strong></div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="sortable-th" data-table="tela" data-sort="nc" title="Ordenar por Nota de Crédito">Nota de Crédito <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="u" title="Ordenar por UG Gestora">UG Gestora <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="prazo" data-type="date" title="Ordenar por Prazo Limite">Prazo Limite <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="dias" data-type="number" title="Ordenar por Dias em Tela">Dias em Tela <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="nd" title="Ordenar por Natureza de Despesa">Natureza de Despesa (ND) <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="pi" title="Ordenar por Plano Interno">Plano Interno (PI) <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="tela" data-sort="obj" title="Ordenar por Objeto/Finalidade">Objeto / Finalidade <span class="sort-icon">↕</span></th>
+                <th class="sortable-th is-active" data-table="tela" data-sort="v" data-type="number" style="text-align: right;" title="Ordenar por Saldo em Tela">Saldo em Tela <span class="sort-icon">▼</span></th>
+              </tr>
+            </thead>
+            <tbody id="tela-table-body">
+              <!-- Injetado dinamicamente -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <!-- ABA 2: RESUMO DIÁRIO DE MOVIMENTAÇÕES -->
+    <section id="tab-resumo-diario" class="tab-pane">
+      <div class="table-panel">
+        <div class="viz-header">
+          <div>
+            <h3>Resumo Diário de Movimentações · BCMS</h3>
+            <p>Registro cronológico diário de novos aportes, reduções/estornos e saldo líquido do BCMS</p>
+          </div>
+        </div>
+        <div id="resumo-diario-container"></div>
+      </div>
+    </section>
+
+    <!-- ABA 3: VISÃO GERAL & VELOCIDADE -->
+    <section id="tab-visao-geral" class="tab-pane">
+      <section class="bento-hero-grid" aria-label="Indicadores Financeiros Chave do BCMS">
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Dotação Recebida</span>
+          </div>
+          <div class="card-value" id="kpi-prov-val">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Aporte Total Alocado</span>
+            <span class="badge-pill badge-neutral">100% Base</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill fill-neutral" style="width: 100%;"></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Crédito Comprometido</span>
+          </div>
+          <div class="card-value" id="kpi-emp-val" style="color: var(--text-accent);">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Comprometimento da Dotação</span>
+            <span class="badge-pill badge-cyan" id="kpi-emp-pct">0,00%</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill" id="kpi-emp-bar" style="width: 0%; background: var(--text-accent);"></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Saldo Disponível</span>
+          </div>
+          <div class="card-value" id="kpi-cred-val" style="color: var(--text-emerald);">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Saldo Remanescente</span>
+            <span class="badge-pill badge-emerald" id="kpi-cred-pct">0,00%</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill" id="kpi-cred-bar" style="width: 0%; background: var(--text-emerald);"></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Despesa Liquidada</span>
+          </div>
+          <div class="card-value" id="kpi-liq-val" style="color: var(--text-amber);">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Atesto dos Fornecedores</span>
+            <span class="badge-pill badge-amber" id="kpi-liq-pct">0,00%</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill" id="kpi-liq-bar" style="width: 0%; background: var(--text-amber);"></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Pagamento Efetivado</span>
+          </div>
+          <div class="card-value" id="kpi-pag-val">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Ordem Bancária (OB)</span>
+            <span class="badge-pill badge-purple">Conta Única</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill fill-purple" style="width: 98%;"></div>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="card-header-flex">
+            <span class="card-label">Crédito Concedido</span>
+          </div>
+          <div class="card-value" id="kpi-conc-val">R$ 0,00</div>
+          <div class="card-meta-bar">
+            <span>Descentralizações</span>
+            <span class="badge-pill badge-rose">NC Emitida</span>
+          </div>
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill fill-rose" style="width: 100%;"></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="viz-panel" style="margin-bottom: 2rem;">
+        <div class="viz-header">
+          <div>
+            <h3 id="chart-accel-title">Curva de Aceleração Orçamentária (Julho a Dezembro/2026)</h3>
+            <p>Evolução comparativa entre Dotação, Empenhos emitidos e Liquidação do BCMS (UG 160329 + 167329)</p>
+          </div>
+          <div class="chart-legend">
+            <span class="legend-item legend-prov"><span class="legend-dot"></span> Provisionado</span>
+            <span class="legend-item legend-emp"><span class="legend-dot"></span> Empenhado</span>
+            <span class="legend-item legend-liq"><span class="legend-dot"></span> Liquidado</span>
+          </div>
+        </div>
+        <div id="chart-container" class="chart-container-box"></div>
+      </section>
+    </section>
+
+    <!-- ABA 4: RASTREABILIDADE CRÉDITO → EMPENHO -->
+    <section id="tab-rastreabilidade" class="tab-pane">
+      <div class="table-panel">
+        <div class="table-toolbar">
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700;">Rastreabilidade de Notas de Crédito · BCMS</h3>
+            <p style="font-size: 0.78rem; color: var(--text-muted);">Clique em qualquer linha para abrir o detalhamento completo dos empenhos</p>
+          </div>
+          <div class="search-input-wrap">
+            <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="global-search-input" class="search-input" aria-label="Filtrar por NC, ND, finalidade ou valor" placeholder="Filtrar por NC, ND, finalidade ou valor...">
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="sortable-th" data-table="nc" data-sort="nc">Nota de Crédito <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="nc" data-sort="uasg">UG <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="nc" data-sort="nd">ND <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="nc" data-sort="obj">Finalidade do Recurso <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="nc" data-sort="prov" data-type="number">Dotação <span class="sort-icon">↕</span></th>
+                <th class="sortable-th is-active" data-table="nc" data-sort="saldo" data-type="number">Saldo Disponível <span class="sort-icon">▼</span></th>
+                <th class="sortable-th" data-table="nc" data-sort="taxa" data-type="number">% Executado <span class="sort-icon">↕</span></th>
+              </tr>
+            </thead>
+            <tbody id="nc-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA 5: AUDITORIA DE EMPENHOS -->
+    <section id="tab-empenhos" class="tab-pane">
+      <div class="table-panel">
+        <div class="table-toolbar">
+          <div>
+            <h3 style="font-size: 1.1rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+              <span>Auditoria de Notas de Empenho · BCMS</span>
+              <span id="ne-count-badge" class="badge-pill badge-cyan">534 NEs</span>
+            </h3>
+            <p style="font-size: 0.78rem; color: var(--text-muted);">Notas de Empenho emitidas pelo BCMS (UG 160329 e 167329) com credores, CNPJ e processos</p>
+          </div>
+          <div class="search-input-wrap">
+            <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="search-ne-input" class="search-input" aria-label="Buscar por NE, credor, CNPJ ou processo" placeholder="Buscar por NE, credor, CNPJ ou processo...">
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="sortable-th" data-table="ne" data-sort="ne">Nota de Empenho <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="ne" data-sort="ug">UG <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="ne" data-sort="credor">Credor (Razão Social / CNPJ) <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="ne" data-sort="processo">Processo Licitatório <span class="sort-icon">↕</span></th>
+                <th class="sortable-th" data-table="ne" data-sort="valor" data-type="number">Valor Empenhado <span class="sort-icon">↕</span></th>
+                <th class="sortable-th is-active" data-table="ne" data-sort="data" data-type="date">Emissão <span class="sort-icon">▼</span></th>
+                <th class="sortable-th" data-table="ne" data-sort="status">Status <span class="sort-icon">↕</span></th>
+              </tr>
+            </thead>
+            <tbody id="ne-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA 6: FORNECEDORES & PROCESSOS -->
+    <section id="tab-fornecedores" class="tab-pane">
+      <div class="data-viz-section">
+        <div class="viz-panel">
+          <div class="viz-header">
+            <div>
+              <h3>Principais Fornecedores Contratados · BCMS</h3>
+              <p>Maiores volumes comprometidos nas UGs 160329 e 167329</p>
+            </div>
+          </div>
+          <div id="fornecedores-list"></div>
+        </div>
+
+        <div class="viz-panel">
+          <div class="viz-header">
+            <div>
+              <h3>Principais Processos &amp; Pregões · BCMS</h3>
+              <p>Processos licitatórios que mais movimentam recursos no BCMS</p>
+            </div>
+          </div>
+          <div id="processos-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA 7: MONITOR DE RISCOS -->
+    <section id="tab-riscos" class="tab-pane">
+      <div class="table-panel">
+        <div class="viz-header">
+          <div>
+            <h3 id="riscos-header-title">Monitor de Riscos Orçamentários · BCMS</h3>
+            <p id="riscos-subtitle">Análise preventiva de créditos parados, prazos críticos e risco de estorno no encerramento (16 dias)</p>
+          </div>
+        </div>
+        <div id="riscos-list"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <span>Crédito · BCMS (UG 160329 e 167329) · SIAFI / Tesouro Gerencial</span>
+      <span>Desenvolvido por 3º Sgt De Campos, Aux SALC</span>
+    </footer>
+  </div>
+
+  <!-- GAVETA LATERAL (DRAWER MODAL DE NC) -->
+  <div id="drawer-backdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-hidden="true" inert>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <span class="drawer-eyebrow">Raio-X de Nota de Crédito</span>
+          <h2 id="drawer-nc-title" class="drawer-nc-title">160329...</h2>
+        </div>
+        <button type="button" id="drawer-close-btn" class="drawer-close-btn" aria-label="Fechar gaveta">✕</button>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-info-card">
+          <div class="drawer-kv"><span>Órgão Concedente:</span><strong id="drawer-concedente-name" class="kv-accent">—</strong></div>
+          <div class="drawer-kv"><span>Unidade Gestora:</span><strong id="drawer-omds-name">—</strong></div>
+          <div class="drawer-kv"><span>Tipo de Operação:</span><span id="drawer-op-badge" class="badge-pill badge-cyan">—</span></div>
+          <div class="drawer-kv"><span>Natureza de Despesa (ND):</span><span id="drawer-nd-val" class="kv-mono kv-accent">—</span></div>
+          <div class="drawer-kv"><span>Plano Interno (PI) &amp; Ação:</span><span id="drawer-pi-val" class="kv-mono">—</span></div>
+          <div class="drawer-kv"><span>Prazo (conforme a NC):</span><span id="drawer-prazo-val" class="kv-amber">—</span></div>
+          <div class="drawer-finalidade">
+            <span class="drawer-sub-lbl">Finalidade Registrada (DIEX / SIAFI):</span>
+            <p id="drawer-finalidade-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-kpi-grid">
+          <div class="drawer-kpi-box">
+            <span>Dotação Total</span>
+            <div id="drawer-prov-val" class="drawer-kpi-val">R$ 0,00</div>
+          </div>
+          <div class="drawer-kpi-box">
+            <span>Empenhado</span>
+            <div id="drawer-emp-val" class="drawer-kpi-val kv-accent">R$ 0,00</div>
+          </div>
+          <div class="drawer-kpi-box">
+            <span>Saldo Disponível</span>
+            <div id="drawer-saldo-val" class="drawer-kpi-val kv-emerald">R$ 0,00</div>
+          </div>
+          <div class="drawer-kpi-box">
+            <span>Taxa de Execução</span>
+            <div id="drawer-execucao-val" class="drawer-kpi-val kv-amber">0,00%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <h4 class="drawer-list-title">Histórico de Movimentações Registradas</h4>
+        <div id="drawer-movimentacoes-list"></div>
+      </div>
+
+      <div>
+        <h4 class="drawer-list-title">Notas de Empenho Vinculadas</h4>
+        <div id="drawer-empenhos-list"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../exceljs.min.js" defer></script>
+  <script src="../xlsx.full.min.js" defer></script>
+  <script src="dashboard-data.js?v=202612152144"></script>
+  <script src="../dashboard-app.js?v=4.0" defer></script>
+</body>
+</html>
