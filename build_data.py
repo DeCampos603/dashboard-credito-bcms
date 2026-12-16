@@ -29,18 +29,18 @@ UG_NAMES = {
     "160502": "DEC - Departamento de Engenharia e Construção",
     "160035": "CCOMGEX - Cmdo Comunicações e Guerra Eletrônica",
     "167086": "D Sau - Fundo de Saúde do Exército",
-    "160238": "Ba Ap Log - Base de Apoio Logístico",
-    "167238": "Ba Ap Log (Fundo de Saúde)",
-    "160329": "BCMS - Batalhão Central de Manutenção e Suprimento",
-    "167329": "BCMS (Fundo de Saúde)",
-    "160304": "BMSA - Batalhão de Manutenção e Suprimento de Armamento",
-    "167304": "BMSA (Fundo de Saúde)",
-    "160307": "1º D Sup - 1º Depósito de Suprimento",
-    "167307": "1º D Sup (Fundo de Saúde)",
-    "160321": "ECT - Estabelecimento Central de Transportes",
-    "167321": "ECT (Fundo de Saúde)",
-    "160246": "D C Mun - Depósito Central de Munições",
-    "167246": "D C Mun (Fundo de Saúde)",
+    "160238": "Ba Ap Log - Base de Apoio Logístico (OGU)",
+    "167238": "Ba Ap Log (FEX — Fundo do Exército)",
+    "160329": "BCMS - Batalhão Central de Manutenção e Suprimento (OGU)",
+    "167329": "BCMS (FEX — Fundo do Exército)",
+    "160304": "BMSA - Batalhão de Manutenção e Suprimento de Armamento (OGU)",
+    "167304": "BMSA (FEX — Fundo do Exército)",
+    "160307": "1º D Sup - 1º Depósito de Suprimento (OGU)",
+    "167307": "1º D Sup (FEX — Fundo do Exército)",
+    "160321": "ECT - Estabelecimento Central de Transportes (OGU)",
+    "167321": "ECT (FEX — Fundo do Exército)",
+    "160246": "D C Mun - Depósito Central de Munições (OGU)",
+    "167246": "D C Mun (FEX — Fundo do Exército)",
 }
 
 OM_DEFINITIONS = [
@@ -53,7 +53,7 @@ OM_DEFINITIONS = [
         "accent": "#ef4444",
         "ug_ord": "160329",
         "ug_sau": "167329",
-        "ugs": ["160329 (Ordinário)", "167329 (Saúde)"],
+        "ugs": ["160329 (OGU)", "167329 (FEX)"],
     },
     {
         "id": "BAAPLOG",
@@ -64,7 +64,7 @@ OM_DEFINITIONS = [
         "accent": "#3b82f6",
         "ug_ord": "160238",
         "ug_sau": "167238",
-        "ugs": ["160238 (Ordinário)", "167238 (Saúde)"],
+        "ugs": ["160238 (OGU)", "167238 (FEX)"],
     },
     {
         "id": "DCMUN",
@@ -75,7 +75,7 @@ OM_DEFINITIONS = [
         "accent": "#0ea5e9",
         "ug_ord": "160246",
         "ug_sau": "167246",
-        "ugs": ["160246 (Ordinário)", "167246 (Saúde)"],
+        "ugs": ["160246 (OGU)", "167246 (FEX)"],
     },
     {
         "id": "BMSA",
@@ -86,7 +86,7 @@ OM_DEFINITIONS = [
         "accent": "#8b5cf6",
         "ug_ord": "160304",
         "ug_sau": "167304",
-        "ugs": ["160304 (Ordinário)", "167304 (Saúde)"],
+        "ugs": ["160304 (OGU)", "167304 (FEX)"],
     },
     {
         "id": "DSUP1",
@@ -97,7 +97,7 @@ OM_DEFINITIONS = [
         "accent": "#10b981",
         "ug_ord": "160307",
         "ug_sau": "167307",
-        "ugs": ["160307 (Ordinário)", "167307 (Saúde)"],
+        "ugs": ["160307 (OGU)", "167307 (FEX)"],
     },
     {
         "id": "ECT",
@@ -108,7 +108,7 @@ OM_DEFINITIONS = [
         "accent": "#f59e0b",
         "ug_ord": "160321",
         "ug_sau": "167321",
-        "ugs": ["160321 (Ordinário)", "167321 (Saúde)"],
+        "ugs": ["160321 (OGU)", "167321 (FEX)"],
     },
 ]
 

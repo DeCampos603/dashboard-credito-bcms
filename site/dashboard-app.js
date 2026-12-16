@@ -556,7 +556,7 @@ document.addEventListener("DOMContentLoaded", () => {
       .map((c) => {
         const isUg167 = c.u === "167";
         const ugBadgeClass = isUg167 ? "badge-emerald" : "badge-cyan";
-        const ugLabel = isUg167 ? `UG ${c.uasg} (Saúde)` : `UG ${c.uasg} (Ordinário)`;
+        const ugLabel = isUg167 ? `UG ${c.uasg} (FEX)` : `UG ${c.uasg} (OGU)`;
 
         const diasBadgeClass =
           c.dias > 60 ? "badge-rose" : c.dias > 30 ? "badge-amber" : "badge-emerald";
@@ -1565,7 +1565,7 @@ document.addEventListener("DOMContentLoaded", () => {
         titleRow.getCell(1).alignment = { vertical: "middle", horizontal: "left", indent: 1 };
 
         // 2. Metadados Executivos (#1E293B com Ciano #38BDF8)
-        const ugText = currentUGFilter === "all" ? "Todas as UGs (160/167)" : currentUGFilter === "160" ? "UG 160 (Ordinário)" : "UG 167 (Saúde)";
+        const ugText = currentUGFilter === "all" ? "Todas as UGs (160 OGU / 167 FEX)" : currentUGFilter === "160" ? "UG 160 (OGU — Orçamento Geral da União)" : "UG 167 (FEX — Fundo do Exército)";
         const sortLabelDesc = sortKey === "dias" ? "Por Dias em Tela (Idade)" : sortKey === "v" ? "Por Saldo em Tela (Valor)" : "Padrão";
         const metaText = `Unidade: ${unit.nome.toUpperCase()} (${unit.sigla})  •  Gestão: ${ugText}  •  Notas em Tela: ${items.length}  •  Totalizador: R$ ${totalVal.toLocaleString("pt-BR", { minimumFractionDigits: 2 })}  •  Posição: ${DASHBOARD_DATA.meta.posicaoData}  •  Ordenação: ${sortLabelDesc}`;
 
@@ -1612,7 +1612,7 @@ document.addEventListener("DOMContentLoaded", () => {
         items.forEach((c, idx) => {
           const isEven = idx % 2 === 0;
           const zebraBg = isEven ? "FFFFFFFF" : "FFF8FAFC";
-          const ugDesc = c.u === "167" ? "UG 167 (Saúde)" : "UG 160 (Ordinário)";
+          const ugDesc = c.u === "167" ? "UG 167 (FEX — Fundo do Exército)" : "UG 160 (OGU — Orçamento Geral da União)";
           const omSigla = (DASHBOARD_DATA.unidades.find((u) => u.id === c.om)?.sigla) || c.om.toUpperCase();
 
           const row = sheet.addRow([
