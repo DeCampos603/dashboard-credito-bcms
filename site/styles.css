@@ -883,10 +883,10 @@ body {
 
 .data-table {
   width: 100%;
-  min-width: 820px;
+  min-width: 0;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: var(--bcms-t-sm);
+  font-size: clamp(0.6875rem, 0.54rem + 0.28vw, 0.84rem);
   text-align: left;
 }
 
@@ -894,22 +894,30 @@ body {
   position: sticky;
   top: 0;
   z-index: 2;
-  padding: 0.7rem 0.75rem;
+  padding: clamp(6px, 0.5vw, 10px) clamp(5px, 0.5vw, 10px);
   background: var(--bcms-superficie-2);
   color: var(--bcms-texto-2);
   font-weight: 700;
-  font-size: var(--bcms-t-xs);
+  font-size: clamp(0.625rem, 0.5rem + 0.2vw, 0.74rem);
   text-transform: uppercase;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.025em;
+  line-height: 1.2;
   border-bottom: 1px solid var(--bcms-linha);
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .data-table td {
-  padding: 0.75rem;
+  padding: clamp(5px, 0.45vw, 9px) clamp(5px, 0.5vw, 10px);
   border-bottom: 1px solid var(--bcms-linha);
   vertical-align: middle;
   color: var(--bcms-texto);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 680px) {
+  .data-table {
+    min-width: 640px;
+  }
 }
 
 .data-table tbody tr:last-child td {
