@@ -8,6 +8,7 @@ geração dos componentes visuais e scripts interativos alinhados 100% ao Design
 
 import os, sys, json, re, html, datetime, urllib.request, tempfile, shutil, time
 import openpyxl
+from leitor_tg import LayoutTGError, ler_linhas
 from ncs_ocultas import eh_nc_oculta
 
 DEFAULT_EMPENHOS_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSTGXyEQ2v4UYga0nkP7ypbyumOZd68m32UZwqVVQhx-bHBACkBSj7v4RiNWZydIQ/pub?output=xlsx"
@@ -233,40 +234,17 @@ def etl_empenhos(path, res_credito, todas_ncs_dict=None):
         if not any(x["ne"] == item["ne"] for x in lst):
             lst.append(item)
 
-    row2 = [str(c or "").strip() for c in (rows[2] if len(rows) > 2 else [])]
-    has_sistema = any("SISTEMA" in h.upper() for h in row2)
-    if has_sistema:
-        col_ne, col_fav_doc, col_fav_nome, col_val = 4, 5, 6, 7
-        col_nd, col_nd_desc, col_pi, col_pi_desc = 8, 9, 10, 11
-        col_desc = 20
-        col_mov_emp, col_a_liquidar, col_liquidado_pago = 25, 27, 28
-    else:
-        col_ne, col_fav_doc, col_fav_nome, col_val = 3, 4, 5, 6
-        col_nd, col_nd_desc, col_pi, col_pi_desc = 7, 8, 9, 10
-        col_desc = 11
-        col_mov_emp, col_a_liquidar, col_liquidado_pago = 14, 15, 21
+    def _saldo_conta(linha, chave):
+        # Conta sem lançamento vem em branco; conta que não está no relatório também conta como zero.
+        return float(linha.decimal(chave)) if linha.texto(chave) else 0.0
 
-    def _to_clean_num(v):
-        if v is None: return 0.0
-        if isinstance(v, (int, float)): return float(v)
-        s = str(v).strip().replace("'", "")
-        try:
-            return float(s.replace(".", "").replace(",", "."))
-        except Exception:
-            return 0.0
-
-    cur_dia = ""
-    for r in rows[5:]:
-        if not r: continue
-        if r[0] is not None and str(r[0]).strip() != "":
-            ug_cur = str(r[0]).strip().replace("'", "")
-        if r[1] is not None and str(r[1]).strip() != "":
-            ug_nome_cur = str(r[1]).strip().replace("'", "")
-        if r[2] is not None and str(r[2]).strip() != "":
-            cur_dia = str(r[2]).strip()
-
-        ne_full = str(r[col_ne] or "").strip().replace("'", "")
-        if not ne_full or "NE" not in ne_full or ne_full == "-9":
+    # Colunas pelo nome (leitor_tg.py). Falta de coluna obrigatória levanta LayoutTGError.
+    for linha in ler_linhas(rows, ("ug", "ug_nome", "emissao", "ne", "favorecido_doc", "favorecido_nome",
+                                   "valor", "nd", "nd_desc", "pi", "pi_desc", "descricao")):
+        ug_cur = linha.texto("ug")
+        ug_nome_cur = linha.texto("ug_nome")
+        ne_full = linha.texto("ne")
+        if not linha.nova_ne or "NE" not in ne_full:  # as demais linhas são itens da mesma NE
             continue
 
         try:
@@ -274,21 +252,23 @@ def etl_empenhos(path, res_credito, todas_ncs_dict=None):
         except Exception:
             _rest_siafi = lambda x: str(x or "").strip()
 
-        dia = cur_dia
-        fav_doc = str(r[col_fav_doc] or "").strip().replace("'", "")
-        fav_nome = _rest_siafi(str(r[col_fav_nome] or "").strip())
-        val = _to_clean_num(r[col_val])
+        dia = linha.texto("emissao")
+        fav_doc = linha.texto("favorecido_doc")
+        fav_nome = _rest_siafi(linha.texto("favorecido_nome"))
+        val = float(linha.decimal("valor"))
 
-        nd = str(r[col_nd] or "").strip()
-        nd_desc = _rest_siafi(str(r[col_nd_desc] or "").strip())
-        pi = str(r[col_pi] or "").strip()
-        pi_desc = _rest_siafi(str(r[col_pi_desc] or "").strip())
-        desc = _rest_siafi(str(r[col_desc] or "").strip())
+        nd = linha.texto("nd")
+        nd_desc = _rest_siafi(linha.texto("nd_desc"))
+        pi = linha.texto("pi")
+        pi_desc = _rest_siafi(linha.texto("pi_desc"))
+        desc = _rest_siafi(linha.texto("descricao"))
 
-        # Saldo das contas contábeis
-        mov_emp = _to_clean_num(r[col_mov_emp] if len(r) > col_mov_emp else 0)
-        a_liquidar = _to_clean_num(r[col_a_liquidar] if len(r) > col_a_liquidar else 0)
-        liquidado_pago = _to_clean_num(r[col_liquidado_pago] if len(r) > col_liquidado_pago else 0)
+        # Contas contábeis: 622130100 (crédito empenhado a liquidar) e 622920101 (empenhos a liquidar).
+        # Pelo índice fixo, desde 22/11/2026 "a liquidar" caía na 622130200, que vem vazia, e a NE
+        # aparecia como totalmente liquidada. Sem a 622920101 não há como comparar as duas.
+        mov_emp = _saldo_conta(linha, "622130100:movim")
+        a_liquidar = _saldo_conta(linha, "622920101:movim") if linha.texto("622920101:movim") else mov_emp
+        liquidado_pago = _saldo_conta(linha, "622920101:saldo")
 
         # Identificação da Liquidação na Célula Contábil do SIAFI
         nd_elem = nd[:4] + "00" if len(nd) >= 6 else nd

@@ -33,7 +33,7 @@ except Exception:
     pass
 import openpyxl
 from rastreabilidade_empenhos import (
-    DEFAULT_EMPENHOS_URL, baixar_empenhos, etl_empenhos,
+    DEFAULT_EMPENHOS_URL, LayoutTGError, baixar_empenhos, etl_empenhos,
     secao_rastreabilidade_empenhos, CSS_RASTREIO, JS_RASTREIO
 )
 from ncs_ocultas import eh_nc_oculta
@@ -7148,6 +7148,9 @@ def main():
         print("Fonte Empenhos:", path_emp)
         emp_data = etl_empenhos(path_emp, res)
         print(f"Empenhos carregados: {emp_data['total_qtd']} NEs | Total: R$ {emp_data['total_val']:,.2f}")
+    except LayoutTGError as e:
+        # Publicar sem as NEs, como se não houvesse empenho, é pior que manter o site da última carga boa.
+        sys.exit(f"[ERRO] Layout da planilha de empenhos mudou; dashboard não gerado. {e}")
     except Exception as e:
         print("[AVISO] Falha ao carregar base de empenhos:", e)
 
